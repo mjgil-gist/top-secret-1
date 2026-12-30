@@ -91,3 +91,17 @@ struct LOG_FRAME @0x00 size 24 {
   0x12   u16        flags       ; DOC  enumerated unsigned value set
   0x14   [u8; 4]    reserved    ; UNK-0008
 }
+
+
+struct SYS_INFO @0x00 size 64 {
+  // UNK-0009: trailing bytes of the system information record.
+  0x00   [u8; 8]    signature     ; DOC  fixed signature
+  0x08   u32        version_major ; DOC
+  0x0C   u32        version_minor ; DOC
+  0x10   u64        built_at      ; DOC
+  0x18   u32        boot_mode     ; DOC  enumerated unsigned value set
+  0x1C   u32        state         ; DOC  enumerated unsigned value set
+  0x20   u64        unit_count    ; DOC
+  0x28   u64        record_count  ; DOC
+  0x30   [u8; 16]   reserved      ; UNK-0009
+}

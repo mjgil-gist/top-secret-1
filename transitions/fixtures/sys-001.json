@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: a system information record declares a non-zero unit count and a versioned signature; bytes are reproduced from corpus/manifests/sys-001.json",
+  "transitions": ["T-007"],
+  "fixture": "corpus/manifests/sys-001.json"
+}

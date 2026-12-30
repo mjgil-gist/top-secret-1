@@ -46,6 +46,8 @@ jobs:
         run: python3 tools/check_mft_invariants.py
       - name: Log-frame invariant checks
         run: python3 tools/check_log_invariants.py
+      - name: System-info invariant checks
+        run: python3 tools/check_sys_invariants.py
       - name: Acceptance gate
         run: python3 tools/acceptance.py --with-tests
       - name: Completeness dashboard (fail on regression)

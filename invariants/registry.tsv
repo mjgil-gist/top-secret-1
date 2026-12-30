@@ -24,3 +24,7 @@ INV-LOG-001	LOG	A	frame kind belongs to the enumerated value set	tools/check_log
 INV-LOG-002	LOG	A	frame flags belong to the enumerated value set	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
 INV-LOG-003	LOG	B	declared payload length is non-zero and fits the frame payload window	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
 INV-LOG-004	LOG	A	log sequence number is non-zero	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
+INV-SYS-001	SYS	A	system information signature matches expected marker	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
+INV-SYS-002	SYS	A	boot mode belongs to the enumerated value set	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
+INV-SYS-003	SYS	A	system state belongs to the enumerated value set	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
+INV-SYS-004	SYS	B	declared unit count is non-zero and the record count does not exceed it	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC

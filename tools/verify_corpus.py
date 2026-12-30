@@ -68,6 +68,12 @@ PARAM_FLAGS = {
     "lsn": "--lsn",
     "frame_kind": "--frame-kind",
     "payload_len": "--payload-len",
+    "version_major": "--version-major",
+    "version_minor": "--version-minor",
+    "built_at": "--built-at",
+    "boot_mode": "--boot-mode",
+    "unit_count": "--unit-count",
+    "record_count": "--record-count",
 }
 
 

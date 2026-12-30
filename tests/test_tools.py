@@ -31,6 +31,7 @@ import verify_corpus  # noqa: E402
 import check_volume_invariants  # noqa: E402
 import check_mft_invariants  # noqa: E402
 import check_log_invariants  # noqa: E402
+import check_sys_invariants  # noqa: E402
 import acceptance  # noqa: E402
 
 COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions")
@@ -103,6 +104,9 @@ class RepoGates(unittest.TestCase):
     def test_log_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_log_invariants.main(["--root", str(ROOT)]), 0)
 
+    def test_sys_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_sys_invariants.main(["--root", str(ROOT)]), 0)
+
     def test_acceptance_passes_on_repository(self) -> None:
         results = acceptance.run(ROOT)
         self.assertTrue(results)
@@ -164,6 +168,22 @@ class RegistryNegatives(unittest.TestCase):
         self.ws.edit("invariants/registry.tsv", "INV-HDR-001\tHDR", "INV-HDR-001\tIDX")
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("does not match id prefix" in f for f in findings), findings)
+
+    def test_rejects_fixture_from_wrong_area(self) -> None:
+        self.ws.edit(
+            "invariants/registry.tsv",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\t"
+            "tools/check_header_invariants.py\tcorpus/manifests/hdr-001.json",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\t"
+            "tools/check_header_invariants.py\tcorpus/manifests/run-001.json",
+        )
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("belongs to area RUN" in f for f in findings), findings)
+
+    def test_rejects_fixture_declaring_unknown_structure(self) -> None:
+        self.ws.edit("corpus/manifests/hdr-001.json", '"structure": "HEADER"', '"structure": "GHOST"')
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("not declared in schema" in f for f in findings), findings)
 
     def test_rejects_check_tool_not_referencing_id(self) -> None:
         self.ws.edit(
@@ -630,6 +650,21 @@ class AcceptanceGate(unittest.TestCase):
         self.ws = Workspace()
         self.addCleanup(self.ws.close)
 
+    def test_json_output_is_parseable_and_lists_every_gate(self) -> None:
+        import contextlib
+        import io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = acceptance.main(["--root", str(self.ws.root), "--json"])
+        self.assertEqual(rc, 0)
+        data = json.loads(buf.getvalue())
+        self.assertTrue(data["ok"])
+        self.assertEqual(data["failed"], [])
+        self.assertTrue(all(isinstance(item["ok"], bool) for item in data["gates"]))
+        names = {item["gate"] for item in data["gates"]}
+        self.assertIn("dashboard", names)
+        self.assertIn("invariants:check_sys_invariants", names)
+
     def test_gate_list_includes_registry_check_tools(self) -> None:
         names = [name for name, _ in acceptance.build_gate_list(self.ws.root)]
         self.assertIn("invariants:check_volume_invariants", names)
@@ -777,6 +812,65 @@ class LogInvariantNegatives(unittest.TestCase):
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "LOG"),
                          ["INV-LOG-001", "INV-LOG-002", "INV-LOG-003", "INV-LOG-004"])
+
+
+class SysInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "SYS_INFO")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_sys_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "sys-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_corrupted_signature_is_reported(self) -> None:
+        from layout import View
+        data = bytearray(check_sys_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "sys-001.json"))
+        data[0] ^= 0xFF
+        self.assertTrue(check_sys_invariants.check_inv_sys_001(
+            View(self.struct, bytes(data), root=self.ws.root)))
+
+    def test_unknown_boot_mode_is_reported(self) -> None:
+        findings = check_sys_invariants.check_inv_sys_002(self._view(boot_mode=9))
+        self.assertTrue(any("INV-SYS-002" in f for f in findings), findings)
+
+    def test_unknown_state_is_reported(self) -> None:
+        findings = check_sys_invariants.check_inv_sys_003(self._view(state=4))
+        self.assertTrue(any("INV-SYS-003" in f for f in findings), findings)
+
+    def test_zero_unit_count_is_reported(self) -> None:
+        findings = check_sys_invariants.check_inv_sys_004(self._view(unit_count=0))
+        self.assertTrue(any("unit_count must be non-zero" in f for f in findings), findings)
+
+    def test_record_count_above_unit_count_is_reported(self) -> None:
+        findings = check_sys_invariants.check_inv_sys_004(
+            self._view(unit_count=8, record_count=9))
+        self.assertTrue(any("exceeds unit_count" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_sys_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_sys_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "SYS"),
+                         ["INV-SYS-001", "INV-SYS-002", "INV-SYS-003", "INV-SYS-004"])
+
+    def test_every_declared_area_is_exercised(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        areas = {r["area"] for r in rows}
+        self.assertEqual(areas, check_registry.AREAS)
 
 
 class SchemaParser(unittest.TestCase):

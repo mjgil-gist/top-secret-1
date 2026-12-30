@@ -6,6 +6,8 @@ Checks:
   * tier is one of A/B/C (conformance levels from docs/governance.md)
   * statement is non-empty
   * `check` and `fixture` are either `pending` or a repository-relative path that exists
+  * the `check` tool references the invariant id it claims to implement
+  * a `fixture` manifest declares a schema structure whose area matches the row
   * unknown rows use UNK-nnnn, are unique, reference a declared struct, sit inside
     that struct, and do not overlap each other
   * every UNK-nnnn declared in unknowns.tsv is referenced from the schema
@@ -14,6 +16,7 @@ Checks:
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -26,12 +29,52 @@ INV_RE = re.compile(r"^INV-([A-Z]{3})-(\d{3})$")
 AREAS = {"HDR", "IDX", "REC", "MFT", "RUN", "LOG", "VOL", "SYS"}
 TIERS = {"A", "B", "C"}
 
+# Declared structures and the invariant area they belong to.
+STRUCT_AREA = {
+    "HEADER": "HDR",
+    "IDX_ENTRY": "IDX",
+    "RUN_ENTRY": "RUN",
+    "RECORD": "REC",
+    "VOLUME_INFO": "VOL",
+    "MFT_ENTRY": "MFT",
+    "LOG_FRAME": "LOG",
+    "SYS_INFO": "SYS",
+}
+
 
 def _int(value: str) -> int | None:
     try:
         return int(value, 0)
     except (TypeError, ValueError):
         return None
+
+
+def _check_fixture(
+    fixture_path: Path,
+    fixture_ref: str,
+    row: dict,
+    by_name: dict,
+) -> list[str]:
+    """A fixture manifest must declare a declared struct whose area matches."""
+    findings: list[str] = []
+    try:
+        manifest = json.loads(fixture_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return [f"{fixture_ref}: invalid JSON: {exc.msg}"]
+    structure = manifest.get("structure")
+    if structure not in by_name:
+        findings.append(f"{fixture_ref}: manifest structure {structure!r} is not declared in schema")
+        return findings
+    area = STRUCT_AREA.get(structure)
+    if area is not None and area != row.get("area"):
+        findings.append(
+            f"{fixture_ref}: structure {structure} belongs to area {area}, "
+            f"row {row.get('id')} is area {row.get('area')}"
+        )
+    schema_path = manifest.get("schema", {}).get("path")
+    if schema_path and not (fixture_path.parents[2] / schema_path).exists():
+        findings.append(f"{fixture_ref}: manifest schema path does not exist: {schema_path}")
+    return findings
 
 
 def check(root: Path) -> list[str]:
@@ -79,8 +122,11 @@ def check(root: Path) -> list[str]:
                 )
         fixture_ref = row.get("fixture", "")
         if fixture_ref != "pending":
-            if not (root / fixture_ref).exists():
+            fixture_path = root / fixture_ref
+            if not fixture_path.exists():
                 findings.append(f"{where}: fixture path does not exist: {fixture_ref}")
+            else:
+                findings.extend(_check_fixture(fixture_path, fixture_ref, row, by_name))
 
     # --- unknown ranges -----------------------------------------------------
     referenced: set[str] = set()

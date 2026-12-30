@@ -1,0 +1,32 @@
+{
+  "fixture_id": "sys-001",
+  "description": "abstract system-info fixture: consistent volume, normal boot, session seed 1",
+  "structure": "SYS_INFO",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_sys.py",
+    "sha256": "0dadba498d5a1c49d72a9ff2061b77b3d412a224583c62da43e846d5aaaf0691"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "SYS_INFO"
+  },
+  "seed": 1,
+  "parameters": {
+    "version_major": 1,
+    "version_minor": 2,
+    "built_at": 1000,
+    "boot_mode": 0,
+    "state": 0,
+    "unit_count": 8192,
+    "record_count": 512
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 64,
+      "sha256": "71c1aca480cc77408d6687105e67b6b990a13128567fb476c8b430c62edbad27",
+      "published": false
+    }
+  ]
+}

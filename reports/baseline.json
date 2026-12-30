@@ -1,24 +1,24 @@
 {
   "invariants": {
-    "implemented": 25,
+    "implemented": 29,
     "implemented_ratio": 1.0,
     "pending": 0,
-    "total": 25
+    "total": 29
   },
   "schema": {
-    "declared_bytes": 744,
-    "known_bytes": 223,
-    "known_ratio": 0.2997,
-    "unknown_bytes": 521
+    "declared_bytes": 808,
+    "known_bytes": 271,
+    "known_ratio": 0.3354,
+    "unknown_bytes": 537
   },
   "transitions": {
-    "covered": 5,
+    "covered": 6,
     "covered_ratio": 1.0,
-    "expected": 5,
+    "expected": 6,
     "uncovered": 0
   },
   "unknowns": {
-    "count": 8,
+    "count": 9,
     "ids": [
       "UNK-0001",
       "UNK-0002",
@@ -27,13 +27,14 @@
       "UNK-0005",
       "UNK-0006",
       "UNK-0007",
-      "UNK-0008"
+      "UNK-0008",
+      "UNK-0009"
     ]
   },
   "value_sets": {
     "known_ratio": 0.6667,
-    "meaning_known": 26,
-    "meaning_unknown": 13,
-    "total_values": 39
+    "meaning_known": 30,
+    "meaning_unknown": 15,
+    "total_values": 45
   }
 }

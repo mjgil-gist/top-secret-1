@@ -235,6 +235,42 @@
           "meaning": "UNK"
         }
       ]
+    },
+    {
+      "field": "SYS_INFO.boot_mode",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "normal boot"
+        },
+        {
+          "raw": 1,
+          "meaning": "recovery boot"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
+    },
+    {
+      "field": "SYS_INFO.state",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "consistent"
+        },
+        {
+          "raw": 1,
+          "meaning": "marked for check"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
     }
   ]
 }

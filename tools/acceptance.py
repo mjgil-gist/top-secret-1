@@ -74,13 +74,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = Path(args.root).resolve()
     results = run(root, with_tests=args.with_tests)
-    if args.json:
-        print(json.dumps(results, indent=2, sort_keys=True))
-    else:
-        for item in results:
-            status = "ok" if item["ok"] else "FAIL"
-            print(f"{status} {item['gate']}: {item['tail'][0]}")
     failed = [item["gate"] for item in results if not item["ok"]]
+    if args.json:
+        print(json.dumps({"gates": results, "ok": not failed, "failed": failed},
+                         indent=2, sort_keys=True))
+        return 1 if failed else 0
+    for item in results:
+        status = "ok" if item["ok"] else "FAIL"
+        print(f"{status} {item['gate']}: {item['tail'][0]}")
     if failed:
         print(f"acceptance: FAILED ({len(failed)}): {', '.join(failed)}")
         return 1

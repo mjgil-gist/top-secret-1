@@ -7,3 +7,4 @@ UNK-0005	RECORD	0x0036	2	trailing pad bytes; semantics to be confirmed
 UNK-0006	VOLUME_INFO	0x0024	4	reserved volume header bytes; semantics to be confirmed
 UNK-0007	MFT_ENTRY	0x0028	24	reserved entry envelope bytes; semantics to be confirmed
 UNK-0008	LOG_FRAME	0x0014	4	trailing log frame header bytes; semantics to be confirmed
+UNK-0009	SYS_INFO	0x0030	16	reserved system information bytes; semantics to be confirmed

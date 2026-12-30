@@ -25,6 +25,11 @@
       "id": "T-006",
       "area": "LOG",
       "statement": "a log frame declares a non-empty payload within the frame capacity"
+    },
+    {
+      "id": "T-007",
+      "area": "SYS",
+      "statement": "a system information record declares a non-zero unit count and a versioned signature"
     }
   ]
 }

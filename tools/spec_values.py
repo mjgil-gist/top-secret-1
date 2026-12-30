@@ -21,3 +21,6 @@ VOLUME_MARKER = b"VOLABSTR"
 
 # Upper bound on the logical unit size described by a volume header.
 MAX_UNIT_SIZE = 65536
+
+# Fixed signature stored in SYS_INFO.signature.
+SYS_MARKER = b"SYSABSTR"
