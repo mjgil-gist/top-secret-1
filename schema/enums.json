@@ -341,6 +341,102 @@
           "meaning": "reserved value; not produced by conforming writers"
         }
       ]
+    },
+    {
+      "field": "ATTRIBUTE_HEADER.attr_type",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 16,
+          "meaning": "standard information"
+        },
+        {
+          "raw": 32,
+          "meaning": "attribute list"
+        },
+        {
+          "raw": 48,
+          "meaning": "file name"
+        },
+        {
+          "raw": 64,
+          "meaning": "object id"
+        },
+        {
+          "raw": 80,
+          "meaning": "security descriptor"
+        },
+        {
+          "raw": 96,
+          "meaning": "volume name"
+        },
+        {
+          "raw": 112,
+          "meaning": "volume information"
+        },
+        {
+          "raw": 128,
+          "meaning": "data"
+        },
+        {
+          "raw": 144,
+          "meaning": "index root"
+        },
+        {
+          "raw": 160,
+          "meaning": "index allocation"
+        },
+        {
+          "raw": 176,
+          "meaning": "bitmap"
+        },
+        {
+          "raw": 192,
+          "meaning": "reparse point"
+        },
+        {
+          "raw": 208,
+          "meaning": "extended attributes information"
+        },
+        {
+          "raw": 224,
+          "meaning": "extended attributes"
+        },
+        {
+          "raw": 240,
+          "meaning": "logged utility stream"
+        },
+        {
+          "raw": 256,
+          "meaning": "end marker"
+        }
+      ]
+    },
+    {
+      "field": "ATTRIBUTE_HEADER.flags",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "compressed attribute"
+        },
+        {
+          "raw": 16384,
+          "meaning": "encrypted attribute"
+        },
+        {
+          "raw": 32768,
+          "meaning": "sparse attribute"
+        },
+        {
+          "raw": 49152,
+          "meaning": "sparse and encryption flags together are reserved"
+        }
+      ]
     }
   ]
 }

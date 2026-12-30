@@ -89,6 +89,13 @@ F-MFT_RECORD_HEADER.base_record	field	MFT_RECORD_HEADER.base_record	MFT_RECORD_H
 F-MFT_RECORD_HEADER.next_attr_id	field	MFT_RECORD_HEADER.next_attr_id	MFT_RECORD_HEADER.next_attr_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 F-MFT_RECORD_HEADER.pad	field	MFT_RECORD_HEADER.pad	MFT_RECORD_HEADER.pad declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 F-MFT_RECORD_HEADER.reserved	field	MFT_RECORD_HEADER.reserved	MFT_RECORD_HEADER.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
+F-ATTRIBUTE_HEADER.attr_type	field	ATTRIBUTE_HEADER.attr_type	ATTRIBUTE_HEADER.attr_type declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.record_length	field	ATTRIBUTE_HEADER.record_length	ATTRIBUTE_HEADER.record_length declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.non_resident	field	ATTRIBUTE_HEADER.non_resident	ATTRIBUTE_HEADER.non_resident declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.name_length	field	ATTRIBUTE_HEADER.name_length	ATTRIBUTE_HEADER.name_length declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.name_offset	field	ATTRIBUTE_HEADER.name_offset	ATTRIBUTE_HEADER.name_offset declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.flags	field	ATTRIBUTE_HEADER.flags	ATTRIBUTE_HEADER.flags declared with provenance DOC	unverified		
+F-ATTRIBUTE_HEADER.attribute_id	field	ATTRIBUTE_HEADER.attribute_id	ATTRIBUTE_HEADER.attribute_id declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -147,6 +154,27 @@ V-MFT_RECORD_HEADER.flags=1	enum	MFT_RECORD_HEADER.flags=1	MFT_RECORD_HEADER.fla
 V-MFT_RECORD_HEADER.flags=2	enum	MFT_RECORD_HEADER.flags=2	MFT_RECORD_HEADER.flags=2 means directory record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 V-MFT_RECORD_HEADER.flags=3	enum	MFT_RECORD_HEADER.flags=3	MFT_RECORD_HEADER.flags=3 means record in use and directory	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 V-MFT_RECORD_HEADER.flags=4	enum	MFT_RECORD_HEADER.flags=4	MFT_RECORD_HEADER.flags=4 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
+V-ATTRIBUTE_HEADER.attr_type=16	enum	ATTRIBUTE_HEADER.attr_type=16	ATTRIBUTE_HEADER.attr_type=16 means standard information	unverified		
+V-ATTRIBUTE_HEADER.attr_type=32	enum	ATTRIBUTE_HEADER.attr_type=32	ATTRIBUTE_HEADER.attr_type=32 means attribute list	unverified		
+V-ATTRIBUTE_HEADER.attr_type=48	enum	ATTRIBUTE_HEADER.attr_type=48	ATTRIBUTE_HEADER.attr_type=48 means file name	unverified		
+V-ATTRIBUTE_HEADER.attr_type=64	enum	ATTRIBUTE_HEADER.attr_type=64	ATTRIBUTE_HEADER.attr_type=64 means object id	unverified		
+V-ATTRIBUTE_HEADER.attr_type=80	enum	ATTRIBUTE_HEADER.attr_type=80	ATTRIBUTE_HEADER.attr_type=80 means security descriptor	unverified		
+V-ATTRIBUTE_HEADER.attr_type=96	enum	ATTRIBUTE_HEADER.attr_type=96	ATTRIBUTE_HEADER.attr_type=96 means volume name	unverified		
+V-ATTRIBUTE_HEADER.attr_type=112	enum	ATTRIBUTE_HEADER.attr_type=112	ATTRIBUTE_HEADER.attr_type=112 means volume information	unverified		
+V-ATTRIBUTE_HEADER.attr_type=128	enum	ATTRIBUTE_HEADER.attr_type=128	ATTRIBUTE_HEADER.attr_type=128 means data	unverified		
+V-ATTRIBUTE_HEADER.attr_type=144	enum	ATTRIBUTE_HEADER.attr_type=144	ATTRIBUTE_HEADER.attr_type=144 means index root	unverified		
+V-ATTRIBUTE_HEADER.attr_type=160	enum	ATTRIBUTE_HEADER.attr_type=160	ATTRIBUTE_HEADER.attr_type=160 means index allocation	unverified		
+V-ATTRIBUTE_HEADER.attr_type=176	enum	ATTRIBUTE_HEADER.attr_type=176	ATTRIBUTE_HEADER.attr_type=176 means bitmap	unverified		
+V-ATTRIBUTE_HEADER.attr_type=192	enum	ATTRIBUTE_HEADER.attr_type=192	ATTRIBUTE_HEADER.attr_type=192 means reparse point	unverified		
+V-ATTRIBUTE_HEADER.attr_type=208	enum	ATTRIBUTE_HEADER.attr_type=208	ATTRIBUTE_HEADER.attr_type=208 means extended attributes information	unverified		
+V-ATTRIBUTE_HEADER.attr_type=224	enum	ATTRIBUTE_HEADER.attr_type=224	ATTRIBUTE_HEADER.attr_type=224 means extended attributes	unverified		
+V-ATTRIBUTE_HEADER.attr_type=240	enum	ATTRIBUTE_HEADER.attr_type=240	ATTRIBUTE_HEADER.attr_type=240 means logged utility stream	unverified		
+V-ATTRIBUTE_HEADER.attr_type=256	enum	ATTRIBUTE_HEADER.attr_type=256	ATTRIBUTE_HEADER.attr_type=256 means end marker	unverified		
+V-ATTRIBUTE_HEADER.flags=0	enum	ATTRIBUTE_HEADER.flags=0	ATTRIBUTE_HEADER.flags=0 means no flags set	unverified		
+V-ATTRIBUTE_HEADER.flags=1	enum	ATTRIBUTE_HEADER.flags=1	ATTRIBUTE_HEADER.flags=1 means compressed attribute	unverified		
+V-ATTRIBUTE_HEADER.flags=16384	enum	ATTRIBUTE_HEADER.flags=16384	ATTRIBUTE_HEADER.flags=16384 means encrypted attribute	unverified		
+V-ATTRIBUTE_HEADER.flags=32768	enum	ATTRIBUTE_HEADER.flags=32768	ATTRIBUTE_HEADER.flags=32768 means sparse attribute	unverified		
+V-ATTRIBUTE_HEADER.flags=49152	enum	ATTRIBUTE_HEADER.flags=49152	ATTRIBUTE_HEADER.flags=49152 means sparse and encryption flags together are reserved	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -193,6 +221,11 @@ I-INV-MFT-007	invariant	INV-MFT-007	INV-MFT-007: update sequence array verifies 
 I-INV-MFT-008	invariant	INV-MFT-008	INV-MFT-008: used size does not exceed alloc size and alloc size matches the record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 I-INV-MFT-009	invariant	INV-MFT-009	INV-MFT-009: sequence number is non-zero and the update sequence array fits inside the header	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 I-INV-MFT-010	invariant	INV-MFT-010	INV-MFT-010: record flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
+I-INV-ATT-001	invariant	INV-ATT-001	INV-ATT-001: attribute type belongs to the enumerated value set	unverified		
+I-INV-ATT-002	invariant	INV-ATT-002	INV-ATT-002: record length covers the header and is aligned to 8 bytes	unverified		
+I-INV-ATT-003	invariant	INV-ATT-003	INV-ATT-003: the resident flag is either 0 (resident) or 1 (non-resident)	unverified		
+I-INV-ATT-004	invariant	INV-ATT-004	INV-ATT-004: name offset is zero when the name is absent and after the header otherwise	unverified		
+I-INV-ATT-005	invariant	INV-ATT-005	INV-ATT-005: attribute flags belong to the enumerated value set	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

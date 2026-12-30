@@ -45,3 +45,8 @@ INV-MFT-007	MFT	A	update sequence array verifies across every sector of the reco
 INV-MFT-008	MFT	A	used size does not exceed alloc size and alloc size matches the record	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
 INV-MFT-009	MFT	B	sequence number is non-zero and the update sequence array fits inside the header	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
 INV-MFT-010	MFT	A	record flags belong to the enumerated value set	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
+INV-ATT-001	ATT	A	attribute type belongs to the enumerated value set	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
+INV-ATT-002	ATT	A	record length covers the header and is aligned to 8 bytes	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
+INV-ATT-003	ATT	A	the resident flag is either 0 (resident) or 1 (non-resident)	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
+INV-ATT-004	ATT	B	name offset is zero when the name is absent and after the header otherwise	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
+INV-ATT-005	ATT	A	attribute flags belong to the enumerated value set	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC

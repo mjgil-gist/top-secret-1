@@ -1,0 +1,32 @@
+{
+  "fixture_id": "attr-001",
+  "description": "abstract attribute header fixture: resident data attribute with no name, session seed 1",
+  "structure": "ATTRIBUTE_HEADER",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_attribute.py",
+    "sha256": "0dae415288f31d483dfae01eff412207a2056e5be43d11a35910e40e4363a633"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "ATTRIBUTE_HEADER"
+  },
+  "seed": 1,
+  "parameters": {
+    "attr_type": 128,
+    "record_length": 24,
+    "non_resident": 0,
+    "name_length": 0,
+    "name_offset": 0,
+    "flags": 0,
+    "attribute_id": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "862aab9a75c2d685249fef3b82d03398c5dad896ba7a8ece889152e48a8f1986",
+      "published": false
+    }
+  ]
+}

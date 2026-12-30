@@ -87,6 +87,12 @@ PARAM_FLAGS = {
     "base_record": "--base-record",
     "next_attr_id": "--next-attr-id",
     "update_sequence": "--update-sequence",
+    "attr_type": "--attr-type",
+    "record_length": "--record-length",
+    "non_resident": "--non-resident",
+    "name_length": "--name-length",
+    "name_offset": "--name-offset",
+    "attribute_id": "--attribute-id",
 }
 
 
