@@ -137,6 +137,59 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "ATTRIBUTE-BODY-001",
+      "statement": "resident (8-byte) and non-resident (64-byte) attribute body grammar with bounds/enumeration invariants and runlist decoding",
+      "test_file": "tests/test_attribute_body.py",
+      "tests": [
+        "test_attribute_body.AttributeBodyGrammar.test_resident_body_declared",
+        "test_attribute_body.AttributeBodyGrammar.test_non_resident_body_declared",
+        "test_attribute_body.AttributeBodyGrammar.test_resident_fixture_bounds",
+        "test_attribute_body.AttributeBodyGrammar.test_non_resident_fixture_bounds",
+        "test_attribute_body.AttributeBodyGrammar.test_runlist_decodes_dense_and_sparse_entries",
+        "test_attribute_body.AttributeBodyGrammar.test_runlist_rejects_missing_terminator",
+        "test_attribute_body.AttributeBodyGrammar.test_runlist_rejects_truncated_entry",
+        "test_attribute_body.AttributeBodyGrammar.test_runlist_tracks_negative_delta",
+        "test_attribute_body.AttributeBodyGrammar.test_invariant_tools_pass"
+      ],
+      "claims": [
+        "F-RESIDENT_ATTRIBUTE.value_length",
+        "F-RESIDENT_ATTRIBUTE.value_offset",
+        "F-RESIDENT_ATTRIBUTE.resident_flags",
+        "F-RESIDENT_ATTRIBUTE.reserved",
+        "F-NON_RESIDENT_ATTRIBUTE.start_vcn",
+        "F-NON_RESIDENT_ATTRIBUTE.last_vcn",
+        "F-NON_RESIDENT_ATTRIBUTE.runlist_offset",
+        "F-NON_RESIDENT_ATTRIBUTE.compression_unit",
+        "F-NON_RESIDENT_ATTRIBUTE.pad",
+        "F-NON_RESIDENT_ATTRIBUTE.allocated_size",
+        "F-NON_RESIDENT_ATTRIBUTE.real_size",
+        "F-NON_RESIDENT_ATTRIBUTE.initialized_size",
+        "F-NON_RESIDENT_ATTRIBUTE.compressed_size",
+        "F-NON_RESIDENT_ATTRIBUTE.reserved",
+        "V-RESIDENT_ATTRIBUTE.resident_flags=0",
+        "V-RESIDENT_ATTRIBUTE.resident_flags=1",
+        "I-INV-ATT-006",
+        "I-INV-ATT-007",
+        "I-INV-ATT-008",
+        "I-INV-ATT-009",
+        "I-INV-ATT-010",
+        "I-INV-ATT-011"
+      ],
+      "red": {
+        "sha": "9fdf78e",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52857695213",
+        "outcome": "failure",
+        "failed_tests": 9
+      },
+      "green": {
+        "sha": "62f0528",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52860265987",
+        "outcome": "success"
+      }
     }
   ]
 }
