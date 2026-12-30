@@ -19,8 +19,9 @@ authoritative representation of the specification surface being iterated on.
 | `reports/` | dashboard baseline and machine-readable overrides |
 | `transitions/` | abstract transition fixtures (ids only, no blobs) |
 
-Status: pre-release skeleton; validation toolchain and deterministic corpus
-generator in place.
+Status: pre-release skeleton; validation toolchain, deterministic corpus
+generators, invariant checks, completeness dashboard and single acceptance
+gate in place.
 
 Run the gates:
 
@@ -33,4 +34,5 @@ Run the gates:
     python3 tools/check_run_invariants.py
     python3 tools/check_record_invariants.py
     python3 tools/dashboard.py
+    python3 tools/acceptance.py
     python3 -m unittest discover -s tests

@@ -28,6 +28,8 @@ import dashboard  # noqa: E402
 import idl  # noqa: E402
 import sanitize  # noqa: E402
 import verify_corpus  # noqa: E402
+import check_volume_invariants  # noqa: E402
+import acceptance  # noqa: E402
 
 COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions")
 
@@ -89,6 +91,15 @@ class RepoGates(unittest.TestCase):
 
     def test_record_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_record_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_volume_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_volume_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_acceptance_passes_on_repository(self) -> None:
+        results = acceptance.run(ROOT)
+        self.assertTrue(results)
+        failed = [r["gate"] for r in results if not r["ok"]]
+        self.assertEqual(failed, [])
 
     def test_dashboard_grades_ratios_not_absolute_unknowns(self) -> None:
         metrics = dashboard.compute(ROOT)
@@ -546,6 +557,83 @@ class RecordInvariantNegatives(unittest.TestCase):
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "REC"),
                          ["INV-REC-001", "INV-REC-002", "INV-REC-003", "INV-REC-004"])
+
+
+class VolumeInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "VOLUME_INFO")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_volume_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "vol-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_wrong_signature_is_reported(self) -> None:
+        findings = check_volume_invariants.check_inv_vol_001(self._view())
+        self.assertEqual(findings, [])
+
+    def test_corrupted_signature_is_reported(self) -> None:
+        from layout import View
+        data = bytearray(check_volume_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "vol-001.json"))
+        data[0] ^= 0xFF
+        view = View(self.struct, bytes(data), root=self.ws.root)
+        self.assertTrue(check_volume_invariants.check_inv_vol_001(view))
+
+    def test_non_power_of_two_sector_is_reported(self) -> None:
+        findings = check_volume_invariants.check_inv_vol_002(self._view(sector_size=600))
+        self.assertTrue(any("INV-VOL-002" in f for f in findings), findings)
+
+    def test_oversized_unit_is_reported(self) -> None:
+        findings = check_volume_invariants.check_inv_vol_003(
+            self._view(sector_size=4096, sectors_per_unit=64))
+        self.assertTrue(any("exceeds maximum" in f for f in findings), findings)
+
+    def test_non_power_of_two_unit_is_reported(self) -> None:
+        findings = check_volume_invariants.check_inv_vol_003(self._view(sectors_per_unit=3))
+        self.assertTrue(any("not a power of two" in f for f in findings), findings)
+
+    def test_unknown_state_is_reported(self) -> None:
+        findings = check_volume_invariants.check_inv_vol_004(self._view(state=6))
+        self.assertTrue(any("INV-VOL-004" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_volume_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_volume_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "VOL"),
+                         ["INV-VOL-001", "INV-VOL-002", "INV-VOL-003", "INV-VOL-004"])
+
+
+class AcceptanceGate(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_gate_list_includes_registry_check_tools(self) -> None:
+        names = [name for name, _ in acceptance.build_gate_list(self.ws.root)]
+        self.assertIn("invariants:check_volume_invariants", names)
+        self.assertIn("dashboard", names)
+
+    def test_acceptance_fails_when_a_gate_fails(self) -> None:
+        self.ws.edit("schema/format.idl", "; DOC  fixed signature", "; NOPE")
+        import contextlib
+        import io
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc = acceptance.main(["--root", str(self.ws.root)])
+        self.assertEqual(rc, 1)
 
 
 class SchemaParser(unittest.TestCase):

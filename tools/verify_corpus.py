@@ -55,6 +55,11 @@ PARAM_FLAGS = {
     "payload_size": "--payload-size",
     "payload_checksum": "--payload-checksum",
     "owner_ref": "--owner-ref",
+    "sector_size": "--sector-size",
+    "sectors_per_unit": "--sectors-per-unit",
+    "unit_count": "--unit-count",
+    "record_offset": "--record-offset",
+    "state": "--state",
 }
 
 

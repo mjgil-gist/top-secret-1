@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: a clean volume header declares power-of-two sector and unit sizes within the maximum; bytes are reproduced from corpus/manifests/vol-001.json",
+  "transitions": ["T-004"],
+  "fixture": "corpus/manifests/vol-001.json"
+}

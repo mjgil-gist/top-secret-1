@@ -55,3 +55,15 @@ struct RECORD @0x00 size 56 {
   0x34   u16        state            ; DOC  enumerated unsigned value set
   0x36   [u8; 2]    pad              ; UNK-0005
 }
+
+struct VOLUME_INFO @0x00 size 40 {
+  // UNK-0006: reserved bytes at the end of the volume header.
+  0x00   [u8; 8]    signature        ; DOC  fixed signature
+  0x08   u16        sector_size      ; DOC
+  0x0A   u16        sectors_per_unit ; DOC
+  0x0C   u32        flags            ; DOC  enumerated unsigned value set
+  0x10   u64        unit_count       ; DOC
+  0x18   u64        record_offset    ; DOC
+  0x20   u32        state            ; DOC  enumerated unsigned value set
+  0x24   [u8; 4]    reserved         ; UNK-0006
+}

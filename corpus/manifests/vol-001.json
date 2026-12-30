@@ -1,0 +1,31 @@
+{
+  "fixture_id": "vol-001",
+  "description": "abstract volume-info fixture: clean volume, 4 KiB logical units, session seed 1",
+  "structure": "VOLUME_INFO",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_volume.py",
+    "sha256": "ceb04e0a8c5b66de47056d3703a3a32c7075f5fdfa42d5db3542085334330190"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "VOLUME_INFO"
+  },
+  "seed": 1,
+  "parameters": {
+    "sector_size": 512,
+    "sectors_per_unit": 8,
+    "flags": 0,
+    "unit_count": 8192,
+    "record_offset": 1024,
+    "state": 0
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 40,
+      "sha256": "84984a7ca84385a14918bf569af59aefcca5949d9ab2bc27e46bdf0873228e54",
+      "published": false
+    }
+  ]
+}

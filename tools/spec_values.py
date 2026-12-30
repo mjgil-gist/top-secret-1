@@ -15,3 +15,9 @@ MARKER = b"ABSTRACT"
 
 # Leading bytes of HEADER.entry before the seed-derived suffix.
 ENTRY_PREFIX = b"hdr"
+
+# Fixed signature stored in VOLUME_INFO.signature.
+VOLUME_MARKER = b"VOLABSTR"
+
+# Upper bound on the logical unit size described by a volume header.
+MAX_UNIT_SIZE = 65536

@@ -6,11 +6,13 @@ non-zero on findings.
 
 | tool | purpose |
 |---|---|
+| `acceptance.py` | single acceptance entry point: runs every gate and each registry-named check tool, prints one verdict per gate (`--json`, `--with-tests`) |
 | `idl.py` | parser for the schema layout definitions (shared, not a gate) |
 | `check_provenance.py` | every schema field and invariant row carries a valid tag |
 | `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
 | `sanitize.py` | abstract-format gate; reports location and rule only, never content |
 | `verify_corpus.py` | re-runs generators and checks manifest hashes against the schema |
+| `check_volume_invariants.py` | executable checks `INV-VOL-001`..`004` |
 | `check_record_invariants.py` | executable checks `INV-REC-001`..`004` |
 | `check_run_invariants.py` | executable checks `INV-RUN-001`..`004`; enum sets from `schema/enums.json` |
 | `check_index_invariants.py` | executable checks `INV-IDX-001`..`003`; flags validated against `schema/enums.json` |
@@ -30,4 +32,5 @@ Local run:
     python3 tools/check_run_invariants.py
     python3 tools/check_record_invariants.py
     python3 tools/dashboard.py
+    python3 tools/acceptance.py
     python3 -m unittest discover -s tests
