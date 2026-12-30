@@ -92,6 +92,14 @@ def check_inv_hdr_006(view: View) -> list[str]:
     return findings
 
 
+def check_inv_hdr_007(view: View) -> list[str]:
+    """entry bytes begin with the declared entry prefix"""
+    entry = view.raw("entry")
+    if not entry.startswith(spec_values.ENTRY_PREFIX):
+        return ["INV-HDR-007: entry does not begin with the declared entry prefix"]
+    return []
+
+
 CHECKS = {
     "INV-HDR-001": check_inv_hdr_001,
     "INV-HDR-002": check_inv_hdr_002,
@@ -99,6 +107,7 @@ CHECKS = {
     "INV-HDR-004": check_inv_hdr_004,
     "INV-HDR-005": check_inv_hdr_005,
     "INV-HDR-006": check_inv_hdr_006,
+    "INV-HDR-007": check_inv_hdr_007,
 }
 
 from invariant_runner import enumerated, reproduce  # noqa: E402

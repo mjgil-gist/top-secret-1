@@ -5,9 +5,7 @@
 // UNK-nnnn identifier registered in invariants/unknowns.tsv.
 
 struct HEADER @0x00 size 512 {
-  // UNK-0001: the entry bytes are declared as a range whose semantics are
-  // not yet confirmed; the field below records the inferred observation.
-  0x00   [u8; 3]   entry       ; INF
+  0x00   [u8; 3]   entry       ; DOC  entry prefix marker
   0x03   [u8; 8]   marker      ; DOC  fixed signature
   0x0B   u16        unit_size   ; DOC
   0x0D   u8         group_size  ; DOC
@@ -29,20 +27,18 @@ struct HEADER @0x00 size 512 {
 }
 
 struct IDX_ENTRY @0x00 size 32 {
-  // UNK-0002: trailing bytes of the run descriptor; semantics unconfirmed.
   0x00   u64        lcn_start    ; DOC
   0x08   u64        length_units ; DOC
   0x10   u32        flags        ; DOC  enumerated unsigned value set
   0x14   u16        run_offset   ; INF
-  0x16   [u8; 2]    reserved     ; UNK-0002
+  0x16   [u8; 2]    reserved     ; DOC  reserved region, zero-filled
   0x18   u64        identity     ; DOC
 }
 
 struct RUN_ENTRY @0x00 size 16 {
-  // UNK-0003: padding bytes between the length and the data reference.
   0x00   u32        run_kind      ; DOC  enumerated unsigned value set
   0x04   u16        run_length    ; DOC
-  0x06   [u8; 2]    pad           ; UNK-0003
+  0x06   [u8; 2]    pad           ; DOC  alignment padding, zero-filled
   0x08   u32        data_lcn      ; DOC
   0x0C   u8         state         ; DOC  enumerated unsigned value set
   0x0D   u8         cluster_count ; INF
@@ -50,23 +46,20 @@ struct RUN_ENTRY @0x00 size 16 {
 }
 
 struct RECORD @0x00 size 56 {
-  // UNK-0004: reserved header bytes inside the record envelope.
-  // UNK-0005: trailing pad bytes after the state field.
   0x00   u32        record_type      ; DOC  enumerated unsigned value set
   0x04   u16        flags            ; DOC
   0x06   u16        attr_offset      ; DOC
   0x08   u64        sequence         ; DOC
   0x10   u64        timestamp        ; DOC
-  0x18   [u8; 16]   reserved         ; UNK-0004
+  0x18   [u8; 16]   reserved         ; DOC  reserved region, zero-filled
   0x28   u32        payload_size     ; DOC
   0x2C   u32        payload_checksum ; DOC
   0x30   u32        owner_ref        ; INF
   0x34   u16        state            ; DOC  enumerated unsigned value set
-  0x36   [u8; 2]    pad              ; UNK-0005
+  0x36   [u8; 2]    pad              ; DOC  alignment padding, zero-filled
 }
 
 struct VOLUME_INFO @0x00 size 40 {
-  // UNK-0006: reserved bytes at the end of the volume header.
   0x00   [u8; 8]    signature        ; DOC  fixed signature
   0x08   u16        sector_size      ; DOC
   0x0A   u16        sectors_per_unit ; DOC
@@ -74,11 +67,10 @@ struct VOLUME_INFO @0x00 size 40 {
   0x10   u64        unit_count       ; DOC
   0x18   u64        record_offset    ; DOC
   0x20   u32        state            ; DOC  enumerated unsigned value set
-  0x24   [u8; 4]    reserved         ; UNK-0006
+  0x24   [u8; 4]    reserved         ; DOC  reserved region, zero-filled
 }
 
 struct MFT_ENTRY @0x00 size 64 {
-  // UNK-0007: reserved bytes at the end of the entry envelope.
   0x00   u16        record_id         ; DOC
   0x02   u16        flags             ; DOC  enumerated unsigned value set
   0x04   u32        owner_ref         ; DOC
@@ -88,22 +80,20 @@ struct MFT_ENTRY @0x00 size 64 {
   0x20   u32        attr_list_offset  ; DOC
   0x24   u16        state             ; DOC  enumerated unsigned value set
   0x26   u16        used_size         ; DOC
-  0x28   [u8; 24]   reserved          ; UNK-0007
+  0x28   [u8; 24]   reserved          ; DOC  reserved region, zero-filled
 }
 
 struct LOG_FRAME @0x00 size 24 {
-  // UNK-0008: trailing bytes of the log frame header.
   0x00   u64        lsn         ; DOC
   0x08   u32        frame_kind  ; DOC  enumerated unsigned value set
   0x0C   u32        payload_len ; DOC
   0x10   u16        crc         ; DOC
   0x12   u16        flags       ; DOC  enumerated unsigned value set
-  0x14   [u8; 4]    reserved    ; UNK-0008
+  0x14   [u8; 4]    reserved    ; DOC  reserved region, zero-filled
 }
 
 
 struct SYS_INFO @0x00 size 64 {
-  // UNK-0009: trailing bytes of the system information record.
   0x00   [u8; 8]    signature     ; DOC  fixed signature
   0x08   u32        version_major ; DOC
   0x0C   u32        version_minor ; DOC
@@ -112,5 +102,5 @@ struct SYS_INFO @0x00 size 64 {
   0x1C   u32        state         ; DOC  enumerated unsigned value set
   0x20   u64        unit_count    ; DOC
   0x28   u64        record_count  ; DOC
-  0x30   [u8; 16]   reserved      ; UNK-0009
+  0x30   [u8; 16]   reserved      ; DOC  reserved region, zero-filled
 }

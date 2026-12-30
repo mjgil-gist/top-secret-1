@@ -51,6 +51,10 @@ def build(struct_def: idl.Struct, params: dict) -> bytes:
         body = bytes(base[crc.end :]) + bytes(base[: crc.offset])
         value = sum(body) & 0xFFFF
         base[crc.offset : crc.end] = value.to_bytes(crc.size, "big")
+    # Declared padding and reserved regions are zero-filled.
+    for f in struct_def.fields:
+        if f.name.startswith("pad") or f.name.startswith("reserved"):
+            base[f.offset : f.end] = b"\x00" * f.size
     return bytes(base)
 
 

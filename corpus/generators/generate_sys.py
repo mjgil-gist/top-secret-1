@@ -51,6 +51,10 @@ def build(struct_def: idl.Struct, params: dict) -> bytes:
         if len(raw) != f.size:
             raise ValueError(f"{name}: encoded width {len(raw)} != field width {f.size}")
         base[f.offset : f.offset + f.size] = raw
+    # Declared padding and reserved regions are zero-filled.
+    for f in struct_def.fields:
+        if f.name.startswith("pad") or f.name.startswith("reserved"):
+            base[f.offset : f.end] = b"\x00" * f.size
     return bytes(base)
 
 

@@ -48,8 +48,7 @@ jobs:
         run: python3 tools/check_log_invariants.py
       - name: System-info invariant checks
         run: python3 tools/check_sys_invariants.py
-      - name: Dashboard strict report (non-blocking while unknowns remain)
-        continue-on-error: true
+      - name: Dashboard strict gate
         run: python3 tools/dashboard.py --strict
       - name: Acceptance gate
         run: python3 tools/acceptance.py --with-tests

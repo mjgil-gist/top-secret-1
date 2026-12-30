@@ -55,10 +55,21 @@ def check_inv_idx_003(view: View) -> list[str]:
     return []
 
 
+def check_inv_idx_004(view: View) -> list[str]:
+    """reserved bytes are zero-filled"""
+    findings: list[str] = []
+    for f in view.struct.fields:
+        if f.name.startswith("pad") or f.name.startswith("reserved"):
+            if any(view.raw(f.name)):
+                findings.append(f"INV-IDX-004: {f.name} is not zero-filled")
+    return findings
+
+
 CHECKS = {
     "INV-IDX-001": check_inv_idx_001,
     "INV-IDX-002": check_inv_idx_002,
     "INV-IDX-003": check_inv_idx_003,
+    "INV-IDX-004": check_inv_idx_004,
 }
 
 

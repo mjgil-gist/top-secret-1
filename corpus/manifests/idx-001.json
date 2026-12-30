@@ -5,7 +5,7 @@
   "generator_class": "public",
   "generator": {
     "path": "corpus/generators/generate_index.py",
-    "sha256": "5f6418d7d5df0862b2ec81332278d9d3e68ec5ddae030f4cf6da02b8c23186e8"
+    "sha256": "a040788c91049cda06c5986e1d2c44459ac5cc8f855e406e60b4482fa46c1319"
   },
   "schema": {
     "path": "schema/format.idl",
@@ -23,7 +23,7 @@
     {
       "role": "input",
       "size": 32,
-      "sha256": "a8d33ea05575e8582c90481034bb94a2d8b96b9c18dd4a9ffd19209f52e52655",
+      "sha256": "cfe07667379a6f5c8ce08bf7c11a2180bd3e035012186d4f5d10be6bdb90ac8a",
       "published": false
     }
   ]

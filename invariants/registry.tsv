@@ -32,3 +32,11 @@ INV-HDR-003	HDR	A	alignment padding bytes are zero	tools/check_header_invariants
 INV-HDR-004	HDR	A	header checksum equals the folded byte sum of the other header bytes	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
 INV-HDR-005	HDR	B	reserved tail region is zero-filled	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
 INV-HDR-006	HDR	A	feature bits and header flags belong to the enumerated value sets	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-HDR-007	HDR	A	entry bytes begin with the declared entry prefix	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-IDX-004	IDX	A	reserved bytes are zero-filled	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
+INV-RUN-005	RUN	A	padding bytes are zero-filled	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
+INV-REC-005	REC	A	reserved and padding bytes are zero-filled	tools/check_record_invariants.py	corpus/manifests/rec-001.json	DOC
+INV-VOL-005	VOL	A	reserved bytes are zero-filled	tools/check_volume_invariants.py	corpus/manifests/vol-001.json	DOC
+INV-MFT-005	MFT	A	reserved bytes are zero-filled	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
+INV-LOG-005	LOG	A	reserved bytes are zero-filled	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
+INV-SYS-005	SYS	A	reserved bytes are zero-filled	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC

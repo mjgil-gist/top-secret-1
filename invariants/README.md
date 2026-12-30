@@ -21,8 +21,8 @@ invariant id it claims to implement.
 Check tools share `tools/invariant_runner.py`; each area module only declares
 its struct name, parameter-to-flag map, `CHECKS` table and per-id functions.
 
-`dashboard.py --strict` is the target gate: it fails while any undeclared gap
-byte, registered unknown range, unexplained enumerated value, pending
+`dashboard.py --strict` is the completion gate: it fails while any undeclared
+gap byte, registered unknown range, unexplained enumerated value, pending
 invariant or uncovered transition remains. Normal mode keeps the regression
 baseline; strict mode names what is still unknown.
 

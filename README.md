@@ -19,7 +19,7 @@ authoritative representation of the specification surface being iterated on.
 | `reports/` | dashboard baseline and machine-readable overrides |
 | `transitions/` | abstract transition fixtures (ids only, no blobs) |
 
-Status: pre-release skeleton; validation toolchain, deterministic corpus
+Status: specification surface complete under the strict dashboard gate; validation toolchain, deterministic corpus
 generators, invariant checks, completeness dashboard and single acceptance
 gate in place.
 

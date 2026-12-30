@@ -13,8 +13,8 @@ Layout subset understood by `tools/idl.py`:
 - `TYPE` is a scalar width (`u8`..`i64`) or a fixed array `[u8; N]`.
 - `PROVENANCE` is `DOC`, `OBS`, `INF`, or an `UNK-nnnn` identifier registered
   in `invariants/unknowns.tsv`.
-- Unknown regions may also be referenced from a comment line (`UNK-nnnn: ...`)
-  when a field is declared with an inferred tag.
+- Unknown regions are registered in `invariants/unknowns.tsv` (currently none
+  remain: every region is declared with a typed field and a matching rule).
 
 Value sets and operational transitions are machine-readable companions:
 

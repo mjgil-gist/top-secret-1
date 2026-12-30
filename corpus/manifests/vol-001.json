@@ -5,7 +5,7 @@
   "generator_class": "public",
   "generator": {
     "path": "corpus/generators/generate_volume.py",
-    "sha256": "ceb04e0a8c5b66de47056d3703a3a32c7075f5fdfa42d5db3542085334330190"
+    "sha256": "b14c283e75a603d15b9f8d5a994a6a708e6dd82c6638f9a38100c8f5f1f0ed26"
   },
   "schema": {
     "path": "schema/format.idl",
@@ -24,7 +24,7 @@
     {
       "role": "input",
       "size": 40,
-      "sha256": "84984a7ca84385a14918bf569af59aefcca5949d9ab2bc27e46bdf0873228e54",
+      "sha256": "9796eccfe0cc3a1884cd81b66c3776bd7ada2495c59deb8293505b04e8bb4a5d",
       "published": false
     }
   ]

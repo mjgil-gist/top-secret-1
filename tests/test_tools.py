@@ -205,33 +205,41 @@ class RegistryNegatives(unittest.TestCase):
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("check path does not exist" in f for f in findings), findings)
 
+    def _add_unknown(self, unk: str, offset: str, size: str, note: str) -> None:
+        path = self.ws.root / "invariants" / "unknowns.tsv"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + f"{unk}\tHEADER\t{offset}\t{size}\t{note}\n",
+            encoding="utf-8",
+        )
+        self.ws.edit(
+            "schema/format.idl",
+            "0x00   [u8; 3]   entry       ; DOC  entry prefix marker",
+            f"0x00   [u8; 3]   entry       ; {unk}",
+        )
+
     def test_rejects_out_of_bounds_unknown(self) -> None:
-        self.ws.edit("invariants/unknowns.tsv", "\t0x0000\t3\t", "\t0x01FF\t4\t")
+        self._add_unknown("UNK-9001", "0x01FF", "4", "out of bounds probe")
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("exceeds struct" in f for f in findings), findings)
 
     def test_rejects_unreferenced_unknown(self) -> None:
-        self.ws.edit("schema/format.idl", "UNK-0001: the entry bytes", "the entry bytes")
+        path = self.ws.root / "invariants" / "unknowns.tsv"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "UNK-9002\tHEADER\t0x0010\t4\tunreferenced probe\n",
+            encoding="utf-8",
+        )
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("not referenced from schema" in f for f in findings), findings)
 
     def test_rejects_overlapping_unknowns(self) -> None:
-        self.ws.edit(
-            "invariants/unknowns.tsv",
-            "UNK-0001\tHEADER\t0x0000\t3\t",
-            "UNK-0001\tHEADER\t0x0000\t3\t",
-        )
+        self._add_unknown("UNK-9003", "0x0000", "3", "first probe")
         path = self.ws.root / "invariants" / "unknowns.tsv"
         path.write_text(
             path.read_text(encoding="utf-8")
-            + "UNK-0002\tHEADER\t0x0001\t2\toverlapping probe\n",
+            + "UNK-9004\tHEADER\t0x0001\t2\toverlapping probe\n",
             encoding="utf-8",
-        )
-        self.ws.edit("invariants/registry.tsv", "INV-HDR-002\tHDR\tA\t", "INV-HDR-002\tHDR\tA\t")
-        self.ws.edit(
-            "schema/format.idl",
-            "// UNK-0001:",
-            "// UNK-0002 reference\n  // UNK-0001:",
         )
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("overlaps" in f for f in findings), findings)
@@ -456,7 +464,7 @@ class IndexInvariantNegatives(unittest.TestCase):
     def test_registry_covers_index_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "IDX"),
-                         ["INV-IDX-001", "INV-IDX-002", "INV-IDX-003"])
+                         ["INV-IDX-001", "INV-IDX-002", "INV-IDX-003", "INV-IDX-004"])
 
 
 class RunInvariantNegatives(unittest.TestCase):
@@ -501,7 +509,7 @@ class RunInvariantNegatives(unittest.TestCase):
     def test_registry_covers_run_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "RUN"),
-                         ["INV-RUN-001", "INV-RUN-002", "INV-RUN-003", "INV-RUN-004"])
+                         ["INV-RUN-001", "INV-RUN-002", "INV-RUN-003", "INV-RUN-004", "INV-RUN-005"])
 
 
 class DashboardGrading(unittest.TestCase):
@@ -539,7 +547,7 @@ class DashboardGrading(unittest.TestCase):
         out = buf.getvalue()
         for name in ("HEADER", "IDX_ENTRY", "RUN_ENTRY"):
             self.assertIn(name, out)
-        self.assertIn("UNK-0003", out)
+        self.assertIn("HEADER", out)
 
 
 class RecordInvariantNegatives(unittest.TestCase):
@@ -584,7 +592,7 @@ class RecordInvariantNegatives(unittest.TestCase):
     def test_registry_covers_record_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "REC"),
-                         ["INV-REC-001", "INV-REC-002", "INV-REC-003", "INV-REC-004"])
+                         ["INV-REC-001", "INV-REC-002", "INV-REC-003", "INV-REC-004", "INV-REC-005"])
 
 
 class VolumeInvariantNegatives(unittest.TestCase):
@@ -642,7 +650,7 @@ class VolumeInvariantNegatives(unittest.TestCase):
     def test_registry_covers_volume_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "VOL"),
-                         ["INV-VOL-001", "INV-VOL-002", "INV-VOL-003", "INV-VOL-004"])
+                         ["INV-VOL-001", "INV-VOL-002", "INV-VOL-003", "INV-VOL-004", "INV-VOL-005"])
 
 
 class AcceptanceGate(unittest.TestCase):
@@ -725,7 +733,7 @@ class MftInvariantNegatives(unittest.TestCase):
     def test_registry_covers_mft_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "MFT"),
-                         ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004"])
+                         ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004", "INV-MFT-005"])
 
     def test_all_transition_ids_are_covered(self) -> None:
         import json as _json
@@ -811,7 +819,7 @@ class LogInvariantNegatives(unittest.TestCase):
     def test_registry_covers_log_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "LOG"),
-                         ["INV-LOG-001", "INV-LOG-002", "INV-LOG-003", "INV-LOG-004"])
+                         ["INV-LOG-001", "INV-LOG-002", "INV-LOG-003", "INV-LOG-004", "INV-LOG-005"])
 
 
 class SysInvariantNegatives(unittest.TestCase):
@@ -865,7 +873,7 @@ class SysInvariantNegatives(unittest.TestCase):
     def test_registry_covers_sys_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "SYS"),
-                         ["INV-SYS-001", "INV-SYS-002", "INV-SYS-003", "INV-SYS-004"])
+                         ["INV-SYS-001", "INV-SYS-002", "INV-SYS-003", "INV-SYS-004", "INV-SYS-005"])
 
     def test_every_declared_area_is_exercised(self) -> None:
         rows = idl.load_registry(self.ws.root)
@@ -874,14 +882,31 @@ class SysInvariantNegatives(unittest.TestCase):
 
 
 class StrictMode(unittest.TestCase):
-    def test_strict_fails_while_unknown_ranges_remain(self) -> None:
+    def test_strict_passes_when_everything_is_explained(self) -> None:
         import contextlib
         import io
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             rc = dashboard.main(["--root", str(ROOT), "--strict"])
+        self.assertEqual(rc, 0)
+        self.assertIn("strict ok", buf.getvalue())
+
+    def test_strict_fails_when_an_unknown_range_returns(self) -> None:
+        ws = Workspace()
+        self.addCleanup(ws.close)
+        path = ws.root / "invariants" / "unknowns.tsv"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "UNK-9005\tHEADER\t0x0000\t3\tprobe\n",
+            encoding="utf-8",
+        )
+        import contextlib
+        import io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = dashboard.main(["--root", str(ws.root), "--strict"])
         self.assertEqual(rc, 1)
-        self.assertIn("UNK-0001", buf.getvalue())
+        self.assertIn("UNK-9005", buf.getvalue())
 
     def test_header_has_no_undeclared_gap(self) -> None:
         structs, _ = idl.load_schema(ROOT)
@@ -893,12 +918,10 @@ class StrictMode(unittest.TestCase):
 
     def test_strict_findings_empty_when_everything_is_explained(self) -> None:
         metrics = dashboard.compute(ROOT)
-        metrics["unknowns"]["ids"] = []
         self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
 
     def test_strict_findings_lists_pending_and_uncovered(self) -> None:
         metrics = dashboard.compute(ROOT)
-        metrics["unknowns"]["ids"] = []
         metrics["invariants"]["pending"] = 1
         metrics["transitions"]["uncovered"] = 2
         findings = dashboard.strict_findings(ROOT, metrics)
@@ -956,7 +979,8 @@ class HeaderRoundNegatives(unittest.TestCase):
         structs, _ = idl.load_schema(self.ws.root)
         rows = dashboard._struct_breakdown(self.ws.root, structs)
         header = next(r for r in rows if r["struct"] == "HEADER")
-        self.assertEqual(header["known_bytes"], 512 - 3)
+        self.assertEqual(header["known_bytes"], 512)
+        self.assertEqual(header["unknown_bytes"], 0)
 
 
 class SchemaParser(unittest.TestCase):
