@@ -23,7 +23,7 @@ non-zero on findings.
 | `layout.py` | shared struct byte view (field offsets, big-endian, signed by `i*` type) |
 | `check_header_invariants.py` | executable checks `INV-HDR-001`, `INV-HDR-002` against a reproduced fixture (`--manifest`, `--input`, `--only`) |
 | `spec_values.py` | shared machine-readable constants (marker signature, entry prefix) for generator and checks |
-| `dashboard.py` | completeness metrics over schema bytes, value sets, invariants, transitions; fails on regressions against `reports/baseline.json` (`--update-baseline`, `--json`, `--explain` per-struct breakdown) |
+| `dashboard.py` | completeness metrics over schema bytes, value sets, invariants, transitions; fails on regressions against `reports/baseline.json` (`--update-baseline`, `--json`, `--explain` per-struct breakdown, `--strict` target gate) |
 
 Local run:
 
@@ -35,6 +35,6 @@ Local run:
     python3 tools/check_index_invariants.py
     python3 tools/check_run_invariants.py
     python3 tools/check_record_invariants.py
-    python3 tools/dashboard.py
+    python3 tools/dashboard.py            # --strict fails while any unknown remains
     python3 tools/acceptance.py     # add --with-tests for the full verdict
     python3 -m unittest discover -s tests

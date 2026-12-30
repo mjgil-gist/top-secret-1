@@ -873,6 +873,38 @@ class SysInvariantNegatives(unittest.TestCase):
         self.assertEqual(areas, check_registry.AREAS)
 
 
+class StrictMode(unittest.TestCase):
+    def test_strict_fails_while_unknown_ranges_remain(self) -> None:
+        import contextlib
+        import io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = dashboard.main(["--root", str(ROOT), "--strict"])
+        self.assertEqual(rc, 1)
+        self.assertIn("UNK-0001", buf.getvalue())
+
+    def test_header_has_no_undeclared_gap(self) -> None:
+        structs, _ = idl.load_schema(ROOT)
+        rows = dashboard._struct_breakdown(ROOT, structs)
+        self.assertTrue(all(r["undeclared_gap_bytes"] == 0 for r in rows), rows)
+
+    def test_no_enumerated_value_is_left_unexplained(self) -> None:
+        self.assertEqual(dashboard.compute(ROOT)["value_sets"]["meaning_unknown"], 0)
+
+    def test_strict_findings_empty_when_everything_is_explained(self) -> None:
+        metrics = dashboard.compute(ROOT)
+        metrics["unknowns"]["ids"] = []
+        self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
+
+    def test_strict_findings_lists_pending_and_uncovered(self) -> None:
+        metrics = dashboard.compute(ROOT)
+        metrics["unknowns"]["ids"] = []
+        metrics["invariants"]["pending"] = 1
+        metrics["transitions"]["uncovered"] = 2
+        findings = dashboard.strict_findings(ROOT, metrics)
+        self.assertEqual(len(findings), 2, findings)
+
+
 class SchemaParser(unittest.TestCase):
     def test_type_sizes(self) -> None:
         self.assertEqual(idl.type_size("u8"), 1)

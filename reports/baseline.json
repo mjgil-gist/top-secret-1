@@ -18,7 +18,7 @@
     "uncovered": 0
   },
   "unknowns": {
-    "count": 9,
+    "count": 13,
     "ids": [
       "UNK-0001",
       "UNK-0002",
@@ -28,13 +28,17 @@
       "UNK-0006",
       "UNK-0007",
       "UNK-0008",
-      "UNK-0009"
+      "UNK-0009",
+      "UNK-0010",
+      "UNK-0011",
+      "UNK-0012",
+      "UNK-0013"
     ]
   },
   "value_sets": {
-    "known_ratio": 0.6667,
-    "meaning_known": 30,
-    "meaning_unknown": 15,
+    "known_ratio": 1.0,
+    "meaning_known": 45,
+    "meaning_unknown": 0,
     "total_values": 45
   }
 }

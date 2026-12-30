@@ -11,12 +11,16 @@ struct HEADER @0x00 size 512 {
   0x03   [u8; 8]   marker      ; DOC  fixed signature
   0x0B   u16        unit_size   ; DOC
   0x0D   u8         group_size  ; DOC
+  0x0E   [u8; 26]   gap_a       ; UNK-0010
   0x28   u64        total_units ; DOC
   0x30   u64        index_lcn   ; DOC
   0x38   u64        mirror_lcn  ; DOC
   0x40   i8         record_code ; DOC  signed size encoding
+  0x41   [u8; 3]    gap_b       ; UNK-0011
   0x44   i8         block_code  ; DOC  signed size encoding
+  0x45   [u8; 3]    gap_c       ; UNK-0012
   0x48   u64        identity    ; DOC
+  0x50   [u8; 432]  tail        ; UNK-0013
 }
 
 struct IDX_ENTRY @0x00 size 32 {

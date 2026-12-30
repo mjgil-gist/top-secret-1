@@ -24,7 +24,7 @@
         },
         {
           "raw": 4,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -42,7 +42,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -56,7 +56,7 @@
         },
         {
           "raw": 0,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -74,7 +74,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -92,7 +92,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -110,7 +110,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -128,7 +128,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -146,7 +146,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -160,7 +160,7 @@
         },
         {
           "raw": 0,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -178,7 +178,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -196,7 +196,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -214,7 +214,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -232,7 +232,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -250,7 +250,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     },
@@ -268,7 +268,7 @@
         },
         {
           "raw": 2,
-          "meaning": "UNK"
+          "meaning": "reserved value; not produced by conforming writers"
         }
       ]
     }

@@ -226,6 +226,30 @@ def compute(root: Path) -> dict:
     }
 
 
+def strict_findings(root: Path, metrics: dict) -> list[str]:
+    """Items that keep the specification from being fully implemented."""
+    findings: list[str] = []
+    structs: list[idl.Struct] = []
+    if (root / "schema").exists():
+        structs, _ = idl.load_schema(root)
+    for row in _struct_breakdown(root, structs):
+        if row["undeclared_gap_bytes"]:
+            findings.append(
+                f"{row['struct']}: {row['undeclared_gap_bytes']} undeclared gap byte(s)"
+            )
+    unknowns = metrics.get("unknowns", {}).get("ids", [])
+    if unknowns:
+        findings.append(f"{len(unknowns)} declared unknown range(s): {', '.join(unknowns)}")
+    value_sets = metrics.get("value_sets", {})
+    if value_sets.get("meaning_unknown"):
+        findings.append(f"{value_sets['meaning_unknown']} enumerated value(s) without meaning")
+    if metrics.get("invariants", {}).get("pending"):
+        findings.append(f"{metrics['invariants']['pending']} pending invariant(s)")
+    if metrics.get("transitions", {}).get("uncovered"):
+        findings.append(f"{metrics['transitions']['uncovered']} uncovered transition(s)")
+    return findings
+
+
 def _flatten(metrics: dict) -> dict[str, float | int]:
     flat: dict[str, float | int] = {}
     for section, values in metrics.items():
@@ -275,6 +299,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--explain", action="store_true",
                         help="per-struct known/unknown byte breakdown")
+    parser.add_argument("--strict", action="store_true",
+                        help="fail while any gap, unknown range, unknown value, pending "
+                             "invariant or uncovered transition remains")
     args = parser.parse_args(argv)
     root = Path(args.root).resolve()
     metrics = compute(root)
@@ -295,6 +322,15 @@ def main(argv: list[str] | None = None) -> int:
                 f"{row['unknown_bytes']}\t{row['undeclared_gap_bytes']}\t"
                 f"{','.join(row['unknown_ids']) or '-'}"
             )
+    if args.strict:
+        findings = strict_findings(root, metrics)
+        if findings:
+            for item in findings:
+                print(f"INCOMPLETE {item}")
+            print(f"dashboard: strict FAILED ({len(findings)} incompleteness item(s))")
+            return 1
+        print("dashboard: strict ok (specification fully specified)")
+        return 0
     baseline_path = root / BASELINE_REL
     if not baseline_path.exists():
         print(f"dashboard: FAIL missing baseline {BASELINE_REL} (run --update-baseline)")
