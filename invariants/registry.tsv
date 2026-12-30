@@ -50,3 +50,9 @@ INV-ATT-002	ATT	A	record length covers the header and is aligned to 8 bytes	tool
 INV-ATT-003	ATT	A	the resident flag is either 0 (resident) or 1 (non-resident)	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
 INV-ATT-004	ATT	B	name offset is zero when the name is absent and after the header otherwise	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
 INV-ATT-005	ATT	A	attribute flags belong to the enumerated value set	tools/check_attribute_invariants.py	corpus/manifests/attr-001.json	DOC
+INV-ATT-006	ATT	A	resident value length is non-zero	tools/check_resident_invariants.py	corpus/manifests/res-001.json	DOC
+INV-ATT-007	ATT	A	resident value offset starts after the attribute header plus body and reserved is zero	tools/check_resident_invariants.py	corpus/manifests/res-001.json	DOC
+INV-ATT-008	ATT	A	resident flags belong to the enumerated value set	tools/check_resident_invariants.py	corpus/manifests/res-001.json	DOC
+INV-ATT-009	ATT	A	the VCN range is ordered, starting at or below the last VCN	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC
+INV-ATT-010	ATT	A	allocated size >= real size >= initialized size	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC
+INV-ATT-011	ATT	B	runlist offset starts after the non-resident body and pad regions are zero	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC

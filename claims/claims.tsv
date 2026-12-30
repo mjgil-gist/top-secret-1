@@ -96,6 +96,20 @@ F-ATTRIBUTE_HEADER.name_length	field	ATTRIBUTE_HEADER.name_length	ATTRIBUTE_HEAD
 F-ATTRIBUTE_HEADER.name_offset	field	ATTRIBUTE_HEADER.name_offset	ATTRIBUTE_HEADER.name_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 F-ATTRIBUTE_HEADER.flags	field	ATTRIBUTE_HEADER.flags	ATTRIBUTE_HEADER.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 F-ATTRIBUTE_HEADER.attribute_id	field	ATTRIBUTE_HEADER.attribute_id	ATTRIBUTE_HEADER.attribute_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
+F-RESIDENT_ATTRIBUTE.value_length	field	RESIDENT_ATTRIBUTE.value_length	RESIDENT_ATTRIBUTE.value_length declared with provenance DOC	unverified		
+F-RESIDENT_ATTRIBUTE.value_offset	field	RESIDENT_ATTRIBUTE.value_offset	RESIDENT_ATTRIBUTE.value_offset declared with provenance DOC	unverified		
+F-RESIDENT_ATTRIBUTE.resident_flags	field	RESIDENT_ATTRIBUTE.resident_flags	RESIDENT_ATTRIBUTE.resident_flags declared with provenance DOC	unverified		
+F-RESIDENT_ATTRIBUTE.reserved	field	RESIDENT_ATTRIBUTE.reserved	RESIDENT_ATTRIBUTE.reserved declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.start_vcn	field	NON_RESIDENT_ATTRIBUTE.start_vcn	NON_RESIDENT_ATTRIBUTE.start_vcn declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.last_vcn	field	NON_RESIDENT_ATTRIBUTE.last_vcn	NON_RESIDENT_ATTRIBUTE.last_vcn declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.runlist_offset	field	NON_RESIDENT_ATTRIBUTE.runlist_offset	NON_RESIDENT_ATTRIBUTE.runlist_offset declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.compression_unit	field	NON_RESIDENT_ATTRIBUTE.compression_unit	NON_RESIDENT_ATTRIBUTE.compression_unit declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.pad	field	NON_RESIDENT_ATTRIBUTE.pad	NON_RESIDENT_ATTRIBUTE.pad declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.allocated_size	field	NON_RESIDENT_ATTRIBUTE.allocated_size	NON_RESIDENT_ATTRIBUTE.allocated_size declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.real_size	field	NON_RESIDENT_ATTRIBUTE.real_size	NON_RESIDENT_ATTRIBUTE.real_size declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.initialized_size	field	NON_RESIDENT_ATTRIBUTE.initialized_size	NON_RESIDENT_ATTRIBUTE.initialized_size declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.compressed_size	field	NON_RESIDENT_ATTRIBUTE.compressed_size	NON_RESIDENT_ATTRIBUTE.compressed_size declared with provenance DOC	unverified		
+F-NON_RESIDENT_ATTRIBUTE.reserved	field	NON_RESIDENT_ATTRIBUTE.reserved	NON_RESIDENT_ATTRIBUTE.reserved declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -175,6 +189,8 @@ V-ATTRIBUTE_HEADER.flags=1	enum	ATTRIBUTE_HEADER.flags=1	ATTRIBUTE_HEADER.flags=
 V-ATTRIBUTE_HEADER.flags=16384	enum	ATTRIBUTE_HEADER.flags=16384	ATTRIBUTE_HEADER.flags=16384 means encrypted attribute	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 V-ATTRIBUTE_HEADER.flags=32768	enum	ATTRIBUTE_HEADER.flags=32768	ATTRIBUTE_HEADER.flags=32768 means sparse attribute	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 V-ATTRIBUTE_HEADER.flags=49152	enum	ATTRIBUTE_HEADER.flags=49152	ATTRIBUTE_HEADER.flags=49152 means sparse and encryption flags together are reserved	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
+V-RESIDENT_ATTRIBUTE.resident_flags=0	enum	RESIDENT_ATTRIBUTE.resident_flags=0	RESIDENT_ATTRIBUTE.resident_flags=0 means no flags set	unverified		
+V-RESIDENT_ATTRIBUTE.resident_flags=1	enum	RESIDENT_ATTRIBUTE.resident_flags=1	RESIDENT_ATTRIBUTE.resident_flags=1 means indexed attribute	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -226,6 +242,12 @@ I-INV-ATT-002	invariant	INV-ATT-002	INV-ATT-002: record length covers the header
 I-INV-ATT-003	invariant	INV-ATT-003	INV-ATT-003: the resident flag is either 0 (resident) or 1 (non-resident)	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 I-INV-ATT-004	invariant	INV-ATT-004	INV-ATT-004: name offset is zero when the name is absent and after the header otherwise	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
 I-INV-ATT-005	invariant	INV-ATT-005	INV-ATT-005: attribute flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403	https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786
+I-INV-ATT-006	invariant	INV-ATT-006	INV-ATT-006: resident value length is non-zero	unverified		
+I-INV-ATT-007	invariant	INV-ATT-007	INV-ATT-007: resident value offset starts after the attribute header plus body and reserved is zero	unverified		
+I-INV-ATT-008	invariant	INV-ATT-008	INV-ATT-008: resident flags belong to the enumerated value set	unverified		
+I-INV-ATT-009	invariant	INV-ATT-009	INV-ATT-009: the VCN range is ordered, starting at or below the last VCN	unverified		
+I-INV-ATT-010	invariant	INV-ATT-010	INV-ATT-010: allocated size >= real size >= initialized size	unverified		
+I-INV-ATT-011	invariant	INV-ATT-011	INV-ATT-011: runlist offset starts after the non-resident body and pad regions are zero	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

@@ -131,3 +131,23 @@ struct ATTRIBUTE_HEADER @0x00 size 16 {
   0x0C   u16        flags         ; DOC  enumerated unsigned value set
   0x0E   u16        attribute_id  ; DOC  per-record attribute instance id
 }
+
+struct RESIDENT_ATTRIBUTE @0x00 size 8 {
+  0x00   u32        value_length   ; DOC
+  0x04   u16        value_offset   ; DOC
+  0x06   u8         resident_flags ; DOC  enumerated unsigned value set
+  0x07   u8         reserved       ; DOC  reserved region, zero-filled
+}
+
+struct NON_RESIDENT_ATTRIBUTE @0x00 size 64 {
+  0x00   u64        start_vcn        ; DOC
+  0x08   u64        last_vcn         ; DOC
+  0x10   u16        runlist_offset   ; DOC
+  0x12   u16        compression_unit ; DOC
+  0x14   u32        pad              ; DOC  alignment padding, zero-filled
+  0x18   u64        allocated_size   ; DOC
+  0x20   u64        real_size        ; DOC
+  0x28   u64        initialized_size ; DOC
+  0x30   u64        compressed_size  ; DOC
+  0x38   [u8; 8]    reserved         ; DOC  reserved region, zero-filled
+}

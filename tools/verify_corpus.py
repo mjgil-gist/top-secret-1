@@ -93,6 +93,17 @@ PARAM_FLAGS = {
     "name_length": "--name-length",
     "name_offset": "--name-offset",
     "attribute_id": "--attribute-id",
+    "value_length": "--value-length",
+    "value_offset": "--value-offset",
+    "resident_flags": "--resident-flags",
+    "start_vcn": "--start-vcn",
+    "last_vcn": "--last-vcn",
+    "runlist_offset": "--runlist-offset",
+    "compression_unit": "--compression-unit",
+    "allocated_size": "--allocated-size",
+    "real_size": "--real-size",
+    "initialized_size": "--initialized-size",
+    "compressed_size": "--compressed-size",
 }
 
 

@@ -1,0 +1,30 @@
+{
+  "fixture_id": "nonres-001",
+  "description": "abstract non-resident attribute body fixture: two-VCN range, allocated 4096 / real 2048, session seed 1",
+  "structure": "NON_RESIDENT_ATTRIBUTE",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_nonresident.py",
+    "sha256": "737a2b4c482d2bb36fcc848affbde944a8b092a1def5edb89bbbc580c4d31d64"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "NON_RESIDENT_ATTRIBUTE"},
+  "seed": 1,
+  "parameters": {
+    "start_vcn": 0,
+    "last_vcn": 1,
+    "runlist_offset": 64,
+    "compression_unit": 0,
+    "allocated_size": 4096,
+    "real_size": 2048,
+    "initialized_size": 2048,
+    "compressed_size": 4096
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 64,
+      "sha256": "ae73cad0b6cab81cbb0eb6a47a304b900c0b9f8ffc8d34007e549dc8ebbcf84e",
+      "published": false
+    }
+  ]
+}

@@ -437,6 +437,20 @@
           "meaning": "sparse and encryption flags together are reserved"
         }
       ]
+    },
+    {
+      "field": "RESIDENT_ATTRIBUTE.resident_flags",
+      "type": "u8",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "indexed attribute"
+        }
+      ]
     }
   ]
 }

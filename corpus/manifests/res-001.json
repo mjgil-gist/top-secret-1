@@ -1,0 +1,25 @@
+{
+  "fixture_id": "res-001",
+  "description": "abstract resident attribute body fixture: indexed 16-byte value after the attribute header, session seed 1",
+  "structure": "RESIDENT_ATTRIBUTE",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_resident.py",
+    "sha256": "9cb2a7df2e2c2572a07115401dc06a70b86c5481f9534d245f8201b1a7a6f45a"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "RESIDENT_ATTRIBUTE"},
+  "seed": 1,
+  "parameters": {
+    "value_length": 16,
+    "value_offset": 24,
+    "resident_flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 8,
+      "sha256": "94dc37cb477e4a594d0aad8723d236753328a144ad242bd9c02160f9d80941e8",
+      "published": false
+    }
+  ]
+}
