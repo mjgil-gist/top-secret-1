@@ -2,6 +2,7 @@
 
 Deterministic generator scripts and manifests only; no binary artifacts.
 
+- `generators/generate_index.py` writes one index-entry image.
 - `generators/generate_header.py` writes a fixed-size header image whose bytes
   follow the declared struct; parameters and seed fully determine the output.
 - `manifests/*.json` pin the generator hash, parameters, seed, output size and

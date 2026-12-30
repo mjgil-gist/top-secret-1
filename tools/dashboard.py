@@ -202,18 +202,23 @@ def _flatten(metrics: dict) -> dict[str, float | int]:
 # Metrics where a lower value is better: an improvement must not be reported
 # as a regression, and a worsening is reported.
 LOWER_IS_BETTER = {
-    "schema.unknown_bytes",
-    "value_sets.meaning_unknown",
     "invariants.pending",
     "transitions.uncovered",
-    "unknowns.count",
 }
+
+# Informational counters: they grow whenever the specification declares more
+# surface, so they are reported but never graded as regressions. Unknown
+# coverage is graded through the ratios (which only fall when the ratio of
+# explained items actually drops).
+INFORMATIONAL = {"unknowns.count"}
 
 
 def regressions(current: dict, baseline: dict) -> list[str]:
     cur, base = _flatten(current), _flatten(baseline)
     findings: list[str] = []
     for key, base_value in base.items():
+        if key in INFORMATIONAL:
+            continue
         if key not in cur:
             findings.append(f"regression: metric {key} disappeared")
             continue

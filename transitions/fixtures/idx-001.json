@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: an index entry resolves to an in-bounds unit range; bytes are reproduced from corpus/manifests/idx-001.json",
+  "transitions": ["T-001"],
+  "fixture": "corpus/manifests/idx-001.json"
+}

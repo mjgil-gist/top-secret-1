@@ -1,4 +1,10 @@
 {
   "note": "Operational transitions are recorded here as abstract clause placeholders. A transition entry is covered only when a fixture under transitions/fixtures/ names its id.",
-  "transitions": []
+  "transitions": [
+    {
+      "id": "T-001",
+      "area": "IDX",
+      "statement": "an index entry resolves to an in-bounds unit range of the declared header geometry"
+    }
+  ]
 }

@@ -11,6 +11,8 @@ non-zero on findings.
 | `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
 | `sanitize.py` | abstract-format gate; reports location and rule only, never content |
 | `verify_corpus.py` | re-runs generators and checks manifest hashes against the schema |
+| `check_index_invariants.py` | executable checks `INV-IDX-001`..`003`; flags validated against `schema/enums.json` |
+| `layout.py` | shared struct byte view (field offsets, big-endian, signed by `i*` type) |
 | `check_header_invariants.py` | executable checks `INV-HDR-001`, `INV-HDR-002` against a reproduced fixture (`--manifest`, `--input`, `--only`) |
 | `spec_values.py` | shared machine-readable constants (marker signature, entry prefix) for generator and checks |
 | `dashboard.py` | completeness metrics over schema bytes, value sets, invariants, transitions; fails on regressions against `reports/baseline.json` (`--update-baseline`, `--json`) |
@@ -22,5 +24,6 @@ Local run:
     python3 tools/sanitize.py
     python3 tools/verify_corpus.py
     python3 tools/check_header_invariants.py
+    python3 tools/check_index_invariants.py
     python3 tools/dashboard.py
     python3 -m unittest discover -s tests

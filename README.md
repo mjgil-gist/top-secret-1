@@ -29,5 +29,6 @@ Run the gates:
     python3 tools/sanitize.py
     python3 tools/verify_corpus.py
     python3 tools/check_header_invariants.py
+    python3 tools/check_index_invariants.py
     python3 tools/dashboard.py
     python3 -m unittest discover -s tests

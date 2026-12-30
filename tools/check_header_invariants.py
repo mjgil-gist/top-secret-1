@@ -24,32 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import idl  # noqa: E402
 import spec_values  # noqa: E402
 
-INT_FORMATS = {1: ("b", "B"), 2: ("h", "H"), 4: ("i", "I"), 8: ("q", "Q")}
-
-
-class View:
-    """Byte view of one struct instance with field accessors."""
-
-    def __init__(self, struct: idl.Struct, data: bytes) -> None:
-        self.struct = struct
-        self.data = data
-
-    def raw(self, name: str) -> bytes:
-        f = self.struct.field_named(name)
-        if f is None:
-            raise KeyError(f"schema: struct {self.struct.name} has no field {name}")
-        if f.end > len(self.data):
-            raise ValueError(f"data too short for {self.struct.name}.{name}")
-        return self.data[f.offset : f.end]
-
-    def integer(self, name: str) -> int:
-        f = self.struct.field_named(name)
-        if f is None:
-            raise KeyError(f"schema: struct {self.struct.name} has no field {name}")
-        raw = self.raw(name)
-        signed, unsigned = INT_FORMATS[f.size]
-        fmt = signed if f.type_repr.startswith("i") else unsigned
-        return int.from_bytes(raw, "big", signed=(fmt == signed))
+from layout import View  # noqa: E402,F401  (re-exported for callers)
 
 
 def check_inv_hdr_001(view: View) -> list[str]:

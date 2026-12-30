@@ -1,0 +1,30 @@
+{
+  "fixture_id": "idx-001",
+  "description": "abstract index-entry fixture: single run range, session seed 1",
+  "structure": "IDX_ENTRY",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_index.py",
+    "sha256": "5f6418d7d5df0862b2ec81332278d9d3e68ec5ddae030f4cf6da02b8c23186e8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "IDX_ENTRY"
+  },
+  "seed": 1,
+  "parameters": {
+    "lcn_start": 64,
+    "length_units": 8,
+    "flags": 1,
+    "run_offset": 0,
+    "identity": 4660
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 32,
+      "sha256": "a8d33ea05575e8582c90481034bb94a2d8b96b9c18dd4a9ffd19209f52e52655",
+      "published": false
+    }
+  ]
+}

@@ -1,3 +1,6 @@
 id	area	tier	statement	check	fixture	provenance
 INV-HDR-001	HDR	A	header signature matches expected marker	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
 INV-HDR-002	HDR	A	unit size is a power of two and >= group size	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-IDX-001	IDX	A	index entry covers at least one unit	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
+INV-IDX-002	IDX	A	index entry flags belong to the enumerated value set	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
+INV-IDX-003	IDX	B	index entry range does not overflow the unit index space	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC

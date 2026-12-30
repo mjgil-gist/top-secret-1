@@ -38,6 +38,10 @@ PARAM_FLAGS = {
     "mirror_lcn": "--mirror-lcn",
     "record_code": "--record-code",
     "block_code": "--block-code",
+    "lcn_start": "--lcn-start",
+    "length_units": "--length-units",
+    "flags": "--flags",
+    "run_offset": "--run-offset",
 }
 
 

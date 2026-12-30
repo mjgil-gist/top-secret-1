@@ -11,6 +11,15 @@
       ]
     },
     {
+      "field": "IDX_ENTRY.flags",
+      "type": "u32",
+      "values": [
+        {"raw": 0, "meaning": "no flags set"},
+        {"raw": 1, "meaning": "run occupies a single allocated unit range"},
+        {"raw": 2, "meaning": "UNK"}
+      ]
+    },
+    {
       "field": "HEADER.block_code",
       "type": "i8",
       "values": [

@@ -6,6 +6,8 @@ deliberate defect, so a gate that silently stops working fails here.
 
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import shutil
 import sys
@@ -18,6 +20,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import check_provenance  # noqa: E402
 import check_header_invariants  # noqa: E402
+import check_index_invariants  # noqa: E402
 import check_registry  # noqa: E402
 import dashboard  # noqa: E402
 import idl  # noqa: E402
@@ -75,6 +78,15 @@ class RepoGates(unittest.TestCase):
 
     def test_header_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_header_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_index_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_index_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_dashboard_grades_ratios_not_absolute_unknowns(self) -> None:
+        metrics = dashboard.compute(ROOT)
+        self.assertGreater(metrics["schema"]["known_ratio"], 0)
+        self.assertEqual(metrics["transitions"]["covered_ratio"], 1.0)
+        self.assertEqual(metrics["invariants"]["implemented_ratio"], 1.0)
 
     def test_dashboard_main_exits_zero(self) -> None:
         self.assertEqual(dashboard.main(["--root", str(ROOT)]), 0)
@@ -257,10 +269,11 @@ class DashboardNegatives(unittest.TestCase):
     def test_override_forces_value_unknown(self) -> None:
         path = self.ws.root / "reports" / "overrides.json"
         data = json.loads(path.read_text(encoding="utf-8"))
+        before = dashboard.compute(self.ws.root)["value_sets"]["meaning_known"]
         data["unknown_values"] = ["HEADER.record_code=-1"]
         path.write_text(json.dumps(data), encoding="utf-8")
-        metrics = dashboard.compute(self.ws.root)
-        self.assertEqual(metrics["value_sets"]["meaning_known"], 1)
+        after = dashboard.compute(self.ws.root)["value_sets"]["meaning_known"]
+        self.assertEqual(after, before - 1)
 
     def test_transition_fixture_counts_coverage(self) -> None:
         (self.ws.root / "transitions" / "fixtures" / "t.json").write_text(
@@ -316,7 +329,8 @@ class HeaderInvariantNegatives(unittest.TestCase):
         data[0x03] ^= 0xFF
         probe = self.ws.root / "scratch-probe.bin"
         probe.write_bytes(bytes(data))
-        import contextlib, io
+        import contextlib
+        import io
         with contextlib.redirect_stdout(io.StringIO()):
             rc = check_header_invariants.main(
                 ["--root", str(self.ws.root), "--input", str(probe), "--only", "INV-HDR-001"]
@@ -329,6 +343,62 @@ class HeaderInvariantNegatives(unittest.TestCase):
             self.assertNotEqual(row["check"], "pending", row["id"])
             self.assertTrue((self.ws.root / row["check"]).is_file(), row["check"])
             self.assertTrue((self.ws.root / row["fixture"]).is_file(), row["fixture"])
+
+
+class IndexInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "IDX_ENTRY")
+
+    def _bytes(self, **overrides) -> bytes:
+        base = check_index_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "idx-001.json"
+        )
+        data = bytearray(base)
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                     signed=f.type_repr.startswith("i"))
+        return bytes(data)
+
+    def _view(self, data: bytes):
+        from layout import View
+        return View(self.struct, data, root=self.ws.root)
+
+    def test_zero_length_is_reported(self) -> None:
+        findings = check_index_invariants.check_inv_idx_001(self._view(self._bytes(length_units=0)))
+        self.assertTrue(any("INV-IDX-001" in f for f in findings), findings)
+
+    def test_unknown_flag_value_is_reported(self) -> None:
+        findings = check_index_invariants.check_inv_idx_002(self._view(self._bytes(flags=4)))
+        self.assertTrue(any("INV-IDX-002" in f for f in findings), findings)
+
+    def test_declared_flag_value_passes(self) -> None:
+        self.assertEqual(
+            check_index_invariants.check_inv_idx_002(self._view(self._bytes(flags=0))), []
+        )
+
+    def test_range_overflow_is_reported(self) -> None:
+        from layout import View
+        view = View(self.struct, self._bytes(lcn_start=(1 << 64) - 1, length_units=2),
+                    root=self.ws.root)
+        view.unit_limit = 64
+        findings = check_index_invariants.check_inv_idx_003(view)
+        self.assertTrue(any("INV-IDX-003" in f for f in findings), findings)
+
+    def test_unit_limit_is_enforced(self) -> None:
+        from layout import View
+        view = View(self.struct, self._bytes(lcn_start=100, length_units=8),
+                    root=self.ws.root, unit_limit=64)
+        self.assertTrue(check_index_invariants.check_inv_idx_003(view))
+
+    def test_registry_covers_index_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "IDX"),
+                         ["INV-IDX-001", "INV-IDX-002", "INV-IDX-003"])
 
 
 class SchemaParser(unittest.TestCase):
