@@ -163,6 +163,42 @@
           "meaning": "UNK"
         }
       ]
+    },
+    {
+      "field": "VOLUME_INFO.flags",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "volume marked for verification"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
+    },
+    {
+      "field": "VOLUME_INFO.state",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "clean"
+        },
+        {
+          "raw": 1,
+          "meaning": "dirty"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
     }
   ]
 }

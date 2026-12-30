@@ -14,14 +14,14 @@ Usage:
 
 from __future__ import annotations
 
-import argparse
-import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-import idl  # noqa: E402
+from invariant_runner import main as _runner_main  # noqa: E402
+from invariant_runner import run_all as _runner_run_all  # noqa: E402
+
 import spec_values  # noqa: E402
 
 from layout import View  # noqa: E402,F401  (re-exported for callers)
@@ -55,96 +55,38 @@ CHECKS = {
     "INV-HDR-002": check_inv_hdr_002,
 }
 
+from invariant_runner import reproduce  # noqa: E402
 
-def _load_struct(root: Path) -> idl.Struct:
-    structs, errors = idl.load_schema(root)
-    if errors:
-        raise SystemExit("schema errors: " + "; ".join(errors))
-    struct = next((s for s in structs if s.name == spec_values.HEADER_STRUCT), None)
-    if struct is None:
-        raise SystemExit(f"struct {spec_values.HEADER_STRUCT} not declared")
-    return struct
+PARAM_FLAGS = {
+    "unit_size": "--unit-size",
+    "group_size": "--group-size",
+    "record_size": "--record-size",
+    "total_units": "--total-units",
+    "identity": "--identity",
+    "index_lcn": "--index-lcn",
+    "mirror_lcn": "--mirror-lcn",
+    "record_code": "--record-code",
+    "block_code": "--block-code",
+}
 
 
 def _reproduce(root: Path, manifest_path: Path) -> bytes:
-    import subprocess
-
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-    gen = root / manifest["generator"]["path"]
-    with __import__("tempfile").TemporaryDirectory() as tmp:
-        out = Path(tmp) / "fixture.bin"
-        cmd = [sys.executable, str(gen), "--out", str(out), "--seed", str(manifest["seed"])]
-        flags = {
-            "unit_size": "--unit-size",
-            "group_size": "--group-size",
-            "record_size": "--record-size",
-            "total_units": "--total-units",
-            "identity": "--identity",
-            "index_lcn": "--index-lcn",
-            "mirror_lcn": "--mirror-lcn",
-            "record_code": "--record-code",
-            "block_code": "--block-code",
-        }
-        for key, value in sorted(manifest["parameters"].items()):
-            if key in flags:
-                cmd += [flags[key], str(value)]
-        proc = subprocess.run(cmd, capture_output=True, text=True)
-        if proc.returncode != 0:
-            raise SystemExit(f"generator failed: {proc.stderr.strip()}")
-        return out.read_bytes()
+    return reproduce(root, manifest_path, PARAM_FLAGS)
 
 
 def run_all(view: View, only: str | None = None) -> dict[str, list[str]]:
-    results: dict[str, list[str]] = {}
-    for ident, fn in CHECKS.items():
-        if only and ident != only:
-            continue
-        try:
-            results[ident] = fn(view)
-        except (KeyError, ValueError) as exc:
-            results[ident] = [f"{ident}: {exc}"]
-    return results
+    return _runner_run_all(view, CHECKS, only)
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
-    parser.add_argument("--input", help="raw header image to check")
-    parser.add_argument("--manifest", help="reproduce the fixture pinned by this manifest")
-    parser.add_argument("--only", help="check a single invariant id")
-    args = parser.parse_args(argv)
-    root = Path(args.root).resolve()
-    if not args.input and not args.manifest:
-        args.manifest = str(root / "corpus" / "manifests" / "hdr-001.json")
-
-    struct = _load_struct(root)
-    if args.input:
-        data = Path(args.input).read_bytes()
-    else:
-        data = _reproduce(root, root / args.manifest if not Path(args.manifest).is_absolute()
-                          else Path(args.manifest))
-    if len(data) != struct.size:
-        print(f"FAIL fixture size {len(data)} != declared struct size {struct.size}")
-        return 1
-
-    view = View(struct, data)
-    results = run_all(view, args.only)
-    if not results:
-        print(f"FAIL no invariant matched {args.only!r}")
-        return 1
-    failed = 0
-    for ident, findings in sorted(results.items()):
-        if findings:
-            failed += 1
-            for item in findings:
-                print(f"FAIL {item}")
-        else:
-            print(f"ok {ident}")
-    if failed:
-        print(f"check_header_invariants: {failed} failing invariant(s)")
-        return 1
-    print("check_header_invariants: ok")
-    return 0
+    return _runner_main(
+        argv,
+        struct_name=spec_values.HEADER_STRUCT,
+        checks=CHECKS,
+        param_flags=PARAM_FLAGS,
+        tool_name="check_header_invariants",
+        default_manifest="hdr-001.json",
+    )
 
 
 if __name__ == "__main__":

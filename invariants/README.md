@@ -17,3 +17,6 @@ Run `python3 tools/dashboard.py --explain` for the per-struct byte split.
 
 The registry gate also requires that each row's `check` tool references the
 invariant id it claims to implement.
+
+Check tools share `tools/invariant_runner.py`; each area module only declares
+its struct name, parameter-to-flag map, `CHECKS` table and per-id functions.

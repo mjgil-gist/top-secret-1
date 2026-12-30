@@ -698,6 +698,32 @@ class MftInvariantNegatives(unittest.TestCase):
         self.assertTrue(expected.issubset(covered), expected - covered)
 
 
+class SharedRunner(unittest.TestCase):
+    def test_runner_reports_unknown_invariant(self) -> None:
+        import invariant_runner
+        from layout import View
+        structs, _ = idl.load_schema(ROOT)
+        struct = next(s for s in structs if s.name == "HEADER")
+        data = check_header_invariants._reproduce(ROOT, ROOT / "corpus/manifests/hdr-001.json")
+        view = View(struct, data, root=ROOT)
+        results = invariant_runner.run_all(view, check_header_invariants.CHECKS, "INV-HDR-001")
+        self.assertEqual(list(results), ["INV-HDR-001"])
+
+    def test_runner_enum_lookup_reads_schema(self) -> None:
+        import invariant_runner
+        values = invariant_runner.enumerated(ROOT, "VOLUME_INFO.state")
+        self.assertEqual(values, {0, 1, 2})
+
+    def test_every_registry_check_tool_exits_zero(self) -> None:
+        rows = idl.load_registry(ROOT)
+        tools = sorted({r["check"] for r in rows if r["check"] != "pending"})
+        self.assertTrue(tools)
+        for ref in tools:
+            import subprocess
+            proc = subprocess.run([sys.executable, str(ROOT / ref)], capture_output=True, text=True)
+            self.assertEqual(proc.returncode, 0, f"{ref}: {proc.stdout[-200:]}")
+
+
 class SchemaParser(unittest.TestCase):
     def test_type_sizes(self) -> None:
         self.assertEqual(idl.type_size("u8"), 1)

@@ -31,8 +31,8 @@
   },
   "value_sets": {
     "known_ratio": 0.6667,
-    "meaning_known": 18,
-    "meaning_unknown": 9,
-    "total_values": 27
+    "meaning_known": 22,
+    "meaning_unknown": 11,
+    "total_values": 33
   }
 }

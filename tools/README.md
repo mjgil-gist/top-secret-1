@@ -7,6 +7,7 @@ non-zero on findings.
 | tool | purpose |
 |---|---|
 | `acceptance.py` | single acceptance entry point: runs every gate and each registry-named check tool, prints one verdict per gate (`--json`, `--with-tests`) |
+| `invariant_runner.py` | shared check-tool boilerplate: enum lookup, fixture reproduction, `run_all`, CLI |
 | `idl.py` | parser for the schema layout definitions (shared, not a gate) |
 | `check_provenance.py` | every schema field and invariant row carries a valid tag |
 | `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
