@@ -6,6 +6,7 @@ deliberate defect, so a gate that silently stops working fails here.
 
 from __future__ import annotations
 
+import json
 import shutil
 import sys
 import tempfile
@@ -17,11 +18,12 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 import check_provenance  # noqa: E402
 import check_registry  # noqa: E402
+import dashboard  # noqa: E402
 import idl  # noqa: E402
 import sanitize  # noqa: E402
 import verify_corpus  # noqa: E402
 
-COPY_DIRS = ("schema", "invariants", "corpus", "tools")
+COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions")
 
 
 class Workspace:
@@ -65,6 +67,13 @@ class RepoGates(unittest.TestCase):
 
     def test_corpus_passes_on_repository(self) -> None:
         self.assertEqual(verify_corpus.check(ROOT), [])
+
+    def test_dashboard_matches_baseline_on_repository(self) -> None:
+        baseline = json.loads((ROOT / dashboard.BASELINE_REL).read_text(encoding="utf-8"))
+        self.assertEqual(dashboard.regressions(dashboard.compute(ROOT), baseline), [])
+
+    def test_dashboard_main_exits_zero(self) -> None:
+        self.assertEqual(dashboard.main(["--root", str(ROOT)]), 0)
 
 
 class ProvenanceNegatives(unittest.TestCase):
@@ -215,6 +224,52 @@ class CorpusNegatives(unittest.TestCase):
         )
         findings = verify_corpus.check(self.ws.root)
         self.assertTrue(any("published=false" in f for f in findings), findings)
+
+
+class DashboardNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_reports_regression_when_known_bytes_shrink(self) -> None:
+        self.ws.edit("schema/format.idl", "0x48   u64        identity    ; DOC",
+                     "0x48   u64        identity    ; UNK-0001")
+        findings = dashboard.regressions(dashboard.compute(self.ws.root),
+                                         json.loads((self.ws.root / dashboard.BASELINE_REL)
+                                                    .read_text(encoding="utf-8")))
+        self.assertTrue(any("schema.known_bytes" in f for f in findings), findings)
+
+    def test_improvement_in_unknown_bytes_is_not_a_regression(self) -> None:
+        self.ws.edit("schema/format.idl", "; INF", "; DOC")
+        findings = dashboard.regressions(dashboard.compute(self.ws.root),
+                                         json.loads((self.ws.root / dashboard.BASELINE_REL)
+                                                    .read_text(encoding="utf-8")))
+        self.assertEqual(findings, [])
+
+    def test_missing_baseline_fails(self) -> None:
+        (self.ws.root / dashboard.BASELINE_REL).unlink()
+        self.assertEqual(dashboard.main(["--root", str(self.ws.root)]), 1)
+
+    def test_override_forces_value_unknown(self) -> None:
+        path = self.ws.root / "reports" / "overrides.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["unknown_values"] = ["HEADER.record_code=-1"]
+        path.write_text(json.dumps(data), encoding="utf-8")
+        metrics = dashboard.compute(self.ws.root)
+        self.assertEqual(metrics["value_sets"]["meaning_known"], 1)
+
+    def test_transition_fixture_counts_coverage(self) -> None:
+        (self.ws.root / "transitions" / "fixtures" / "t.json").write_text(
+            json.dumps({"transitions": ["T-001"]}), encoding="utf-8")
+        (self.ws.root / "schema" / "transitions.json").write_text(
+            json.dumps({"transitions": [{"id": "T-001"}]}), encoding="utf-8")
+        metrics = dashboard.compute(self.ws.root)
+        self.assertEqual(metrics["transitions"]["covered"], 1)
+        self.assertEqual(metrics["transitions"]["expected"], 1)
+
+    def test_update_baseline_rewrites_file(self) -> None:
+        self.assertEqual(dashboard.main(["--root", str(self.ws.root), "--update-baseline"]), 0)
+        self.assertEqual(dashboard.main(["--root", str(self.ws.root)]), 0)
 
 
 class SchemaParser(unittest.TestCase):

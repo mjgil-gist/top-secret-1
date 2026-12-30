@@ -11,7 +11,7 @@ non-zero on findings.
 | `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
 | `sanitize.py` | abstract-format gate; reports location and rule only, never content |
 | `verify_corpus.py` | re-runs generators and checks manifest hashes against the schema |
-| `dashboard` | completeness metrics; fail on regressions (planned) |
+| `dashboard.py` | completeness metrics over schema bytes, value sets, invariants, transitions; fails on regressions against `reports/baseline.json` (`--update-baseline`, `--json`) |
 
 Local run:
 
@@ -19,4 +19,5 @@ Local run:
     python3 tools/check_registry.py
     python3 tools/sanitize.py
     python3 tools/verify_corpus.py
+    python3 tools/dashboard.py
     python3 -m unittest discover -s tests

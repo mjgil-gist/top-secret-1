@@ -1,0 +1,22 @@
+{
+  "schema": "schema/format.idl",
+  "note": "Machine-readable value sets. Each enumerated field lists the values that occur and the meaning the specification assigns; values without an assigned meaning are recorded with meaning UNK and counted as unknown.",
+  "enumerations": [
+    {
+      "field": "HEADER.record_code",
+      "type": "i8",
+      "values": [
+        {"raw": -1, "meaning": "single record per run entry"},
+        {"raw": 0, "meaning": "UNK"}
+      ]
+    },
+    {
+      "field": "HEADER.block_code",
+      "type": "i8",
+      "values": [
+        {"raw": -1, "meaning": "single cluster per run entry"},
+        {"raw": 0, "meaning": "UNK"}
+      ]
+    }
+  ]
+}

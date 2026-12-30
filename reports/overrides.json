@@ -1,0 +1,4 @@
+{
+  "note": "Optional coverage overrides. A value recorded here pins an enum value to UNK in the dashboard even if an earlier pass recorded a meaning; absent values are derived from schema/enums.json.",
+  "unknown_values": []
+}

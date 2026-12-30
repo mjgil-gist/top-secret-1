@@ -32,5 +32,7 @@ jobs:
         run: python3 tools/sanitize.py
       - name: Corpus manifest gate
         run: python3 tools/verify_corpus.py
+      - name: Completeness dashboard (fail on regression)
+        run: python3 tools/dashboard.py
       - name: Toolchain self-checks
         run: python3 -m unittest discover -s tests

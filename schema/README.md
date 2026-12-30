@@ -15,3 +15,10 @@ Layout subset understood by `tools/idl.py`:
   in `invariants/unknowns.tsv`.
 - Unknown regions may also be referenced from a comment line (`UNK-nnnn: ...`)
   when a field is declared with an inferred tag.
+
+Value sets and operational transitions are machine-readable companions:
+
+- `enums.json` — enumerated values per field with their assigned meaning;
+  values whose meaning is not yet assigned use `UNK`.
+- `transitions.json` — abstract transition ids; coverage is recorded by
+  `transitions/fixtures/*.json` naming those ids.
