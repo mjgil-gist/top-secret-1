@@ -5,7 +5,7 @@
   "generator_class": "public",
   "generator": {
     "path": "corpus/generators/generate_header.py",
-    "sha256": "ce591ce218a7e7f446945e75ed00ab547f4b89a73591363179b342da24da0f97"
+    "sha256": "e4b579677aec149044c3c3b32b92ceff360bb6bbb47a8d7ef4b6049d616d3951"
   },
   "schema": {
     "path": "schema/format.idl",

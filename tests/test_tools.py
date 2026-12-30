@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 import check_provenance  # noqa: E402
+import check_header_invariants  # noqa: E402
 import check_registry  # noqa: E402
 import dashboard  # noqa: E402
 import idl  # noqa: E402
@@ -72,6 +73,9 @@ class RepoGates(unittest.TestCase):
         baseline = json.loads((ROOT / dashboard.BASELINE_REL).read_text(encoding="utf-8"))
         self.assertEqual(dashboard.regressions(dashboard.compute(ROOT), baseline), [])
 
+    def test_header_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_header_invariants.main(["--root", str(ROOT)]), 0)
+
     def test_dashboard_main_exits_zero(self) -> None:
         self.assertEqual(dashboard.main(["--root", str(ROOT)]), 0)
 
@@ -125,7 +129,7 @@ class RegistryNegatives(unittest.TestCase):
     def test_rejects_missing_check_path(self) -> None:
         self.ws.edit(
             "invariants/registry.tsv",
-            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\tpending",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\ttools/check_header_invariants.py",
             "INV-HDR-001\tHDR\tA\theader signature matches expected marker\ttools/missing.py",
         )
         findings = check_registry.check(self.ws.root)
@@ -199,7 +203,7 @@ class CorpusNegatives(unittest.TestCase):
     def test_rejects_tampered_generator_hash(self) -> None:
         self.ws.edit(
             "corpus/manifests/hdr-001.json",
-            '"sha256": "ce591ce218a7e7f446945e75ed00ab547f4b89a73591363179b342da24da0f97"',
+            '"sha256": "e4b579677aec149044c3c3b32b92ceff360bb6bbb47a8d7ef4b6049d616d3951"',
             '"sha256": "' + "0" * 64 + '"',
         )
         findings = verify_corpus.check(self.ws.root)
@@ -270,6 +274,61 @@ class DashboardNegatives(unittest.TestCase):
     def test_update_baseline_rewrites_file(self) -> None:
         self.assertEqual(dashboard.main(["--root", str(self.ws.root), "--update-baseline"]), 0)
         self.assertEqual(dashboard.main(["--root", str(self.ws.root)]), 0)
+
+
+class HeaderInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def _view(self, data: bytes) -> "check_header_invariants.View":
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        struct = next(s for s in structs if s.name == "HEADER")
+        return check_header_invariants.View(struct, data)
+
+    def _baseline_bytes(self) -> bytes:
+        return check_header_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "hdr-001.json"
+        )
+
+    def test_marker_mismatch_is_reported(self) -> None:
+        data = bytearray(self._baseline_bytes())
+        data[0x03] ^= 0xFF
+        findings = check_header_invariants.check_inv_hdr_001(self._view(bytes(data)))
+        self.assertTrue(any("INV-HDR-001" in f for f in findings), findings)
+
+    def test_non_power_of_two_unit_size_is_reported(self) -> None:
+        data = bytearray(self._baseline_bytes())
+        data[0x0B:0x0D] = (0x0C).to_bytes(2, "big")
+        findings = check_header_invariants.check_inv_hdr_002(self._view(bytes(data)))
+        self.assertTrue(any("power of two" in f for f in findings), findings)
+
+    def test_unit_size_below_group_size_is_reported(self) -> None:
+        data = bytearray(self._baseline_bytes())
+        data[0x0B:0x0D] = (4).to_bytes(2, "big")
+        data[0x0D] = 8
+        findings = check_header_invariants.check_inv_hdr_002(self._view(bytes(data)))
+        self.assertTrue(any("< group_size" in f for f in findings), findings)
+
+    def test_cli_fails_on_corrupted_input(self) -> None:
+        data = bytearray(self._baseline_bytes())
+        data[0x03] ^= 0xFF
+        probe = self.ws.root / "scratch-probe.bin"
+        probe.write_bytes(bytes(data))
+        import contextlib, io
+        with contextlib.redirect_stdout(io.StringIO()):
+            rc = check_header_invariants.main(
+                ["--root", str(self.ws.root), "--input", str(probe), "--only", "INV-HDR-001"]
+            )
+        self.assertEqual(rc, 1)
+
+    def test_registry_points_checks_at_existing_tools(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        for row in rows:
+            self.assertNotEqual(row["check"], "pending", row["id"])
+            self.assertTrue((self.ws.root / row["check"]).is_file(), row["check"])
+            self.assertTrue((self.ws.root / row["fixture"]).is_file(), row["fixture"])
 
 
 class SchemaParser(unittest.TestCase):

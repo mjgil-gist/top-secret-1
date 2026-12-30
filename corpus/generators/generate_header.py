@@ -22,10 +22,11 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 import idl  # noqa: E402
+import spec_values  # noqa: E402
 
-STRUCT_NAME = "HEADER"
-MARKER = b"ABSTRACT"
-ENTRY_PREFIX = b"hdr"
+STRUCT_NAME = spec_values.HEADER_STRUCT
+MARKER = spec_values.MARKER
+ENTRY_PREFIX = spec_values.ENTRY_PREFIX
 
 
 def keystream(seed: int, length: int) -> bytes:

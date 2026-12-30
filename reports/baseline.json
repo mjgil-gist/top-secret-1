@@ -1,8 +1,8 @@
 {
   "invariants": {
-    "implemented": 0,
-    "implemented_ratio": 0.0,
-    "pending": 2,
+    "implemented": 2,
+    "implemented_ratio": 1.0,
+    "pending": 0,
     "total": 2
   },
   "schema": {
