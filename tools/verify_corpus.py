@@ -65,6 +65,9 @@ PARAM_FLAGS = {
     "link_count": "--link-count",
     "attr_list_offset": "--attr-list-offset",
     "used_size": "--used-size",
+    "lsn": "--lsn",
+    "frame_kind": "--frame-kind",
+    "payload_len": "--payload-len",
 }
 
 

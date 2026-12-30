@@ -81,3 +81,13 @@ struct MFT_ENTRY @0x00 size 64 {
   0x26   u16        used_size         ; DOC
   0x28   [u8; 24]   reserved          ; UNK-0007
 }
+
+struct LOG_FRAME @0x00 size 24 {
+  // UNK-0008: trailing bytes of the log frame header.
+  0x00   u64        lsn         ; DOC
+  0x08   u32        frame_kind  ; DOC  enumerated unsigned value set
+  0x0C   u32        payload_len ; DOC
+  0x10   u16        crc         ; DOC
+  0x12   u16        flags       ; DOC  enumerated unsigned value set
+  0x14   [u8; 4]    reserved    ; UNK-0008
+}

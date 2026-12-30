@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: a log frame declares a non-empty payload within the frame capacity; bytes are reproduced from corpus/manifests/log-001.json",
+  "transitions": ["T-006"],
+  "fixture": "corpus/manifests/log-001.json"
+}

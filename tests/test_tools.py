@@ -30,6 +30,7 @@ import sanitize  # noqa: E402
 import verify_corpus  # noqa: E402
 import check_volume_invariants  # noqa: E402
 import check_mft_invariants  # noqa: E402
+import check_log_invariants  # noqa: E402
 import acceptance  # noqa: E402
 
 COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions")
@@ -98,6 +99,9 @@ class RepoGates(unittest.TestCase):
 
     def test_mft_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_mft_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_log_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_log_invariants.main(["--root", str(ROOT)]), 0)
 
     def test_acceptance_passes_on_repository(self) -> None:
         results = acceptance.run(ROOT)
@@ -722,6 +726,57 @@ class SharedRunner(unittest.TestCase):
             import subprocess
             proc = subprocess.run([sys.executable, str(ROOT / ref)], capture_output=True, text=True)
             self.assertEqual(proc.returncode, 0, f"{ref}: {proc.stdout[-200:]}")
+
+
+class LogInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "LOG_FRAME")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_log_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "log-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_unknown_frame_kind_is_reported(self) -> None:
+        findings = check_log_invariants.check_inv_log_001(self._view(frame_kind=7))
+        self.assertTrue(any("INV-LOG-001" in f for f in findings), findings)
+
+    def test_unknown_flags_is_reported(self) -> None:
+        findings = check_log_invariants.check_inv_log_002(self._view(flags=8))
+        self.assertTrue(any("INV-LOG-002" in f for f in findings), findings)
+
+    def test_zero_payload_len_is_reported(self) -> None:
+        findings = check_log_invariants.check_inv_log_003(self._view(payload_len=0))
+        self.assertTrue(any("INV-LOG-003" in f for f in findings), findings)
+
+    def test_payload_beyond_window_is_reported(self) -> None:
+        from layout import View
+        view = View(self.struct, self._view(payload_len=64).data, root=self.ws.root,
+                    unit_limit=32)
+        self.assertTrue(check_log_invariants.check_inv_log_003(view))
+
+    def test_zero_lsn_is_reported(self) -> None:
+        findings = check_log_invariants.check_inv_log_004(self._view(lsn=0))
+        self.assertTrue(any("INV-LOG-004" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_log_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_log_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "LOG"),
+                         ["INV-LOG-001", "INV-LOG-002", "INV-LOG-003", "INV-LOG-004"])
 
 
 class SchemaParser(unittest.TestCase):

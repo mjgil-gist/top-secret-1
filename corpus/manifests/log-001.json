@@ -1,0 +1,29 @@
+{
+  "fixture_id": "log-001",
+  "description": "abstract log-frame fixture: log record closing a transaction, session seed 1",
+  "structure": "LOG_FRAME",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_log.py",
+    "sha256": "3ec87a0178103f9f841fef3fbff3d06a8b7f66532698abd5b122f684f142c1e7"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "LOG_FRAME"
+  },
+  "seed": 1,
+  "parameters": {
+    "lsn": 1000,
+    "frame_kind": 0,
+    "payload_len": 32,
+    "flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 24,
+      "sha256": "3300dd11bf428a06fc79b61e33d9c2dc2a3da60c78641988ce1ce164bca36a70",
+      "published": false
+    }
+  ]
+}

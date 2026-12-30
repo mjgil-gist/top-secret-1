@@ -20,6 +20,11 @@
       "id": "T-005",
       "area": "MFT",
       "statement": "an in-use mirror-table entry points at an attribute list inside the record envelope"
+    },
+    {
+      "id": "T-006",
+      "area": "LOG",
+      "statement": "a log frame declares a non-empty payload within the frame capacity"
     }
   ]
 }

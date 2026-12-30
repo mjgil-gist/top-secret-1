@@ -199,6 +199,42 @@
           "meaning": "UNK"
         }
       ]
+    },
+    {
+      "field": "LOG_FRAME.frame_kind",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "log record"
+        },
+        {
+          "raw": 1,
+          "meaning": "checkpoint marker"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
+    },
+    {
+      "field": "LOG_FRAME.flags",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "frame closes a transaction"
+        },
+        {
+          "raw": 2,
+          "meaning": "UNK"
+        }
+      ]
     }
   ]
 }

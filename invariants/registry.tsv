@@ -20,3 +20,7 @@ INV-MFT-001	MFT	A	entry flags belong to the enumerated value set	tools/check_mft
 INV-MFT-002	MFT	A	entry state belongs to the enumerated value set	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
 INV-MFT-003	MFT	B	attribute list offset is 8-byte aligned and inside the entry envelope	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
 INV-MFT-004	MFT	B	used size does not exceed the entry envelope	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
+INV-LOG-001	LOG	A	frame kind belongs to the enumerated value set	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
+INV-LOG-002	LOG	A	frame flags belong to the enumerated value set	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
+INV-LOG-003	LOG	B	declared payload length is non-zero and fits the frame payload window	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
+INV-LOG-004	LOG	A	log sequence number is non-zero	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
