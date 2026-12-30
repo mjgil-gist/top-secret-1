@@ -90,6 +90,32 @@ def build_rows(root: Path) -> list[dict]:
     return rows
 
 
+def apply_evidence(root: Path, rows: list[dict]) -> int:
+    """Mark claims listed in reports/tdd-evidence.json as verified."""
+    import json as _json
+
+    path = root / "reports" / "tdd-evidence.json"
+    if not path.exists():
+        return 0
+    data = _json.loads(path.read_text(encoding="utf-8"))
+    evidence = {}
+    for entry in data.get("entries", []):
+        red = entry.get("red") or {}
+        green = entry.get("green") or {}
+        if not red.get("run_url") or not green.get("run_url"):
+            continue
+        for ident in entry.get("claims", []):
+            evidence[ident] = (red["run_url"], green["run_url"])
+    changed = 0
+    for row in rows:
+        pair = evidence.get(row["claim_id"])
+        if pair and row.get("status") != "verified":
+            row["status"] = "verified"
+            row["red_run"], row["green_run"] = pair
+            changed += 1
+    return changed
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
@@ -97,6 +123,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     root = Path(args.root).resolve()
     rows = build_rows(root)
+    apply_evidence(root, rows)
     claims_mod.write_claims(root, rows)
     if args.summary:
         print(json.dumps(claims_mod.evidence_report(root), sort_keys=True))

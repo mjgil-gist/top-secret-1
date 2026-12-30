@@ -26,6 +26,57 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52841165486",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "MFT-RECORD-HEADER-001",
+      "statement": "MFT record header grammar: 48-byte struct MFT_RECORD_HEADER, enumerated flags, fixup-verified two-sector record fixture",
+      "test_file": "tests/test_mft_header.py",
+      "tests": [
+        "test_mft_header.MftRecordHeaderGrammar.test_struct_declared_with_expected_fields",
+        "test_mft_header.MftRecordHeaderGrammar.test_fixture_is_a_fixup_verified_record",
+        "test_mft_header.MftRecordHeaderGrammar.test_fixture_signature_and_bounds",
+        "test_mft_header.MftRecordHeaderGrammar.test_flags_are_enumerated",
+        "test_mft_header.MftRecordHeaderGrammar.test_header_invariant_tool_passes"
+      ],
+      "claims": [
+        "F-MFT_RECORD_HEADER.record_signature",
+        "F-MFT_RECORD_HEADER.usa_offset",
+        "F-MFT_RECORD_HEADER.usa_count",
+        "F-MFT_RECORD_HEADER.lsn",
+        "F-MFT_RECORD_HEADER.sequence_number",
+        "F-MFT_RECORD_HEADER.hard_link_count",
+        "F-MFT_RECORD_HEADER.first_attr_offset",
+        "F-MFT_RECORD_HEADER.flags",
+        "F-MFT_RECORD_HEADER.used_size",
+        "F-MFT_RECORD_HEADER.alloc_size",
+        "F-MFT_RECORD_HEADER.base_record",
+        "F-MFT_RECORD_HEADER.next_attr_id",
+        "F-MFT_RECORD_HEADER.pad",
+        "F-MFT_RECORD_HEADER.reserved",
+        "V-MFT_RECORD_HEADER.flags=0",
+        "V-MFT_RECORD_HEADER.flags=1",
+        "V-MFT_RECORD_HEADER.flags=2",
+        "V-MFT_RECORD_HEADER.flags=3",
+        "V-MFT_RECORD_HEADER.flags=4",
+        "I-INV-MFT-006",
+        "I-INV-MFT-007",
+        "I-INV-MFT-008",
+        "I-INV-MFT-009",
+        "I-INV-MFT-010"
+      ],
+      "red": {
+        "sha": "9eb9298",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790",
+        "outcome": "failure",
+        "failed_tests": 5
+      },
+      "green": {
+        "sha": "061a801",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910",
+        "outcome": "success"
+      }
     }
   ]
 }
