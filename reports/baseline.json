@@ -1,4 +1,11 @@
 {
+  "claims": {
+    "rejected": 0,
+    "total": 176,
+    "unverified": 176,
+    "verified": 0,
+    "verified_ratio": 0.0
+  },
   "invariants": {
     "implemented": 41,
     "implemented_ratio": 1.0,

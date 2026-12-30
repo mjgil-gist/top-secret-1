@@ -882,14 +882,14 @@ class SysInvariantNegatives(unittest.TestCase):
 
 
 class StrictMode(unittest.TestCase):
-    def test_strict_passes_when_everything_is_explained(self) -> None:
+    def test_strict_fails_until_claims_carry_tdd_evidence(self) -> None:
         import contextlib
         import io
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             rc = dashboard.main(["--root", str(ROOT), "--strict"])
-        self.assertEqual(rc, 0)
-        self.assertIn("strict ok", buf.getvalue())
+        self.assertEqual(rc, 1)
+        self.assertIn("without red-then-green TDD evidence", buf.getvalue())
 
     def test_strict_fails_when_an_unknown_range_returns(self) -> None:
         ws = Workspace()
@@ -916,16 +916,19 @@ class StrictMode(unittest.TestCase):
     def test_no_enumerated_value_is_left_unexplained(self) -> None:
         self.assertEqual(dashboard.compute(ROOT)["value_sets"]["meaning_unknown"], 0)
 
-    def test_strict_findings_empty_when_everything_is_explained(self) -> None:
+    def test_strict_findings_clears_only_with_verified_claims(self) -> None:
         metrics = dashboard.compute(ROOT)
+        findings = dashboard.strict_findings(ROOT, metrics)
+        self.assertEqual(len(findings), 1, findings)
+        metrics["claims"]["unverified"] = 0
         self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
 
-    def test_strict_findings_lists_pending_and_uncovered(self) -> None:
+    def test_strict_findings_lists_pending_uncovered_and_unverified(self) -> None:
         metrics = dashboard.compute(ROOT)
         metrics["invariants"]["pending"] = 1
         metrics["transitions"]["uncovered"] = 2
         findings = dashboard.strict_findings(ROOT, metrics)
-        self.assertEqual(len(findings), 2, findings)
+        self.assertEqual(len(findings), 3, findings)
 
 
 class HeaderRoundNegatives(unittest.TestCase):

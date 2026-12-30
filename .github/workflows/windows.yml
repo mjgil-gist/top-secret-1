@@ -1,0 +1,50 @@
+name: windows
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate repository layout
+        shell: pwsh
+        run: |
+          $required = @('schema/format.idl', 'invariants/registry.tsv', 'invariants/unknowns.tsv')
+          foreach ($p in $required) {
+            if (-not (Test-Path $p)) { Write-Error "missing $p"; exit 1 }
+          }
+          Write-Host ok
+      - name: Reject binary blobs
+        shell: pwsh
+        run: |
+          $bad = git ls-files | Select-String -Pattern '\.(img|vhd|vhdx|qcow2|pdb|sys|dll|bin|dump)$'
+          if ($bad) { Write-Error "binary blob tracked"; exit 1 }
+          Write-Host ok
+      - name: Provenance gate
+        run: python tools/check_provenance.py
+      - name: Invariant and unknown-range registry gate
+        run: python tools/check_registry.py
+      - name: Abstract-format gate
+        run: python tools/sanitize.py
+      - name: Corpus manifest gate
+        run: python tools/verify_corpus.py
+      - name: Claims register gate
+        run: python tools/check_claims.py
+      - name: Invariant checks
+        run: python tools/acceptance.py
+      - name: Completeness dashboard (strict)
+        run: python tools/dashboard.py --strict
+      - name: Test suite
+        run: python -m unittest discover -s tests

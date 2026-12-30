@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import claims as claims_mod  # noqa: E402
 import idl  # noqa: E402
 
 BASELINE_REL = "reports/baseline.json"
@@ -209,6 +210,14 @@ def _invariants(root: Path) -> dict:
     }
 
 
+def _claims(root: Path) -> dict:
+    report = claims_mod.evidence_report(root)
+    report["verified_ratio"] = (
+        round(report["verified"] / report["total"], 4) if report["total"] else 0.0
+    )
+    return report
+
+
 def compute(root: Path) -> dict:
     structs: list[idl.Struct] = []
     if (root / "schema").exists():
@@ -222,6 +231,7 @@ def compute(root: Path) -> dict:
         "value_sets": _value_sets(root),
         "invariants": _invariants(root),
         "transitions": _transitions(root),
+        "claims": _claims(root),
         "unknowns": {"count": len(unknown_ids), "ids": unknown_ids},
     }
 
@@ -247,6 +257,11 @@ def strict_findings(root: Path, metrics: dict) -> list[str]:
         findings.append(f"{metrics['invariants']['pending']} pending invariant(s)")
     if metrics.get("transitions", {}).get("uncovered"):
         findings.append(f"{metrics['transitions']['uncovered']} uncovered transition(s)")
+    claims = metrics.get("claims", {})
+    if claims.get("unverified"):
+        findings.append(
+            f"{claims['unverified']} claim(s) without red-then-green TDD evidence"
+        )
     return findings
 
 
