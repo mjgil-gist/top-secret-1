@@ -1,0 +1,34 @@
+{
+  "fixture_id": "mft-001",
+  "description": "abstract mirror-table entry fixture: in-use entry, session seed 1",
+  "structure": "MFT_ENTRY",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_mft.py",
+    "sha256": "e7ef42b6970a701b0967bd41bf34e3c134536c1f3106fda0c9e8a7a0913cbd49"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "MFT_ENTRY"
+  },
+  "seed": 1,
+  "parameters": {
+    "record_id": 1,
+    "flags": 1,
+    "owner_ref": 4660,
+    "base_record": 0,
+    "sequence": 1,
+    "link_count": 1,
+    "attr_list_offset": 40,
+    "state": 0,
+    "used_size": 48
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 64,
+      "sha256": "0a7fb482c6c9c0e1b4238f479b86eafc42d56211e825d11e821b93ff54d6e4cc",
+      "published": false
+    }
+  ]
+}

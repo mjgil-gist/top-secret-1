@@ -67,3 +67,17 @@ struct VOLUME_INFO @0x00 size 40 {
   0x20   u32        state            ; DOC  enumerated unsigned value set
   0x24   [u8; 4]    reserved         ; UNK-0006
 }
+
+struct MFT_ENTRY @0x00 size 64 {
+  // UNK-0007: reserved bytes at the end of the entry envelope.
+  0x00   u16        record_id         ; DOC
+  0x02   u16        flags             ; DOC  enumerated unsigned value set
+  0x04   u32        owner_ref         ; DOC
+  0x08   u64        base_record       ; DOC
+  0x10   u64        sequence          ; DOC
+  0x18   u64        link_count        ; DOC
+  0x20   u32        attr_list_offset  ; DOC
+  0x24   u16        state             ; DOC  enumerated unsigned value set
+  0x26   u16        used_size         ; DOC
+  0x28   [u8; 24]   reserved          ; UNK-0007
+}

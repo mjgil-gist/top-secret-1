@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: an in-use mirror-table entry points at an attribute list inside the record envelope; bytes are reproduced from corpus/manifests/mft-001.json",
+  "transitions": ["T-005"],
+  "fixture": "corpus/manifests/mft-001.json"
+}

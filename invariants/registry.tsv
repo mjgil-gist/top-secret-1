@@ -16,3 +16,7 @@ INV-VOL-001	VOL	A	volume signature matches expected marker	tools/check_volume_in
 INV-VOL-002	VOL	A	sector size is a power of two	tools/check_volume_invariants.py	corpus/manifests/vol-001.json	DOC
 INV-VOL-003	VOL	B	logical unit size is a power of two within the declared maximum	tools/check_volume_invariants.py	corpus/manifests/vol-001.json	DOC
 INV-VOL-004	VOL	A	volume state belongs to the enumerated value set	tools/check_volume_invariants.py	corpus/manifests/vol-001.json	DOC
+INV-MFT-001	MFT	A	entry flags belong to the enumerated value set	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
+INV-MFT-002	MFT	A	entry state belongs to the enumerated value set	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
+INV-MFT-003	MFT	B	attribute list offset is 8-byte aligned and inside the entry envelope	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
+INV-MFT-004	MFT	B	used size does not exceed the entry envelope	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC

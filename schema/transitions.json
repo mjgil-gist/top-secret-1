@@ -15,6 +15,11 @@
       "id": "T-003",
       "area": "REC",
       "statement": "an in-use record entry carries a non-empty payload reference"
+    },
+    {
+      "id": "T-005",
+      "area": "MFT",
+      "statement": "an in-use mirror-table entry points at an attribute list inside the record envelope"
     }
   ]
 }

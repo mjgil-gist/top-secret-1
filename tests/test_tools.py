@@ -29,6 +29,7 @@ import idl  # noqa: E402
 import sanitize  # noqa: E402
 import verify_corpus  # noqa: E402
 import check_volume_invariants  # noqa: E402
+import check_mft_invariants  # noqa: E402
 import acceptance  # noqa: E402
 
 COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions")
@@ -94,6 +95,9 @@ class RepoGates(unittest.TestCase):
 
     def test_volume_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_volume_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_mft_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_mft_invariants.main(["--root", str(ROOT)]), 0)
 
     def test_acceptance_passes_on_repository(self) -> None:
         results = acceptance.run(ROOT)
@@ -634,6 +638,64 @@ class AcceptanceGate(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):
             rc = acceptance.main(["--root", str(self.ws.root)])
         self.assertEqual(rc, 1)
+
+
+class MftInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "MFT_ENTRY")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_mft_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "mft-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_unknown_flags_is_reported(self) -> None:
+        findings = check_mft_invariants.check_inv_mft_001(self._view(flags=9))
+        self.assertTrue(any("INV-MFT-001" in f for f in findings), findings)
+
+    def test_unknown_state_is_reported(self) -> None:
+        findings = check_mft_invariants.check_inv_mft_002(self._view(state=5))
+        self.assertTrue(any("INV-MFT-002" in f for f in findings), findings)
+
+    def test_unaligned_attribute_offset_is_reported(self) -> None:
+        findings = check_mft_invariants.check_inv_mft_003(self._view(attr_list_offset=41))
+        self.assertTrue(any("not 8-byte aligned" in f for f in findings), findings)
+
+    def test_attribute_offset_past_envelope_is_reported(self) -> None:
+        findings = check_mft_invariants.check_inv_mft_003(self._view(attr_list_offset=64))
+        self.assertTrue(any("leaves no room" in f for f in findings), findings)
+
+    def test_used_size_beyond_envelope_is_reported(self) -> None:
+        findings = check_mft_invariants.check_inv_mft_004(self._view(used_size=65))
+        self.assertTrue(any("INV-MFT-004" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_mft_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_mft_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "MFT"),
+                         ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004"])
+
+    def test_all_transition_ids_are_covered(self) -> None:
+        import json as _json
+        spec = _json.loads((self.ws.root / "schema" / "transitions.json").read_text())
+        expected = {t["id"] for t in spec["transitions"]}
+        covered = set()
+        for path in (self.ws.root / "transitions" / "fixtures").glob("*.json"):
+            covered.update(path.read_text() and _json.loads(path.read_text())["transitions"])
+        self.assertTrue(expected.issubset(covered), expected - covered)
 
 
 class SchemaParser(unittest.TestCase):

@@ -6,6 +6,7 @@ Deterministic generator scripts and manifests only; no binary artifacts.
 - `generators/generate_run.py` writes one run-entry image.
 - `generators/generate_record.py` writes one record image.
 - `generators/generate_volume.py` writes one volume-info image.
+- `generators/generate_mft.py` writes one mirror-table entry image.
 - `generators/generate_header.py` writes a fixed-size header image whose bytes
   follow the declared struct; parameters and seed fully determine the output.
 - `manifests/*.json` pin the generator hash, parameters, seed, output size and

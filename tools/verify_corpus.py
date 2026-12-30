@@ -60,6 +60,11 @@ PARAM_FLAGS = {
     "unit_count": "--unit-count",
     "record_offset": "--record-offset",
     "state": "--state",
+    "record_id": "--record-id",
+    "base_record": "--base-record",
+    "link_count": "--link-count",
+    "attr_list_offset": "--attr-list-offset",
+    "used_size": "--used-size",
 }
 
 
