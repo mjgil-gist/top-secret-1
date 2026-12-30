@@ -190,6 +190,69 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52860265987",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "FILE-NAME-ATTR-LIST-001",
+      "statement": "FILE_NAME_ATTRIBUTE (66 bytes) and ATTRIBUTE_LIST_ENTRY (26 bytes) grammar with enumerated flags/namespaces and bounds invariants",
+      "test_file": "tests/test_file_name_attr_list.py",
+      "tests": [
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_struct_declared",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_struct_declared",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_fixture_bounds",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_enumerated_fields",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_fixture_bounds",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_type_matches_attribute_header_enum",
+        "test_file_name_attr_list.FileNameAndAttrListGrammar.test_invariant_tool_passes"
+      ],
+      "claims": [
+        "F-FILE_NAME_ATTRIBUTE.parent_directory_ref",
+        "F-FILE_NAME_ATTRIBUTE.create_time",
+        "F-FILE_NAME_ATTRIBUTE.modify_time",
+        "F-FILE_NAME_ATTRIBUTE.mft_modify_time",
+        "F-FILE_NAME_ATTRIBUTE.read_time",
+        "F-FILE_NAME_ATTRIBUTE.allocated_size",
+        "F-FILE_NAME_ATTRIBUTE.real_size",
+        "F-FILE_NAME_ATTRIBUTE.flags",
+        "F-FILE_NAME_ATTRIBUTE.reparse_value",
+        "F-FILE_NAME_ATTRIBUTE.name_length",
+        "F-FILE_NAME_ATTRIBUTE.name_namespace",
+        "F-ATTRIBUTE_LIST_ENTRY.attr_type",
+        "F-ATTRIBUTE_LIST_ENTRY.record_length",
+        "F-ATTRIBUTE_LIST_ENTRY.name_length",
+        "F-ATTRIBUTE_LIST_ENTRY.name_offset",
+        "F-ATTRIBUTE_LIST_ENTRY.start_vcn",
+        "F-ATTRIBUTE_LIST_ENTRY.base_record_ref",
+        "F-ATTRIBUTE_LIST_ENTRY.attribute_id",
+        "V-FILE_NAME_ATTRIBUTE.flags=1",
+        "V-FILE_NAME_ATTRIBUTE.flags=2",
+        "V-FILE_NAME_ATTRIBUTE.flags=4",
+        "V-FILE_NAME_ATTRIBUTE.flags=32",
+        "V-FILE_NAME_ATTRIBUTE.flags=256",
+        "V-FILE_NAME_ATTRIBUTE.flags=512",
+        "V-FILE_NAME_ATTRIBUTE.name_namespace=0",
+        "V-FILE_NAME_ATTRIBUTE.name_namespace=1",
+        "V-FILE_NAME_ATTRIBUTE.name_namespace=2",
+        "V-FILE_NAME_ATTRIBUTE.name_namespace=3",
+        "I-INV-ATT-012",
+        "I-INV-ATT-013",
+        "I-INV-ATT-014",
+        "I-INV-ATT-015",
+        "I-INV-ATT-016",
+        "I-INV-ATT-017"
+      ],
+      "red": {
+        "sha": "73bfd16",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278",
+        "outcome": "failure",
+        "failed_tests": 7
+      },
+      "green": {
+        "sha": "f7a9da7",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556",
+        "outcome": "success"
+      }
     }
   ]
 }
