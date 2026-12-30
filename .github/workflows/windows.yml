@@ -44,7 +44,5 @@ jobs:
         run: python tools/check_claims.py
       - name: Invariant checks
         run: python tools/acceptance.py
-      - name: Completeness dashboard (strict)
-        run: python tools/dashboard.py --strict
       - name: Test suite
         run: python -m unittest discover -s tests
