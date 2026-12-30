@@ -42,6 +42,8 @@ jobs:
         run: python tools/verify_corpus.py
       - name: Claims register gate
         run: python tools/check_claims.py
+      - name: TDD evidence gate
+        run: python tools/check_evidence.py
       - name: Invariant checks
         run: python tools/acceptance.py
       - name: Test suite

@@ -1,0 +1,31 @@
+{
+  "note": "Red-then-green TDD evidence for claims made in this repository. Each entry records the CI run in which the new test failed before the implementation (red) and the run in which the suite passed after it (green).",
+  "entries": [
+    {
+      "claim_id": "FIX-FIXUP-001",
+      "statement": "update-sequence (fixup) rules: verify accepts a well-formed array and rejects corrupted tails, wrong counts and overrunning arrays; apply restores the saved sector tails",
+      "test_file": "tests/test_fixup.py",
+      "tests": [
+        "test_fixup.FixupRules.test_verify_accepts_a_well_formed_update_sequence_array",
+        "test_fixup.FixupRules.test_verify_rejects_a_corrupted_sector_tail",
+        "test_fixup.FixupRules.test_verify_rejects_a_count_that_does_not_match_the_sector_count",
+        "test_fixup.FixupRules.test_verify_rejects_an_array_that_does_not_fit_the_record",
+        "test_fixup.FixupRules.test_apply_restores_the_saved_sector_tails",
+        "test_fixup.FixupRules.test_apply_restores_four_sector_record"
+      ],
+      "red": {
+        "sha": "0e740bd",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52839353567",
+        "outcome": "failure",
+        "failed_tests": 6
+      },
+      "green": {
+        "sha": "ff5f51c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52841165486",
+        "outcome": "success"
+      }
+    }
+  ]
+}

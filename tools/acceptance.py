@@ -24,6 +24,8 @@ BASE_GATES = [
     ("sanitize", ["tools/sanitize.py"]),
     ("corpus", ["tools/verify_corpus.py"]),
     ("dashboard", ["tools/dashboard.py"]),
+    ("claims", ["tools/check_claims.py"]),
+    ("evidence", ["tools/check_evidence.py"]),
 ]
 
 
