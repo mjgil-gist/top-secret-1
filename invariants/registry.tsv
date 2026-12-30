@@ -56,3 +56,9 @@ INV-ATT-008	ATT	A	resident flags belong to the enumerated value set	tools/check_
 INV-ATT-009	ATT	A	the VCN range is ordered, starting at or below the last VCN	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC
 INV-ATT-010	ATT	A	allocated size >= real size >= initialized size	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC
 INV-ATT-011	ATT	B	runlist offset starts after the non-resident body and pad regions are zero	tools/check_nonresident_invariants.py	corpus/manifests/nonres-001.json	DOC
+INV-ATT-012	ATT	A	file name flags belong to the enumerated value set	tools/check_naming_invariants.py	corpus/manifests/fname-001.json	DOC
+INV-ATT-013	ATT	A	file name namespace belongs to the enumerated value set	tools/check_naming_invariants.py	corpus/manifests/fname-001.json	DOC
+INV-ATT-014	ATT	A	file name length is non-zero and allocated size covers the real size	tools/check_naming_invariants.py	corpus/manifests/fname-001.json	DOC
+INV-ATT-015	ATT	A	attribute list record length covers the fixed entry	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC
+INV-ATT-016	ATT	A	attribute list type belongs to the attribute type value set	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC
+INV-ATT-017	ATT	B	attribute list name offset is zero when absent and after the entry otherwise	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC

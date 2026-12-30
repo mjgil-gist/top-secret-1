@@ -1,0 +1,29 @@
+{
+  "fixture_id": "attrlist-001",
+  "description": "abstract attribute list entry fixture: data attribute reference with no name, session seed 1",
+  "structure": "ATTRIBUTE_LIST_ENTRY",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_attribute_list_entry.py",
+    "sha256": "2c19fb55dfabc2961ab3f2facd95df391af4dddfd18bec8ade185a8ca4221a28"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "ATTRIBUTE_LIST_ENTRY"},
+  "seed": 1,
+  "parameters": {
+    "attr_type": 128,
+    "record_length": 26,
+    "name_length": 0,
+    "name_offset": 0,
+    "start_vcn": 0,
+    "base_record_ref": 5,
+    "attribute_id": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 26,
+      "sha256": "ccd3bc2269e387b0a6c1e54cfb726214cc8c0594910f0319b75600bd70fc84fc",
+      "published": false
+    }
+  ]
+}

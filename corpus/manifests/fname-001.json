@@ -1,0 +1,33 @@
+{
+  "fixture_id": "fname-001",
+  "description": "abstract file name attribute fixture: indexed Win32+DOS name of 8 characters, session seed 1",
+  "structure": "FILE_NAME_ATTRIBUTE",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_file_name.py",
+    "sha256": "ecc16370ea438442e1dfb496824e1d43bb791ad3427cf0d788ae1b6b36e56cbb"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "FILE_NAME_ATTRIBUTE"},
+  "seed": 1,
+  "parameters": {
+    "parent_directory_ref": 5,
+    "create_time": 100,
+    "modify_time": 200,
+    "mft_modify_time": 300,
+    "read_time": 400,
+    "allocated_size": 4096,
+    "real_size": 1024,
+    "flags": 256,
+    "reparse_value": 0,
+    "name_length": 8,
+    "name_namespace": 3
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 66,
+      "sha256": "fa6f75c2b47a5810f5e79e4fbedef37c884510a5006b3601039fe56c5f35e57a",
+      "published": false
+    }
+  ]
+}

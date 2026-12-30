@@ -1,20 +1,20 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 255,
-    "unverified": 176,
+    "total": 289,
+    "unverified": 210,
     "verified": 79,
-    "verified_ratio": 0.3098
+    "verified_ratio": 0.2734
   },
   "invariants": {
-    "implemented": 57,
+    "implemented": 63,
     "implemented_ratio": 1.0,
     "pending": 0,
-    "total": 57
+    "total": 63
   },
   "schema": {
-    "declared_bytes": 944,
-    "known_bytes": 944,
+    "declared_bytes": 1036,
+    "known_bytes": 1036,
     "known_ratio": 1.0,
     "unknown_bytes": 0
   },
@@ -30,8 +30,8 @@
   },
   "value_sets": {
     "known_ratio": 1.0,
-    "meaning_known": 81,
+    "meaning_known": 91,
     "meaning_unknown": 0,
-    "total_values": 81
+    "total_values": 91
   }
 }

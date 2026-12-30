@@ -451,6 +451,58 @@
           "meaning": "indexed attribute"
         }
       ]
+    },
+    {
+      "field": "FILE_NAME_ATTRIBUTE.flags",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 1,
+          "meaning": "read-only"
+        },
+        {
+          "raw": 2,
+          "meaning": "hidden"
+        },
+        {
+          "raw": 4,
+          "meaning": "system"
+        },
+        {
+          "raw": 32,
+          "meaning": "archive"
+        },
+        {
+          "raw": 256,
+          "meaning": "indexed"
+        },
+        {
+          "raw": 512,
+          "meaning": "directory"
+        }
+      ]
+    },
+    {
+      "field": "FILE_NAME_ATTRIBUTE.name_namespace",
+      "type": "u8",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "POSIX namespace"
+        },
+        {
+          "raw": 1,
+          "meaning": "Win32 namespace"
+        },
+        {
+          "raw": 2,
+          "meaning": "DOS namespace"
+        },
+        {
+          "raw": 3,
+          "meaning": "Win32 and DOS namespace"
+        }
+      ]
     }
   ]
 }
