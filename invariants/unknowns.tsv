@@ -1,3 +1,4 @@
 id	structure	offset	size	note
 UNK-0001	HEADER	0x0000	3	entry bytes; semantics to be confirmed
 UNK-0002	IDX_ENTRY	0x0016	2	reserved run descriptor bytes; semantics to be confirmed
+UNK-0003	RUN_ENTRY	0x0006	2	pad bytes; semantics to be confirmed

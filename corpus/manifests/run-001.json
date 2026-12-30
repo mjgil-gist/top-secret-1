@@ -1,0 +1,30 @@
+{
+  "fixture_id": "run-001",
+  "description": "abstract run-entry fixture: allocated run, session seed 1",
+  "structure": "RUN_ENTRY",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_run.py",
+    "sha256": "19cbcbfad075ba3e33d31aae9b0ce45308b41fa6a901f63ad7351c55f7c6bc73"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "RUN_ENTRY"
+  },
+  "seed": 1,
+  "parameters": {
+    "run_kind": 1,
+    "run_length": 8,
+    "data_lcn": 64,
+    "state": 1,
+    "cluster_count": 8
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "a9887e2292db0ea7d7ec0f7003236cc43b740783e0627586ceb5d8fd6ff7bba6",
+      "published": false
+    }
+  ]
+}

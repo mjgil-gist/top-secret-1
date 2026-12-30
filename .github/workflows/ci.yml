@@ -36,6 +36,8 @@ jobs:
         run: python3 tools/check_header_invariants.py
       - name: Index invariant checks
         run: python3 tools/check_index_invariants.py
+      - name: Run invariant checks
+        run: python3 tools/check_run_invariants.py
       - name: Completeness dashboard (fail on regression)
         run: python3 tools/dashboard.py
       - name: Toolchain self-checks

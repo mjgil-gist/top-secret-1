@@ -28,3 +28,14 @@ struct IDX_ENTRY @0x00 size 32 {
   0x16   [u8; 2]    reserved     ; UNK-0002
   0x18   u64        identity     ; DOC
 }
+
+struct RUN_ENTRY @0x00 size 16 {
+  // UNK-0003: padding bytes between the length and the data reference.
+  0x00   u32        run_kind      ; DOC  enumerated unsigned value set
+  0x04   u16        run_length    ; DOC
+  0x06   [u8; 2]    pad           ; UNK-0003
+  0x08   u32        data_lcn      ; DOC
+  0x0C   u8         state         ; DOC  enumerated unsigned value set
+  0x0D   u8         cluster_count ; INF
+  0x0E   u16        checksum      ; DOC
+}

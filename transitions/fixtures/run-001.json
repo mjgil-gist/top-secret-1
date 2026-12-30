@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: an allocated run entry describes a non-empty run with a data reference; bytes are reproduced from corpus/manifests/run-001.json",
+  "transitions": ["T-002"],
+  "fixture": "corpus/manifests/run-001.json"
+}

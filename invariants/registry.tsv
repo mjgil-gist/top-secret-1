@@ -4,3 +4,7 @@ INV-HDR-002	HDR	A	unit size is a power of two and >= group size	tools/check_head
 INV-IDX-001	IDX	A	index entry covers at least one unit	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
 INV-IDX-002	IDX	A	index entry flags belong to the enumerated value set	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
 INV-IDX-003	IDX	B	index entry range does not overflow the unit index space	tools/check_index_invariants.py	corpus/manifests/idx-001.json	DOC
+INV-RUN-001	RUN	A	run kind belongs to the enumerated value set	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
+INV-RUN-002	RUN	A	run length is non-zero	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
+INV-RUN-003	RUN	A	run state belongs to the enumerated value set	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
+INV-RUN-004	RUN	B	cluster count never exceeds the declared run length	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC

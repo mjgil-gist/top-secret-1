@@ -22,6 +22,7 @@ import check_provenance  # noqa: E402
 import check_header_invariants  # noqa: E402
 import check_index_invariants  # noqa: E402
 import check_registry  # noqa: E402
+import check_run_invariants  # noqa: E402
 import dashboard  # noqa: E402
 import idl  # noqa: E402
 import sanitize  # noqa: E402
@@ -81,6 +82,9 @@ class RepoGates(unittest.TestCase):
 
     def test_index_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_index_invariants.main(["--root", str(ROOT)]), 0)
+
+    def test_run_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_run_invariants.main(["--root", str(ROOT)]), 0)
 
     def test_dashboard_grades_ratios_not_absolute_unknowns(self) -> None:
         metrics = dashboard.compute(ROOT)
@@ -399,6 +403,89 @@ class IndexInvariantNegatives(unittest.TestCase):
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "IDX"),
                          ["INV-IDX-001", "INV-IDX-002", "INV-IDX-003"])
+
+
+class RunInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "RUN_ENTRY")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_run_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "run-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_unknown_run_kind_is_reported(self) -> None:
+        findings = check_run_invariants.check_inv_run_001(self._view(run_kind=9))
+        self.assertTrue(any("INV-RUN-001" in f for f in findings), findings)
+
+    def test_zero_run_length_is_reported(self) -> None:
+        findings = check_run_invariants.check_inv_run_002(self._view(run_length=0))
+        self.assertTrue(any("INV-RUN-002" in f for f in findings), findings)
+
+    def test_unknown_state_is_reported(self) -> None:
+        findings = check_run_invariants.check_inv_run_003(self._view(state=7))
+        self.assertTrue(any("INV-RUN-003" in f for f in findings), findings)
+
+    def test_cluster_count_above_run_length_is_reported(self) -> None:
+        findings = check_run_invariants.check_inv_run_004(self._view(run_length=4, cluster_count=5))
+        self.assertTrue(any("INV-RUN-004" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_run_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_run_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "RUN"),
+                         ["INV-RUN-001", "INV-RUN-002", "INV-RUN-003", "INV-RUN-004"])
+
+
+class DashboardGrading(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def _baseline(self) -> dict:
+        return json.loads((self.ws.root / dashboard.BASELINE_REL).read_text(encoding="utf-8"))
+
+    def test_adding_declared_unknowns_is_not_a_regression(self) -> None:
+        path = self.ws.root / "schema" / "enums.json"
+        data = json.loads(path.read_text(encoding="utf-8"))
+        data["enumerations"].append({
+            "field": "RUN_ENTRY.extra", "type": "u8",
+            "values": [{"raw": 0, "meaning": "UNK"}],
+        })
+        path.write_text(json.dumps(data), encoding="utf-8")
+        self.assertEqual(dashboard.regressions(dashboard.compute(self.ws.root), self._baseline()), [])
+
+    def test_pending_invariant_increase_is_a_regression(self) -> None:
+        path = self.ws.root / "invariants" / "registry.tsv"
+        text = path.read_text(encoding="utf-8").replace(
+            "tools/check_run_invariants.py", "pending", 1)
+        path.write_text(text, encoding="utf-8")
+        findings = dashboard.regressions(dashboard.compute(self.ws.root), self._baseline())
+        self.assertTrue(any("invariants.pending" in f for f in findings), findings)
+
+    def test_explain_lists_every_struct(self) -> None:
+        import contextlib
+        import io
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            dashboard.main(["--root", str(self.ws.root), "--explain"])
+        out = buf.getvalue()
+        for name in ("HEADER", "IDX_ENTRY", "RUN_ENTRY"):
+            self.assertIn(name, out)
+        self.assertIn("UNK-0003", out)
 
 
 class SchemaParser(unittest.TestCase):

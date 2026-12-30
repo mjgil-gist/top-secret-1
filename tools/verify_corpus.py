@@ -42,6 +42,11 @@ PARAM_FLAGS = {
     "length_units": "--length-units",
     "flags": "--flags",
     "run_offset": "--run-offset",
+    "run_kind": "--run-kind",
+    "run_length": "--run-length",
+    "data_lcn": "--data-lcn",
+    "state": "--state",
+    "cluster_count": "--cluster-count",
 }
 
 

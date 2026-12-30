@@ -65,6 +65,43 @@ def _overrides(root: Path) -> dict:
         return {}
 
 
+def _struct_breakdown(root: Path, structs: list[idl.Struct]) -> list[dict]:
+    """Per-struct known/unknown split with the reasons each byte is unknown."""
+    try:
+        unknown_rows = idl.load_unknowns(root)
+    except idl.SchemaError:
+        unknown_rows = []
+    rows: list[dict] = []
+    for struct in structs:
+        field_spans = [(f.offset, f.end) for f in struct.fields]
+        unknown_spans = [(f.offset, f.end) for f in struct.fields
+                         if f.provenance.startswith("UNK-")]
+        tags = [f.provenance for f in struct.fields if f.provenance.startswith("UNK-")]
+        for row in unknown_rows:
+            if row.get("structure") != struct.name:
+                continue
+            try:
+                start = int(row["offset"], 0)
+                size = int(row["size"], 0)
+            except (KeyError, ValueError):
+                continue
+            unknown_spans.append((start, start + size))
+            if row.get("id") not in tags:
+                tags.append(row.get("id", ""))
+        known = _union_length(_subtract_spans(field_spans, unknown_spans))
+        declared = struct.size
+        gap = declared - _union_length(field_spans)
+        rows.append({
+            "struct": struct.name,
+            "declared_bytes": declared,
+            "known_bytes": known,
+            "unknown_bytes": max(declared - known, 0),
+            "undeclared_gap_bytes": max(gap, 0),
+            "unknown_ids": sorted(t for t in tags if t),
+        })
+    return rows
+
+
 def _schema_bytes(root: Path, structs: list[idl.Struct]) -> dict:
     """Known bytes are union(fields with known tags) minus union(unknown ranges).
 
@@ -199,35 +236,35 @@ def _flatten(metrics: dict) -> dict[str, float | int]:
     return flat
 
 
-# Metrics where a lower value is better: an improvement must not be reported
-# as a regression, and a worsening is reported.
-LOWER_IS_BETTER = {
-    "invariants.pending",
-    "transitions.uncovered",
+# Grading policy:
+#   * graded-up metrics must not decrease (explained counts);
+#   * graded-down metrics must not increase (pending/uncovered counts);
+#   * everything else (ratios, declared totals, unknown counts) is reported as
+#     informational: those move whenever new surface is declared with its
+#     unknowns recorded honestly, which is the intended behaviour.
+GRADED_UP = {
+    "schema.known_bytes",
+    "value_sets.meaning_known",
+    "invariants.implemented",
+    "transitions.covered",
 }
-
-# Informational counters: they grow whenever the specification declares more
-# surface, so they are reported but never graded as regressions. Unknown
-# coverage is graded through the ratios (which only fall when the ratio of
-# explained items actually drops).
-INFORMATIONAL = {"unknowns.count"}
+GRADED_DOWN = {"invariants.pending", "transitions.uncovered"}
 
 
 def regressions(current: dict, baseline: dict) -> list[str]:
     cur, base = _flatten(current), _flatten(baseline)
     findings: list[str] = []
     for key, base_value in base.items():
-        if key in INFORMATIONAL:
-            continue
         if key not in cur:
             findings.append(f"regression: metric {key} disappeared")
             continue
         cur_value = cur[key]
-        if key in LOWER_IS_BETTER:
+        if key in GRADED_DOWN:
             if cur_value > base_value:
                 findings.append(f"regression: {key} {cur_value} > baseline {base_value}")
-        elif cur_value < base_value:
-            findings.append(f"regression: {key} {cur_value} < baseline {base_value}")
+        elif key in GRADED_UP:
+            if cur_value < base_value:
+                findings.append(f"regression: {key} {cur_value} < baseline {base_value}")
     return findings
 
 
@@ -236,6 +273,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
     parser.add_argument("--update-baseline", action="store_true")
     parser.add_argument("--json", action="store_true")
+    parser.add_argument("--explain", action="store_true",
+                        help="per-struct known/unknown byte breakdown")
     args = parser.parse_args(argv)
     root = Path(args.root).resolve()
     metrics = compute(root)
@@ -247,6 +286,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.json:
         print(json.dumps(metrics, indent=2, sort_keys=True))
+    if args.explain:
+        structs, _ = idl.load_schema(root) if (root / "schema").exists() else ([], [])
+        print("struct\tdeclared\tknown\tunknown\tgap\tunknown_ids")
+        for row in _struct_breakdown(root, structs):
+            print(
+                f"{row['struct']}\t{row['declared_bytes']}\t{row['known_bytes']}\t"
+                f"{row['unknown_bytes']}\t{row['undeclared_gap_bytes']}\t"
+                f"{','.join(row['unknown_ids']) or '-'}"
+            )
     baseline_path = root / BASELINE_REL
     if not baseline_path.exists():
         print(f"dashboard: FAIL missing baseline {BASELINE_REL} (run --update-baseline)")

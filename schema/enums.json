@@ -11,6 +11,24 @@
       ]
     },
     {
+      "field": "RUN_ENTRY.run_kind",
+      "type": "u32",
+      "values": [
+        {"raw": 0, "meaning": "free run"},
+        {"raw": 1, "meaning": "allocated run"},
+        {"raw": 2, "meaning": "UNK"}
+      ]
+    },
+    {
+      "field": "RUN_ENTRY.state",
+      "type": "u8",
+      "values": [
+        {"raw": 0, "meaning": "clean"},
+        {"raw": 1, "meaning": "dirty"},
+        {"raw": 2, "meaning": "UNK"}
+      ]
+    },
+    {
       "field": "IDX_ENTRY.flags",
       "type": "u32",
       "values": [

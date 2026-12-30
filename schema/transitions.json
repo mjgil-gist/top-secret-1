@@ -5,6 +5,11 @@
       "id": "T-001",
       "area": "IDX",
       "statement": "an index entry resolves to an in-bounds unit range of the declared header geometry"
+    },
+    {
+      "id": "T-002",
+      "area": "RUN",
+      "statement": "a run entry of allocated kind describes a non-empty run with a data reference"
     }
   ]
 }
