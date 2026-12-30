@@ -77,6 +77,66 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "ATTRIBUTE-HEADER-001",
+      "statement": "attribute header grammar: 16-byte ATTRIBUTE_HEADER, enumerated attr_type and flags, resident flag rule, name offset rule",
+      "test_file": "tests/test_attribute_header.py",
+      "tests": [
+        "test_attribute_header.AttributeHeaderGrammar.test_struct_declared_with_expected_fields",
+        "test_attribute_header.AttributeHeaderGrammar.test_fixture_bounds_and_types",
+        "test_attribute_header.AttributeHeaderGrammar.test_enumerated_type_and_flags",
+        "test_attribute_header.AttributeHeaderGrammar.test_name_offset_rule",
+        "test_attribute_header.AttributeHeaderGrammar.test_invariant_tool_passes"
+      ],
+      "claims": [
+        "F-ATTRIBUTE_HEADER.attr_type",
+        "F-ATTRIBUTE_HEADER.record_length",
+        "F-ATTRIBUTE_HEADER.non_resident",
+        "F-ATTRIBUTE_HEADER.name_length",
+        "F-ATTRIBUTE_HEADER.name_offset",
+        "F-ATTRIBUTE_HEADER.flags",
+        "F-ATTRIBUTE_HEADER.attribute_id",
+        "V-ATTRIBUTE_HEADER.attr_type=16",
+        "V-ATTRIBUTE_HEADER.attr_type=32",
+        "V-ATTRIBUTE_HEADER.attr_type=48",
+        "V-ATTRIBUTE_HEADER.attr_type=64",
+        "V-ATTRIBUTE_HEADER.attr_type=80",
+        "V-ATTRIBUTE_HEADER.attr_type=96",
+        "V-ATTRIBUTE_HEADER.attr_type=112",
+        "V-ATTRIBUTE_HEADER.attr_type=128",
+        "V-ATTRIBUTE_HEADER.attr_type=144",
+        "V-ATTRIBUTE_HEADER.attr_type=160",
+        "V-ATTRIBUTE_HEADER.attr_type=176",
+        "V-ATTRIBUTE_HEADER.attr_type=192",
+        "V-ATTRIBUTE_HEADER.attr_type=208",
+        "V-ATTRIBUTE_HEADER.attr_type=224",
+        "V-ATTRIBUTE_HEADER.attr_type=240",
+        "V-ATTRIBUTE_HEADER.attr_type=256",
+        "V-ATTRIBUTE_HEADER.flags=0",
+        "V-ATTRIBUTE_HEADER.flags=1",
+        "V-ATTRIBUTE_HEADER.flags=16384",
+        "V-ATTRIBUTE_HEADER.flags=32768",
+        "V-ATTRIBUTE_HEADER.flags=49152",
+        "I-INV-ATT-001",
+        "I-INV-ATT-002",
+        "I-INV-ATT-003",
+        "I-INV-ATT-004",
+        "I-INV-ATT-005"
+      ],
+      "red": {
+        "sha": "60e7f45",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403",
+        "outcome": "failure",
+        "failed_tests": 5
+      },
+      "green": {
+        "sha": "8be4ae4",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786",
+        "outcome": "success"
+      }
     }
   ]
 }

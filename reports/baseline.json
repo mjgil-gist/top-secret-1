@@ -2,9 +2,9 @@
   "claims": {
     "rejected": 0,
     "total": 233,
-    "unverified": 209,
-    "verified": 24,
-    "verified_ratio": 0.103
+    "unverified": 176,
+    "verified": 57,
+    "verified_ratio": 0.2446
   },
   "invariants": {
     "implemented": 51,
