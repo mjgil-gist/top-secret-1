@@ -1,0 +1,7 @@
+{
+  "fixture_id": "ex-001",
+  "generator_class": "public",
+  "generator": {"path": "corpus/generators/generate.sh", "sha256": "<sha256>"},
+  "parameters": {"unit_size": 512, "group_size": 4096, "record_size": 1024, "seed": 1},
+  "outputs": [{"role": "input", "sha256": "<sha256>", "published": false}]
+}

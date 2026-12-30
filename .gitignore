@@ -1,0 +1,14 @@
+*.img
+*.vhd
+*.vhdx
+*.qcow2
+*.pdb
+*.sys
+*.dll
+*.bin
+*.dump
+*.zip
+*.7z
+target/
+scratch/
+tmp/

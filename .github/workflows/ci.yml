@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate repository layout
+        run: |
+          test -f schema/format.idl
+          test -f invariants/registry.tsv
+          test -f invariants/unknowns.tsv
+          echo ok
+      - name: Reject binary blobs
+        run: |
+          ! git ls-files | grep -E '\.(img|vhd|vhdx|qcow2|pdb|sys|dll|bin|dump)$'

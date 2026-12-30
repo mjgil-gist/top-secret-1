@@ -1,0 +1,3 @@
+id	area	tier	statement	check	fixture	provenance
+INV-HDR-001	HDR	A	header signature matches expected marker	pending	pending	DOC
+INV-HDR-002	HDR	A	unit size is a power of two and >= group size	pending	pending	DOC
