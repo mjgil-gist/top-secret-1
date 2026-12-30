@@ -77,11 +77,26 @@ PARAM_FLAGS = {
     "volume_serial": "--volume-serial",
     "journal_lcn": "--journal-lcn",
     "feature_bits": "--feature-bits",
+    "usa_offset": "--usa-offset",
+    "usa_count": "--usa-count",
+    "lsn": "--lsn",
+    "sequence_number": "--sequence-number",
+    "hard_link_count": "--hard-link-count",
+    "first_attr_offset": "--first-attr-offset",
+    "alloc_size": "--alloc-size",
+    "base_record": "--base-record",
+    "next_attr_id": "--next-attr-id",
+    "update_sequence": "--update-sequence",
 }
 
 
 def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _record_envelope_matches(produced_size: int, struct_def: idl.Struct) -> bool:
+    """A manifest may declare a record envelope larger than the header struct."""
+    return produced_size >= struct_def.size and produced_size % 512 == 0
 
 
 def check_manifest(path: Path, root: Path, structs: list[idl.Struct]) -> list[str]:
@@ -144,7 +159,9 @@ def check_manifest(path: Path, root: Path, structs: list[idl.Struct]) -> list[st
         struct_def = next((s for s in structs if s.name == manifest.get("structure")), None)
         if struct_def is None:
             findings.append(f"{rel}: structure {manifest.get('structure')!r} not declared")
-        elif produced_size != struct_def.size:
+        elif produced_size != struct_def.size and not _record_envelope_matches(
+            produced_size, struct_def
+        ):
             findings.append(
                 f"{rel}: produced size {produced_size} != declared struct size {struct_def.size}"
             )

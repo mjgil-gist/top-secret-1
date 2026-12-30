@@ -315,7 +315,7 @@ class DashboardNegatives(unittest.TestCase):
 
     def test_reports_regression_when_known_bytes_shrink(self) -> None:
         self.ws.edit("schema/format.idl", "0x48   u64        identity    ; DOC",
-                     "0x48   u64        identity    ; UNK-0001")
+                     "0x48   u64        identity    ; UNK-9999")
         findings = dashboard.regressions(dashboard.compute(self.ws.root),
                                          json.loads((self.ws.root / dashboard.BASELINE_REL)
                                                     .read_text(encoding="utf-8")))
@@ -733,7 +733,8 @@ class MftInvariantNegatives(unittest.TestCase):
     def test_registry_covers_mft_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "MFT"),
-                         ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004", "INV-MFT-005"])
+                         ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004", "INV-MFT-005",
+                          "INV-MFT-006", "INV-MFT-007", "INV-MFT-008", "INV-MFT-009", "INV-MFT-010"])
 
     def test_all_transition_ids_are_covered(self) -> None:
         import json as _json

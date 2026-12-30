@@ -315,6 +315,32 @@
           "meaning": "reserved value; not produced by conforming writers"
         }
       ]
+    },
+    {
+      "field": "MFT_RECORD_HEADER.flags",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "record in use"
+        },
+        {
+          "raw": 2,
+          "meaning": "directory record"
+        },
+        {
+          "raw": 3,
+          "meaning": "record in use and directory"
+        },
+        {
+          "raw": 4,
+          "meaning": "reserved value; not produced by conforming writers"
+        }
+      ]
     }
   ]
 }

@@ -75,6 +75,20 @@ F-SYS_INFO.state	field	SYS_INFO.state	SYS_INFO.state declared with provenance DO
 F-SYS_INFO.unit_count	field	SYS_INFO.unit_count	SYS_INFO.unit_count declared with provenance DOC	unverified		
 F-SYS_INFO.record_count	field	SYS_INFO.record_count	SYS_INFO.record_count declared with provenance DOC	unverified		
 F-SYS_INFO.reserved	field	SYS_INFO.reserved	SYS_INFO.reserved declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.record_signature	field	MFT_RECORD_HEADER.record_signature	MFT_RECORD_HEADER.record_signature declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.usa_offset	field	MFT_RECORD_HEADER.usa_offset	MFT_RECORD_HEADER.usa_offset declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.usa_count	field	MFT_RECORD_HEADER.usa_count	MFT_RECORD_HEADER.usa_count declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.lsn	field	MFT_RECORD_HEADER.lsn	MFT_RECORD_HEADER.lsn declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.sequence_number	field	MFT_RECORD_HEADER.sequence_number	MFT_RECORD_HEADER.sequence_number declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.hard_link_count	field	MFT_RECORD_HEADER.hard_link_count	MFT_RECORD_HEADER.hard_link_count declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.first_attr_offset	field	MFT_RECORD_HEADER.first_attr_offset	MFT_RECORD_HEADER.first_attr_offset declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.flags	field	MFT_RECORD_HEADER.flags	MFT_RECORD_HEADER.flags declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.used_size	field	MFT_RECORD_HEADER.used_size	MFT_RECORD_HEADER.used_size declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.alloc_size	field	MFT_RECORD_HEADER.alloc_size	MFT_RECORD_HEADER.alloc_size declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.base_record	field	MFT_RECORD_HEADER.base_record	MFT_RECORD_HEADER.base_record declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.next_attr_id	field	MFT_RECORD_HEADER.next_attr_id	MFT_RECORD_HEADER.next_attr_id declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.pad	field	MFT_RECORD_HEADER.pad	MFT_RECORD_HEADER.pad declared with provenance DOC	unverified		
+F-MFT_RECORD_HEADER.reserved	field	MFT_RECORD_HEADER.reserved	MFT_RECORD_HEADER.reserved declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -128,6 +142,11 @@ V-HEADER.feature_bits=4	enum	HEADER.feature_bits=4	HEADER.feature_bits=4 means r
 V-HEADER.flags=0	enum	HEADER.flags=0	HEADER.flags=0 means no flags set	unverified		
 V-HEADER.flags=1	enum	HEADER.flags=1	HEADER.flags=1 means volume marked dirty	unverified		
 V-HEADER.flags=2	enum	HEADER.flags=2	HEADER.flags=2 means reserved value; not produced by conforming writers	unverified		
+V-MFT_RECORD_HEADER.flags=0	enum	MFT_RECORD_HEADER.flags=0	MFT_RECORD_HEADER.flags=0 means no flags set	unverified		
+V-MFT_RECORD_HEADER.flags=1	enum	MFT_RECORD_HEADER.flags=1	MFT_RECORD_HEADER.flags=1 means record in use	unverified		
+V-MFT_RECORD_HEADER.flags=2	enum	MFT_RECORD_HEADER.flags=2	MFT_RECORD_HEADER.flags=2 means directory record	unverified		
+V-MFT_RECORD_HEADER.flags=3	enum	MFT_RECORD_HEADER.flags=3	MFT_RECORD_HEADER.flags=3 means record in use and directory	unverified		
+V-MFT_RECORD_HEADER.flags=4	enum	MFT_RECORD_HEADER.flags=4	MFT_RECORD_HEADER.flags=4 means reserved value; not produced by conforming writers	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -169,6 +188,11 @@ I-INV-VOL-005	invariant	INV-VOL-005	INV-VOL-005: reserved bytes are zero-filled	
 I-INV-MFT-005	invariant	INV-MFT-005	INV-MFT-005: reserved bytes are zero-filled	unverified		
 I-INV-LOG-005	invariant	INV-LOG-005	INV-LOG-005: reserved bytes are zero-filled	unverified		
 I-INV-SYS-005	invariant	INV-SYS-005	INV-SYS-005: reserved bytes are zero-filled	unverified		
+I-INV-MFT-006	invariant	INV-MFT-006	INV-MFT-006: record signature matches the expected fixed marker	unverified		
+I-INV-MFT-007	invariant	INV-MFT-007	INV-MFT-007: update sequence array verifies across every sector of the record	unverified		
+I-INV-MFT-008	invariant	INV-MFT-008	INV-MFT-008: used size does not exceed alloc size and alloc size matches the record	unverified		
+I-INV-MFT-009	invariant	INV-MFT-009	INV-MFT-009: sequence number is non-zero and the update sequence array fits inside the header	unverified		
+I-INV-MFT-010	invariant	INV-MFT-010	INV-MFT-010: record flags belong to the enumerated value set	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

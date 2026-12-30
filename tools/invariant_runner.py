@@ -103,7 +103,9 @@ def main(
         if not manifest.is_absolute():
             manifest = root / manifest
         data = reproduce(root, manifest, param_flags)
-    if len(data) != struct.size:
+    if len(data) != struct.size and not (
+        len(data) >= struct.size and len(data) % 512 == 0
+    ):
         print(f"FAIL fixture size {len(data)} != declared struct size {struct.size}")
         return 1
     results = run_all(View(struct, data, root=root), checks, args.only)

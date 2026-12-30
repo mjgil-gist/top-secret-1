@@ -1,0 +1,37 @@
+{
+  "fixture_id": "mft-rec-001",
+  "description": "abstract MFT record fixture: in-use record, two sectors, fixup applied, session seed 1",
+  "structure": "MFT_RECORD_HEADER",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_mft_record.py",
+    "sha256": "e62ba6db89509a22febff1f07aa210bc0c901443e34a675b805a2562b6f727de"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "MFT_RECORD_HEADER"
+  },
+  "seed": 1,
+  "parameters": {
+    "usa_offset": 48,
+    "usa_count": 3,
+    "lsn": 1000,
+    "sequence_number": 1,
+    "hard_link_count": 1,
+    "first_attr_offset": 56,
+    "flags": 1,
+    "used_size": 1024,
+    "alloc_size": 1024,
+    "base_record": 0,
+    "next_attr_id": 2,
+    "update_sequence": 4660
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 1024,
+      "sha256": "48ff66ca02f2173014741b13c1284f7aa3e6303898b17308deb2dfbb0225cb17",
+      "published": false
+    }
+  ]
+}

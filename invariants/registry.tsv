@@ -40,3 +40,8 @@ INV-VOL-005	VOL	A	reserved bytes are zero-filled	tools/check_volume_invariants.p
 INV-MFT-005	MFT	A	reserved bytes are zero-filled	tools/check_mft_invariants.py	corpus/manifests/mft-001.json	DOC
 INV-LOG-005	LOG	A	reserved bytes are zero-filled	tools/check_log_invariants.py	corpus/manifests/log-001.json	DOC
 INV-SYS-005	SYS	A	reserved bytes are zero-filled	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
+INV-MFT-006	MFT	A	record signature matches the expected fixed marker	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
+INV-MFT-007	MFT	A	update sequence array verifies across every sector of the record	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
+INV-MFT-008	MFT	A	used size does not exceed alloc size and alloc size matches the record	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
+INV-MFT-009	MFT	B	sequence number is non-zero and the update sequence array fits inside the header	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC
+INV-MFT-010	MFT	A	record flags belong to the enumerated value set	tools/check_mft_header_invariants.py	corpus/manifests/mft-rec-001.json	DOC

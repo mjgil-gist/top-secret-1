@@ -104,3 +104,20 @@ struct SYS_INFO @0x00 size 64 {
   0x28   u64        record_count  ; DOC
   0x30   [u8; 16]   reserved      ; DOC  reserved region, zero-filled
 }
+
+struct MFT_RECORD_HEADER @0x00 size 48 {
+  0x00   [u8; 4]    record_signature  ; DOC  fixed record signature
+  0x04   u16        usa_offset        ; DOC
+  0x06   u16        usa_count         ; DOC
+  0x08   u64        lsn               ; DOC
+  0x10   u16        sequence_number   ; DOC
+  0x12   u16        hard_link_count   ; DOC
+  0x14   u16        first_attr_offset ; DOC
+  0x16   u16        flags             ; DOC  enumerated unsigned value set
+  0x18   u32        used_size         ; DOC
+  0x1C   u32        alloc_size        ; DOC
+  0x20   u64        base_record       ; DOC
+  0x28   u16        next_attr_id      ; DOC
+  0x2A   u16        pad               ; DOC  alignment padding, zero-filled
+  0x2C   u32        reserved          ; DOC  reserved region, zero-filled
+}
