@@ -11,6 +11,24 @@
       ]
     },
     {
+      "field": "RECORD.record_type",
+      "type": "u32",
+      "values": [
+        {"raw": 0, "meaning": "data record"},
+        {"raw": 1, "meaning": "directory record"},
+        {"raw": 2, "meaning": "UNK"}
+      ]
+    },
+    {
+      "field": "RECORD.state",
+      "type": "u16",
+      "values": [
+        {"raw": 0, "meaning": "in use"},
+        {"raw": 1, "meaning": "deleted"},
+        {"raw": 2, "meaning": "UNK"}
+      ]
+    },
+    {
       "field": "RUN_ENTRY.run_kind",
       "type": "u32",
       "values": [

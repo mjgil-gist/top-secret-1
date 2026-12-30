@@ -39,3 +39,19 @@ struct RUN_ENTRY @0x00 size 16 {
   0x0D   u8         cluster_count ; INF
   0x0E   u16        checksum      ; DOC
 }
+
+struct RECORD @0x00 size 56 {
+  // UNK-0004: reserved header bytes inside the record envelope.
+  // UNK-0005: trailing pad bytes after the state field.
+  0x00   u32        record_type      ; DOC  enumerated unsigned value set
+  0x04   u16        flags            ; DOC
+  0x06   u16        attr_offset      ; DOC
+  0x08   u64        sequence         ; DOC
+  0x10   u64        timestamp        ; DOC
+  0x18   [u8; 16]   reserved         ; UNK-0004
+  0x28   u32        payload_size     ; DOC
+  0x2C   u32        payload_checksum ; DOC
+  0x30   u32        owner_ref        ; INF
+  0x34   u16        state            ; DOC  enumerated unsigned value set
+  0x36   [u8; 2]    pad              ; UNK-0005
+}

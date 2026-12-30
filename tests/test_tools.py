@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import check_provenance  # noqa: E402
 import check_header_invariants  # noqa: E402
 import check_index_invariants  # noqa: E402
+import check_record_invariants  # noqa: E402
 import check_registry  # noqa: E402
 import check_run_invariants  # noqa: E402
 import dashboard  # noqa: E402
@@ -86,6 +87,9 @@ class RepoGates(unittest.TestCase):
     def test_run_invariants_pass_on_repository(self) -> None:
         self.assertEqual(check_run_invariants.main(["--root", str(ROOT)]), 0)
 
+    def test_record_invariants_pass_on_repository(self) -> None:
+        self.assertEqual(check_record_invariants.main(["--root", str(ROOT)]), 0)
+
     def test_dashboard_grades_ratios_not_absolute_unknowns(self) -> None:
         metrics = dashboard.compute(ROOT)
         self.assertGreater(metrics["schema"]["known_ratio"], 0)
@@ -141,6 +145,17 @@ class RegistryNegatives(unittest.TestCase):
         self.ws.edit("invariants/registry.tsv", "INV-HDR-001\tHDR", "INV-HDR-001\tIDX")
         findings = check_registry.check(self.ws.root)
         self.assertTrue(any("does not match id prefix" in f for f in findings), findings)
+
+    def test_rejects_check_tool_not_referencing_id(self) -> None:
+        self.ws.edit(
+            "invariants/registry.tsv",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\t"
+            "tools/check_header_invariants.py",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\t"
+            "tools/check_index_invariants.py",
+        )
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("does not reference INV-HDR-001" in f for f in findings), findings)
 
     def test_rejects_missing_check_path(self) -> None:
         self.ws.edit(
@@ -486,6 +501,51 @@ class DashboardGrading(unittest.TestCase):
         for name in ("HEADER", "IDX_ENTRY", "RUN_ENTRY"):
             self.assertIn(name, out)
         self.assertIn("UNK-0003", out)
+
+
+class RecordInvariantNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "RECORD")
+
+    def _view(self, **overrides):
+        from layout import View
+        data = bytearray(check_record_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "rec-001.json"
+        ))
+        for name, value in overrides.items():
+            f = self.struct.field_named(name)
+            data[f.offset : f.end] = value.to_bytes(f.size, "big",
+                                                    signed=f.type_repr.startswith("i"))
+        return View(self.struct, bytes(data), root=self.ws.root)
+
+    def test_unknown_record_type_is_reported(self) -> None:
+        findings = check_record_invariants.check_inv_rec_001(self._view(record_type=9))
+        self.assertTrue(any("INV-REC-001" in f for f in findings), findings)
+
+    def test_zero_payload_size_is_reported(self) -> None:
+        findings = check_record_invariants.check_inv_rec_002(self._view(payload_size=0))
+        self.assertTrue(any("INV-REC-002" in f for f in findings), findings)
+
+    def test_unknown_state_is_reported(self) -> None:
+        findings = check_record_invariants.check_inv_rec_003(self._view(state=5))
+        self.assertTrue(any("INV-REC-003" in f for f in findings), findings)
+
+    def test_attr_offset_beyond_record_size_is_reported(self) -> None:
+        findings = check_record_invariants.check_inv_rec_004(self._view(attr_offset=0xFFFE))
+        self.assertTrue(any("INV-REC-004" in f for f in findings), findings)
+
+    def test_clean_fixture_passes_all_checks(self) -> None:
+        results = check_record_invariants.run_all(self._view())
+        self.assertTrue(all(v == [] for v in results.values()), results)
+
+    def test_registry_covers_record_area(self) -> None:
+        rows = idl.load_registry(self.ws.root)
+        self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "REC"),
+                         ["INV-REC-001", "INV-REC-002", "INV-REC-003", "INV-REC-004"])
 
 
 class SchemaParser(unittest.TestCase):

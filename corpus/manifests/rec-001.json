@@ -1,0 +1,34 @@
+{
+  "fixture_id": "rec-001",
+  "description": "abstract record fixture: in-use data record, session seed 1",
+  "structure": "RECORD",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_record.py",
+    "sha256": "186ae65cbcaf8fe5fec7ae544aeb21fcd9db612c6c43c109b1271308ac39774c"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "RECORD"
+  },
+  "seed": 1,
+  "parameters": {
+    "record_type": 0,
+    "flags": 1,
+    "attr_offset": 8,
+    "sequence": 1,
+    "timestamp": 1000,
+    "payload_size": 128,
+    "payload_checksum": 4096,
+    "owner_ref": 4660,
+    "state": 0
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 56,
+      "sha256": "33c2852e1714d2dcfaecd8e40432259d73664a4405315e50b76e588944367b39",
+      "published": false
+    }
+  ]
+}

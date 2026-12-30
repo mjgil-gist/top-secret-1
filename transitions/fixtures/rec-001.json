@@ -1,0 +1,5 @@
+{
+  "note": "abstract transition fixture: an in-use record entry carries a non-empty payload reference; bytes are reproduced from corpus/manifests/rec-001.json",
+  "transitions": ["T-003"],
+  "fixture": "corpus/manifests/rec-001.json"
+}

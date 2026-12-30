@@ -70,8 +70,13 @@ def check(root: Path) -> list[str]:
             findings.append(f"{where}: empty statement")
         check_ref = row.get("check", "")
         if check_ref != "pending":
-            if not (root / check_ref).exists():
+            check_path = root / check_ref
+            if not check_path.exists():
                 findings.append(f"{where}: check path does not exist: {check_ref}")
+            elif inv and inv not in check_path.read_text(encoding="utf-8", errors="replace"):
+                findings.append(
+                    f"{where}: check tool {check_ref} does not reference {inv}"
+                )
         fixture_ref = row.get("fixture", "")
         if fixture_ref != "pending":
             if not (root / fixture_ref).exists():

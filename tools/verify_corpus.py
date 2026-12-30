@@ -47,6 +47,14 @@ PARAM_FLAGS = {
     "data_lcn": "--data-lcn",
     "state": "--state",
     "cluster_count": "--cluster-count",
+    "record_type": "--record-type",
+    "flags": "--flags",
+    "attr_offset": "--attr-offset",
+    "sequence": "--sequence",
+    "timestamp": "--timestamp",
+    "payload_size": "--payload-size",
+    "payload_checksum": "--payload-checksum",
+    "owner_ref": "--owner-ref",
 }
 
 

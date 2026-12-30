@@ -10,6 +10,11 @@
       "id": "T-002",
       "area": "RUN",
       "statement": "a run entry of allocated kind describes a non-empty run with a data reference"
+    },
+    {
+      "id": "T-003",
+      "area": "REC",
+      "statement": "an in-use record entry carries a non-empty payload reference"
     }
   ]
 }

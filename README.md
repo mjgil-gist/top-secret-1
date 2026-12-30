@@ -31,5 +31,6 @@ Run the gates:
     python3 tools/check_header_invariants.py
     python3 tools/check_index_invariants.py
     python3 tools/check_run_invariants.py
+    python3 tools/check_record_invariants.py
     python3 tools/dashboard.py
     python3 -m unittest discover -s tests

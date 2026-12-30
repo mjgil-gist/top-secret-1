@@ -14,3 +14,6 @@ Dashboard grading: explained counts (`known_bytes`, `meaning_known`,
 `implemented`, `covered`) must not decrease and open counts (`pending`,
 `uncovered`) must not increase; ratios and declared totals are informational.
 Run `python3 tools/dashboard.py --explain` for the per-struct byte split.
+
+The registry gate also requires that each row's `check` tool references the
+invariant id it claims to implement.

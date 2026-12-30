@@ -8,3 +8,7 @@ INV-RUN-001	RUN	A	run kind belongs to the enumerated value set	tools/check_run_i
 INV-RUN-002	RUN	A	run length is non-zero	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
 INV-RUN-003	RUN	A	run state belongs to the enumerated value set	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
 INV-RUN-004	RUN	B	cluster count never exceeds the declared run length	tools/check_run_invariants.py	corpus/manifests/run-001.json	DOC
+INV-REC-001	REC	A	record type belongs to the enumerated value set	tools/check_record_invariants.py	corpus/manifests/rec-001.json	DOC
+INV-REC-002	REC	A	record payload size is non-zero	tools/check_record_invariants.py	corpus/manifests/rec-001.json	DOC
+INV-REC-003	REC	A	record state belongs to the enumerated value set	tools/check_record_invariants.py	corpus/manifests/rec-001.json	DOC
+INV-REC-004	REC	B	attribute offset stays inside the declared record capacity	tools/check_record_invariants.py	corpus/manifests/rec-001.json	DOC
