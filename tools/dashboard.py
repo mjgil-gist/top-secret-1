@@ -286,7 +286,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.json:
         print(json.dumps(metrics, indent=2, sort_keys=True))
-    if args.explain:
+    elif args.explain:
         structs, _ = idl.load_schema(root) if (root / "schema").exists() else ([], [])
         print("struct\tdeclared\tknown\tunknown\tgap\tunknown_ids")
         for row in _struct_breakdown(root, structs):
@@ -305,6 +305,8 @@ def main(argv: list[str] | None = None) -> int:
         for item in findings:
             print(f"FAIL {item}")
         return 1
+    if args.json:
+        return 0
     print("dashboard: ok")
     for key, value in sorted(_flatten(metrics).items()):
         print(f"  {key} = {value}")
