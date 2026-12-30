@@ -28,3 +28,7 @@ INV-SYS-001	SYS	A	system information signature matches expected marker	tools/che
 INV-SYS-002	SYS	A	boot mode belongs to the enumerated value set	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
 INV-SYS-003	SYS	A	system state belongs to the enumerated value set	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
 INV-SYS-004	SYS	B	declared unit count is non-zero and the record count does not exceed it	tools/check_sys_invariants.py	corpus/manifests/sys-001.json	DOC
+INV-HDR-003	HDR	A	alignment padding bytes are zero	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-HDR-004	HDR	A	header checksum equals the folded byte sum of the other header bytes	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-HDR-005	HDR	B	reserved tail region is zero-filled	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
+INV-HDR-006	HDR	A	feature bits and header flags belong to the enumerated value sets	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC

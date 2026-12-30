@@ -74,6 +74,9 @@ PARAM_FLAGS = {
     "boot_mode": "--boot-mode",
     "unit_count": "--unit-count",
     "record_count": "--record-count",
+    "volume_serial": "--volume-serial",
+    "journal_lcn": "--journal-lcn",
+    "feature_bits": "--feature-bits",
 }
 
 

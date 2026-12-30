@@ -69,6 +69,17 @@ def build(struct_def: idl.Struct, params: dict) -> bytes:
         raw = (MARKER + b"\x00" * marker.size)[: marker.size]
         base[marker.offset : marker.offset + marker.size] = raw
 
+    # Documented padding and reserved regions are zero-filled.
+    for f in struct_def.fields:
+        if f.name.startswith("pad_") or f.name.startswith("reserved"):
+            base[f.offset : f.end] = b"\x00" * f.size
+
+    checksum = field_map.get("header_checksum")
+    if checksum is not None:
+        body = bytes(base[checksum.end :]) + bytes(base[: checksum.offset])
+        value = sum(body) & 0xFFFF
+        base[checksum.offset : checksum.end] = value.to_bytes(checksum.size, "big")
+
     return bytes(base)
 
 
@@ -85,6 +96,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--mirror-lcn", type=int, default=0)
     parser.add_argument("--record-code", type=int, default=-1)
     parser.add_argument("--block-code", type=int, default=-1)
+    parser.add_argument("--volume-serial", type=int, default=4660)
+    parser.add_argument("--journal-lcn", type=int, default=0)
+    parser.add_argument("--feature-bits", type=int, default=3)
+    parser.add_argument("--flags", type=int, default=0)
     parser.add_argument("--report", action="store_true", help="print a JSON summary")
     args = parser.parse_args(argv)
 
@@ -109,6 +124,10 @@ def main(argv: list[str] | None = None) -> int:
         "mirror_lcn": args.mirror_lcn,
         "record_code": args.record_code,
         "block_code": args.block_code,
+        "volume_serial": args.volume_serial,
+        "journal_lcn": args.journal_lcn,
+        "feature_bits": args.feature_bits,
+        "flags": args.flags,
     }
     data = build(struct_def, params)
 

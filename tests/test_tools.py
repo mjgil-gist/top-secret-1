@@ -273,7 +273,7 @@ class CorpusNegatives(unittest.TestCase):
     def test_rejects_tampered_generator_hash(self) -> None:
         self.ws.edit(
             "corpus/manifests/hdr-001.json",
-            '"sha256": "e4b579677aec149044c3c3b32b92ceff360bb6bbb47a8d7ef4b6049d616d3951"',
+            '"sha256": "0f8f550b4f99786224ac476b6ee8c2ea9bbaa7d7e2eb7437e253b34cec5892e5"',
             '"sha256": "' + "0" * 64 + '"',
         )
         findings = verify_corpus.check(self.ws.root)
@@ -284,7 +284,7 @@ class CorpusNegatives(unittest.TestCase):
         text = path.read_text(encoding="utf-8")
         path.write_text(
             text.replace(
-                "17ca5bba5d82ffc1a6e37e52df0aca801731d716eaae568a16b90e60a3bda73c",
+                "8f1d6fe2e4e2e6f4ed072f3f59fa1b9be504e0068c56640197b1556e81da87f8",
                 "1" * 64,
             ),
             encoding="utf-8",
@@ -903,6 +903,60 @@ class StrictMode(unittest.TestCase):
         metrics["transitions"]["uncovered"] = 2
         findings = dashboard.strict_findings(ROOT, metrics)
         self.assertEqual(len(findings), 2, findings)
+
+
+class HeaderRoundNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+        structs, errors = idl.load_schema(self.ws.root)
+        self.assertEqual(errors, [])
+        self.struct = next(s for s in structs if s.name == "HEADER")
+
+    def _data(self) -> bytearray:
+        return bytearray(check_header_invariants._reproduce(
+            self.ws.root, self.ws.root / "corpus" / "manifests" / "hdr-001.json"))
+
+    def _view(self, data: bytes):
+        from layout import View
+        return View(self.struct, data, root=self.ws.root)
+
+    def test_nonzero_padding_is_reported(self) -> None:
+        data = self._data()
+        f = self.struct.field_named("pad_block")
+        data[f.offset] = 1
+        findings = check_header_invariants.check_inv_hdr_003(self._view(bytes(data)))
+        self.assertTrue(any("pad_block" in f for f in findings), findings)
+
+    def test_wrong_checksum_is_reported(self) -> None:
+        data = self._data()
+        f = self.struct.field_named("header_checksum")
+        data[f.offset] ^= 0xFF
+        findings = check_header_invariants.check_inv_hdr_004(self._view(bytes(data)))
+        self.assertTrue(any("header_checksum" in f for f in findings), findings)
+
+    def test_nonzero_reserved_tail_is_reported(self) -> None:
+        from layout import View
+        data = self._data()
+        f = self.struct.field_named("reserved_tail")
+        data[f.offset] = 0xAA
+        self.assertTrue(check_header_invariants.check_inv_hdr_005(
+            View(self.struct, bytes(data), root=self.ws.root)))
+
+    def test_unknown_feature_bits_are_reported(self) -> None:
+        data = self._data()
+        f = self.struct.field_named("feature_bits")
+        data[f.offset : f.end] = (9).to_bytes(4, "big")
+        from layout import View
+        findings = check_header_invariants.check_inv_hdr_006(
+            View(self.struct, bytes(data), root=self.ws.root))
+        self.assertTrue(any("feature_bits" in x for x in findings), findings)
+
+    def test_header_has_no_unknown_bytes(self) -> None:
+        structs, _ = idl.load_schema(self.ws.root)
+        rows = dashboard._struct_breakdown(self.ws.root, structs)
+        header = next(r for r in rows if r["struct"] == "HEADER")
+        self.assertEqual(header["known_bytes"], 512 - 3)
 
 
 class SchemaParser(unittest.TestCase):

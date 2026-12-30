@@ -5,7 +5,7 @@
   "generator_class": "public",
   "generator": {
     "path": "corpus/generators/generate_header.py",
-    "sha256": "e4b579677aec149044c3c3b32b92ceff360bb6bbb47a8d7ef4b6049d616d3951"
+    "sha256": "0f8f550b4f99786224ac476b6ee8c2ea9bbaa7d7e2eb7437e253b34cec5892e5"
   },
   "schema": {
     "path": "schema/format.idl",
@@ -21,13 +21,17 @@
     "index_lcn": 0,
     "mirror_lcn": 0,
     "record_code": -1,
-    "block_code": -1
+    "block_code": -1,
+    "volume_serial": 4660,
+    "journal_lcn": 0,
+    "feature_bits": 3,
+    "flags": 0
   },
   "outputs": [
     {
       "role": "input",
       "size": 512,
-      "sha256": "17ca5bba5d82ffc1a6e37e52df0aca801731d716eaae568a16b90e60a3bda73c",
+      "sha256": "8f1d6fe2e4e2e6f4ed072f3f59fa1b9be504e0068c56640197b1556e81da87f8",
       "published": false
     }
   ]

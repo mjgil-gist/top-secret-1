@@ -8,7 +8,3 @@ UNK-0006	VOLUME_INFO	0x0024	4	reserved volume header bytes; semantics to be conf
 UNK-0007	MFT_ENTRY	0x0028	24	reserved entry envelope bytes; semantics to be confirmed
 UNK-0008	LOG_FRAME	0x0014	4	trailing log frame header bytes; semantics to be confirmed
 UNK-0009	SYS_INFO	0x0030	16	reserved system information bytes; semantics to be confirmed
-UNK-0010	HEADER	0x000E	26	bytes between group size and total unit count; semantics to be confirmed
-UNK-0011	HEADER	0x0041	3	bytes between the two signed size codes; semantics to be confirmed
-UNK-0012	HEADER	0x0045	3	bytes between the block code and identity; semantics to be confirmed
-UNK-0013	HEADER	0x0050	432	trailing header envelope bytes; semantics to be confirmed

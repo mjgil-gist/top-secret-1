@@ -271,6 +271,50 @@
           "meaning": "reserved value; not produced by conforming writers"
         }
       ]
+    },
+    {
+      "field": "HEADER.feature_bits",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no features enabled"
+        },
+        {
+          "raw": 1,
+          "meaning": "journaling enabled"
+        },
+        {
+          "raw": 2,
+          "meaning": "header checksums enabled"
+        },
+        {
+          "raw": 3,
+          "meaning": "journaling and header checksums enabled"
+        },
+        {
+          "raw": 4,
+          "meaning": "reserved value; not produced by conforming writers"
+        }
+      ]
+    },
+    {
+      "field": "HEADER.flags",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "volume marked dirty"
+        },
+        {
+          "raw": 2,
+          "meaning": "reserved value; not produced by conforming writers"
+        }
+      ]
     }
   ]
 }

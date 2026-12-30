@@ -25,3 +25,7 @@ its struct name, parameter-to-flag map, `CHECKS` table and per-id functions.
 byte, registered unknown range, unexplained enumerated value, pending
 invariant or uncovered transition remains. Normal mode keeps the regression
 baseline; strict mode names what is still unknown.
+
+Header envelope: the padding and reserved regions are declared fields with
+invariants (zero-filled padding, folded-sum header checksum, zero-filled
+reserved tail, enumerated feature bits and flags).
