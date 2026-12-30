@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Registry gate: invariant identifiers and unknown-range declarations.
+
+Checks:
+  * registry IDs follow INV-<AREA>-<NNN>, are unique, and agree with the area prefix
+  * tier is one of A/B/C (conformance levels from docs/governance.md)
+  * statement is non-empty
+  * `check` and `fixture` are either `pending` or a repository-relative path that exists
+  * unknown rows use UNK-nnnn, are unique, reference a declared struct, sit inside
+    that struct, and do not overlap each other
+  * every UNK-nnnn declared in unknowns.tsv is referenced from the schema
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import idl  # noqa: E402
+
+INV_RE = re.compile(r"^INV-([A-Z]{3})-(\d{3})$")
+AREAS = {"HDR", "IDX", "REC", "MFT", "RUN", "LOG", "VOL", "SYS"}
+TIERS = {"A", "B", "C"}
+
+
+def _int(value: str) -> int | None:
+    try:
+        return int(value, 0)
+    except (TypeError, ValueError):
+        return None
+
+
+def check(root: Path) -> list[str]:
+    findings: list[str] = []
+    try:
+        structs, errors = idl.load_schema(root)
+        registry = idl.load_registry(root)
+        unknowns = idl.load_unknowns(root)
+    except idl.SchemaError as exc:
+        return [str(exc)]
+    findings.extend(errors)
+
+    by_name = {s.name: s for s in structs}
+
+    # --- invariant registry -------------------------------------------------
+    seen: set[str] = set()
+    for i, row in enumerate(registry, start=2):
+        inv = row.get("id", "")
+        where = f"invariants/registry.tsv:{i}"
+        m = INV_RE.match(inv)
+        if not m:
+            findings.append(f"{where}: malformed invariant id {inv!r}")
+        else:
+            if inv in seen:
+                findings.append(f"{where}: duplicate invariant id {inv}")
+            seen.add(inv)
+            if row.get("area") != m.group(1):
+                findings.append(
+                    f"{where}: area {row.get('area')!r} does not match id prefix {m.group(1)}"
+                )
+        if row.get("area") not in AREAS:
+            findings.append(f"{where}: unknown area {row.get('area')!r}")
+        if row.get("tier") not in TIERS:
+            findings.append(f"{where}: tier must be one of A/B/C, found {row.get('tier')!r}")
+        if not row.get("statement", "").strip():
+            findings.append(f"{where}: empty statement")
+        check_ref = row.get("check", "")
+        if check_ref != "pending":
+            if not (root / check_ref).exists():
+                findings.append(f"{where}: check path does not exist: {check_ref}")
+        fixture_ref = row.get("fixture", "")
+        if fixture_ref != "pending":
+            if not (root / fixture_ref).exists():
+                findings.append(f"{where}: fixture path does not exist: {fixture_ref}")
+
+    # --- unknown ranges -----------------------------------------------------
+    referenced: set[str] = set()
+    for s in structs:
+        referenced.update(s.unk_refs)
+        for f in s.fields:
+            if idl.UNK_RE.match(f.provenance):
+                referenced.add(f.provenance)
+
+    seen_unk: set[str] = set()
+    spans: list[tuple[str, int, int, str]] = []
+    for i, row in enumerate(unknowns, start=2):
+        where = f"invariants/unknowns.tsv:{i}"
+        unk = row.get("id", "")
+        if not idl.UNK_RE.match(unk):
+            findings.append(f"{where}: malformed unknown id {unk!r}")
+        elif unk in seen_unk:
+            findings.append(f"{where}: duplicate unknown id {unk}")
+        seen_unk.add(unk)
+
+        name = row.get("structure", "")
+        struct = by_name.get(name)
+        if struct is None:
+            findings.append(f"{where}: unknown structure {name!r}")
+            continue
+        offset = _int(row.get("offset", ""))
+        size = _int(row.get("size", ""))
+        if offset is None or size is None or offset < 0 or size <= 0:
+            findings.append(f"{where}: offset/size must be non-negative integers")
+            continue
+        if offset + size > struct.size:
+            findings.append(
+                f"{where}: range 0x{offset:X}+{size} exceeds struct {name} size {struct.size}"
+            )
+            continue
+        for o_struct, o_off, o_size, o_id in spans:
+            if o_struct != name:
+                continue
+            if offset < o_off + o_size and o_off < offset + size:
+                findings.append(f"{where}: {unk} overlaps {o_id} in {name}")
+        spans.append((name, offset, size, unk))
+
+        if not row.get("note", "").strip():
+            findings.append(f"{where}: unknown range {unk} must carry a note")
+        if unk not in referenced:
+            findings.append(f"{where}: {unk} is not referenced from schema/")
+
+    return findings
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
+    args = parser.parse_args(argv)
+    findings = check(Path(args.root).resolve())
+    if findings:
+        for item in findings:
+            print(f"FAIL {item}")
+        print(f"check_registry: {len(findings)} finding(s)")
+        return 1
+    print("check_registry: ok")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

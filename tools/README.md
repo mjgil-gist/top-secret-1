@@ -1,6 +1,22 @@
 # Tools
 
-- `check_provenance` — verify every spec row/rule has a valid provenance tag.
-- `check_registry` — validate invariant IDs and unknown-range registry.
-- `dashboard` — completeness metrics; fail on regressions.
-- `sanitize` — gate output before anything crosses into this repository.
+Validation, sanitization, and completeness utilities. Python 3 standard library
+only; every gate takes `--root PATH` (default: this repository) and exits
+non-zero on findings.
+
+| tool | purpose |
+|---|---|
+| `idl.py` | parser for the schema layout definitions (shared, not a gate) |
+| `check_provenance.py` | every schema field and invariant row carries a valid tag |
+| `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
+| `sanitize.py` | abstract-format gate; reports location and rule only, never content |
+| `verify_corpus.py` | re-runs generators and checks manifest hashes against the schema |
+| `dashboard` | completeness metrics; fail on regressions (planned) |
+
+Local run:
+
+    python3 tools/check_provenance.py
+    python3 tools/check_registry.py
+    python3 tools/sanitize.py
+    python3 tools/verify_corpus.py
+    python3 -m unittest discover -s tests

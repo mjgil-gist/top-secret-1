@@ -24,3 +24,13 @@ jobs:
       - name: Reject binary blobs
         run: |
           ! git ls-files | grep -E '\.(img|vhd|vhdx|qcow2|pdb|sys|dll|bin|dump)$'
+      - name: Provenance gate
+        run: python3 tools/check_provenance.py
+      - name: Invariant and unknown-range registry gate
+        run: python3 tools/check_registry.py
+      - name: Abstract-format gate
+        run: python3 tools/sanitize.py
+      - name: Corpus manifest gate
+        run: python3 tools/verify_corpus.py
+      - name: Toolchain self-checks
+        run: python3 -m unittest discover -s tests

@@ -15,5 +15,15 @@ authoritative representation of the specification surface being iterated on.
 | `corpus/` | deterministic fixture generators and manifests (no blobs) |
 | `tools/` | validation, sanitization, and completeness utilities |
 | `docs/` | abstract project policies |
+| `tests/` | self-checks (positive and negative cases) for the toolchain gates |
 
-Status: pre-release skeleton.
+Status: pre-release skeleton; validation toolchain and deterministic corpus
+generator in place.
+
+Run the gates:
+
+    python3 tools/check_provenance.py
+    python3 tools/check_registry.py
+    python3 tools/sanitize.py
+    python3 tools/verify_corpus.py
+    python3 -m unittest discover -s tests

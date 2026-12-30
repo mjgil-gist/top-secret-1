@@ -1,0 +1,10 @@
+{
+  "fixture_id": "ex-001",
+  "description": "abstract manifest shape reference; not a reproducible pin",
+  "structure": "HEADER",
+  "generator_class": "public",
+  "generator": {"path": "corpus/generators/generate_header.py", "sha256": "<sha256>"},
+  "seed": 1,
+  "parameters": {"unit_size": 512, "group_size": 8, "record_size": 1024, "total_units": 8192, "identity": 0},
+  "outputs": [{"role": "input", "size": 512, "sha256": "<sha256>", "published": false}]
+}

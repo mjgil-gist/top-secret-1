@@ -1,0 +1,236 @@
+"""Self-checks for the validation toolchain (positive and negative cases).
+
+Negative cases run each gate against a temporary copy of the repository with a
+deliberate defect, so a gate that silently stops working fails here.
+"""
+
+from __future__ import annotations
+
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+
+import check_provenance  # noqa: E402
+import check_registry  # noqa: E402
+import idl  # noqa: E402
+import sanitize  # noqa: E402
+import verify_corpus  # noqa: E402
+
+COPY_DIRS = ("schema", "invariants", "corpus", "tools")
+
+
+class Workspace:
+    """Temporary copy of the repository surface under test."""
+
+    def __init__(self) -> None:
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name) / "repo"
+        for name in COPY_DIRS:
+            shutil.copytree(ROOT / name, self.root / name)
+
+    def close(self) -> None:
+        self._tmp.cleanup()
+
+    def edit(self, rel: str, old: str, new: str) -> None:
+        path = self.root / rel
+        text = path.read_text(encoding="utf-8")
+        self.assert_in(old, text)
+        path.write_text(text.replace(old, new, 1), encoding="utf-8")
+
+    @staticmethod
+    def assert_in(needle: str, haystack: str) -> None:
+        if needle not in haystack:
+            raise AssertionError(f"pattern not found for test setup: {needle!r}")
+
+    def write(self, rel: str, text: str) -> None:
+        path = self.root / rel
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+
+
+class RepoGates(unittest.TestCase):
+    def test_provenance_passes_on_repository(self) -> None:
+        self.assertEqual(check_provenance.check(ROOT), [])
+
+    def test_registry_passes_on_repository(self) -> None:
+        self.assertEqual(check_registry.check(ROOT), [])
+
+    def test_sanitize_passes_on_repository(self) -> None:
+        self.assertEqual(sanitize.check(ROOT), [])
+
+    def test_corpus_passes_on_repository(self) -> None:
+        self.assertEqual(verify_corpus.check(ROOT), [])
+
+
+class ProvenanceNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_rejects_unknown_tag(self) -> None:
+        self.ws.edit("schema/format.idl", "; DOC  fixed signature", "; TRUSTME")
+        findings = check_provenance.check(self.ws.root)
+        self.assertTrue(any("invalid provenance tag" in f for f in findings), findings)
+
+    def test_rejects_unregistered_unk_reference(self) -> None:
+        self.ws.edit("schema/format.idl", "; DOC  fixed signature", "; UNK-9999")
+        findings = check_provenance.check(self.ws.root)
+        self.assertTrue(any("UNK-9999" in f for f in findings), findings)
+
+    def test_rejects_bad_registry_provenance(self) -> None:
+        self.ws.edit("invariants/registry.tsv", "\tDOC", "\tMAYBE")
+        findings = check_provenance.check(self.ws.root)
+        self.assertTrue(any("registry.tsv" in f for f in findings), findings)
+
+
+class RegistryNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_rejects_malformed_id(self) -> None:
+        self.ws.edit("invariants/registry.tsv", "INV-HDR-001", "INV-HDR-1")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("malformed invariant id" in f for f in findings), findings)
+
+    def test_rejects_duplicate_id(self) -> None:
+        self.ws.edit("invariants/registry.tsv", "INV-HDR-002", "INV-HDR-001")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("duplicate invariant id" in f for f in findings), findings)
+
+    def test_rejects_bad_tier(self) -> None:
+        self.ws.edit("invariants/registry.tsv", "\tA\t", "\tZ\t")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("tier must be" in f for f in findings), findings)
+
+    def test_rejects_area_prefix_mismatch(self) -> None:
+        self.ws.edit("invariants/registry.tsv", "INV-HDR-001\tHDR", "INV-HDR-001\tIDX")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("does not match id prefix" in f for f in findings), findings)
+
+    def test_rejects_missing_check_path(self) -> None:
+        self.ws.edit(
+            "invariants/registry.tsv",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\tpending",
+            "INV-HDR-001\tHDR\tA\theader signature matches expected marker\ttools/missing.py",
+        )
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("check path does not exist" in f for f in findings), findings)
+
+    def test_rejects_out_of_bounds_unknown(self) -> None:
+        self.ws.edit("invariants/unknowns.tsv", "\t0x0000\t3\t", "\t0x01FF\t4\t")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("exceeds struct" in f for f in findings), findings)
+
+    def test_rejects_unreferenced_unknown(self) -> None:
+        self.ws.edit("schema/format.idl", "UNK-0001: the entry bytes", "the entry bytes")
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("not referenced from schema" in f for f in findings), findings)
+
+    def test_rejects_overlapping_unknowns(self) -> None:
+        self.ws.edit(
+            "invariants/unknowns.tsv",
+            "UNK-0001\tHEADER\t0x0000\t3\t",
+            "UNK-0001\tHEADER\t0x0000\t3\t",
+        )
+        path = self.ws.root / "invariants" / "unknowns.tsv"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            + "UNK-0002\tHEADER\t0x0001\t2\toverlapping probe\n",
+            encoding="utf-8",
+        )
+        self.ws.edit("invariants/registry.tsv", "INV-HDR-002\tHDR\tA\t", "INV-HDR-002\tHDR\tA\t")
+        self.ws.edit(
+            "schema/format.idl",
+            "// UNK-0001:",
+            "// UNK-0002 reference\n  // UNK-0001:",
+        )
+        findings = check_registry.check(self.ws.root)
+        self.assertTrue(any("overlaps" in f for f in findings), findings)
+
+
+class SanitizeNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_rejects_email(self) -> None:
+        self.ws.write("docs/probe.md", "contact: someone" + "@" + "example.invalid\n")
+        findings = sanitize.check(self.ws.root)
+        self.assertTrue(any("email-address" in f for f in findings), findings)
+
+    def test_finding_never_echoes_content(self) -> None:
+        marker = "someone" + "@" + "example.invalid"
+        self.ws.write("docs/probe.md", f"contact: {marker}\n")
+        for finding in sanitize.check(self.ws.root):
+            self.assertNotIn(marker, finding)
+
+    def test_rejects_binary_file(self) -> None:
+        (self.ws.root / "docs").mkdir(exist_ok=True)
+        (self.ws.root / "docs" / "blob.dat").write_bytes(b"\x00\x01\x02")
+        findings = sanitize.check(self.ws.root)
+        self.assertTrue(any("binary-content" in f for f in findings), findings)
+
+    def test_rejects_absolute_path(self) -> None:
+        self.ws.write("docs/probe.md", "built under /" + "home/alice/project\n")
+        findings = sanitize.check(self.ws.root)
+        self.assertTrue(any("absolute-user-path" in f for f in findings), findings)
+
+
+class CorpusNegatives(unittest.TestCase):
+    def setUp(self) -> None:
+        self.ws = Workspace()
+        self.addCleanup(self.ws.close)
+
+    def test_rejects_tampered_generator_hash(self) -> None:
+        self.ws.edit(
+            "corpus/manifests/hdr-001.json",
+            '"sha256": "ce591ce218a7e7f446945e75ed00ab547f4b89a73591363179b342da24da0f97"',
+            '"sha256": "' + "0" * 64 + '"',
+        )
+        findings = verify_corpus.check(self.ws.root)
+        self.assertTrue(any("generator hash mismatch" in f for f in findings), findings)
+
+    def test_rejects_tampered_output_hash(self) -> None:
+        path = self.ws.root / "corpus" / "manifests" / "hdr-001.json"
+        text = path.read_text(encoding="utf-8")
+        path.write_text(
+            text.replace(
+                "17ca5bba5d82ffc1a6e37e52df0aca801731d716eaae568a16b90e60a3bda73c",
+                "1" * 64,
+            ),
+            encoding="utf-8",
+        )
+        findings = verify_corpus.check(self.ws.root)
+        self.assertTrue(any("output hash mismatch" in f for f in findings), findings)
+
+    def test_rejects_published_output(self) -> None:
+        self.ws.edit(
+            "corpus/manifests/hdr-001.json", '"published": false', '"published": true'
+        )
+        findings = verify_corpus.check(self.ws.root)
+        self.assertTrue(any("published=false" in f for f in findings), findings)
+
+
+class SchemaParser(unittest.TestCase):
+    def test_type_sizes(self) -> None:
+        self.assertEqual(idl.type_size("u8"), 1)
+        self.assertEqual(idl.type_size("[u8; 3]"), 3)
+        self.assertEqual(idl.type_size("[u64;2]"), 16)
+        self.assertIsNone(idl.type_size("u128"))
+
+    def test_unclosed_struct_is_an_error(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "bad.idl"
+            path.write_text("struct X @0x00 size 4 {\n  0x00 u8 a ; DOC\n", encoding="utf-8")
+            with self.assertRaises(idl.SchemaError):
+                idl.parse_idl(path)
+
+
+if __name__ == "__main__":
+    unittest.main()

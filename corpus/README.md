@@ -1,5 +1,13 @@
 # Corpus
 
 Deterministic generator scripts and manifests only; no binary artifacts.
-A manifest pins generator hash, parameters, seed, and output/observation
-hashes.
+
+- `generators/generate_header.py` writes a fixed-size header image whose bytes
+  follow the declared struct; parameters and seed fully determine the output.
+- `manifests/*.json` pin the generator hash, parameters, seed, output size and
+  output hash. `published` is always `false`: blobs are reproduced on demand.
+- `manifests/*.template.json` is the manifest shape reference and is not a pin.
+
+Reproduce and verify:
+
+    python3 tools/verify_corpus.py

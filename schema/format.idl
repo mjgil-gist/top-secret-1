@@ -1,7 +1,12 @@
 // Abstract skeleton — concrete format definitions land here as the project
 // iterates. The code is authoritative; documents remain abstract.
+//
+// Every field line must end with a provenance tag: DOC, OBS, INF, or an
+// UNK-nnnn identifier registered in invariants/unknowns.tsv.
 
 struct HEADER @0x00 size 512 {
+  // UNK-0001: the entry bytes are declared as a range whose semantics are
+  // not yet confirmed; the field below records the inferred observation.
   0x00   [u8; 3]   entry       ; INF
   0x03   [u8; 8]   marker      ; DOC  fixed signature
   0x0B   u16        unit_size   ; DOC
@@ -12,5 +17,4 @@ struct HEADER @0x00 size 512 {
   0x40   i8         record_code ; DOC  signed size encoding
   0x44   i8         block_code  ; DOC  signed size encoding
   0x48   u64        identity    ; DOC
-  // UNK ranges must be registered in invariants/unknowns.tsv
 }

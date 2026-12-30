@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Corpus manifest gate.
+
+For every manifest under corpus/manifests/:
+  * verify the required keys are present and well typed
+  * verify the pinned generator hash matches the generator on disk
+  * re-run the generator deterministically into a scratch directory and compare
+    the produced size and sha256 against the manifest
+  * verify the produced bytes satisfy the schema layout (declared fields are
+    in bounds, non-overlapping, and inside the declared struct size)
+
+Binary blobs are never committed: outputs are reproduced on demand and only
+hashes are pinned.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import idl  # noqa: E402
+
+REQUIRED = ("fixture_id", "generator_class", "generator", "parameters", "seed", "outputs")
+PARAM_FLAGS = {
+    "unit_size": "--unit-size",
+    "group_size": "--group-size",
+    "record_size": "--record-size",
+    "total_units": "--total-units",
+    "identity": "--identity",
+    "index_lcn": "--index-lcn",
+    "mirror_lcn": "--mirror-lcn",
+    "record_code": "--record-code",
+    "block_code": "--block-code",
+}
+
+
+def sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_manifest(path: Path, root: Path, structs: list[idl.Struct]) -> list[str]:
+    rel = path.relative_to(root).as_posix()
+    findings: list[str] = []
+    try:
+        manifest = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return [f"{rel}: invalid JSON: {exc.msg}"]
+
+    for key in REQUIRED:
+        if key not in manifest:
+            findings.append(f"{rel}: missing required key {key!r}")
+    if findings:
+        return findings
+
+    gen = manifest["generator"]
+    gen_path = root / gen.get("path", "")
+    if not gen_path.is_file():
+        return [f"{rel}: generator not found: {gen.get('path')!r}"]
+    actual = sha256_file(gen_path)
+    if gen.get("sha256") != actual:
+        findings.append(
+            f"{rel}: generator hash mismatch (pinned {gen.get('sha256')!r}, on disk {actual})"
+        )
+
+    params = manifest["parameters"]
+    if not isinstance(params, dict):
+        return findings + [f"{rel}: parameters must be an object"]
+
+    outputs = manifest["outputs"]
+    if not outputs:
+        return findings + [f"{rel}: outputs must be a non-empty list"]
+
+    with tempfile.TemporaryDirectory() as tmp:
+        out_file = Path(tmp) / "fixture.bin"
+        cmd = [
+            sys.executable,
+            str(gen_path),
+            "--out",
+            str(out_file),
+            "--seed",
+            str(manifest["seed"]),
+        ]
+        for key, value in sorted(params.items()):
+            flag = PARAM_FLAGS.get(key)
+            if flag is None:
+                findings.append(f"{rel}: unknown generator parameter {key!r}")
+                continue
+            cmd += [flag, str(value)]
+        proc = subprocess.run(cmd, capture_output=True, text=True)
+        if proc.returncode != 0:
+            findings.append(f"{rel}: generator failed: {proc.stderr.strip()}")
+            return findings
+
+        produced = out_file.read_bytes()
+        produced_hash = hashlib.sha256(produced).hexdigest()
+        produced_size = len(produced)
+
+        struct_def = next((s for s in structs if s.name == manifest.get("structure")), None)
+        if struct_def is None:
+            findings.append(f"{rel}: structure {manifest.get('structure')!r} not declared")
+        elif produced_size != struct_def.size:
+            findings.append(
+                f"{rel}: produced size {produced_size} != declared struct size {struct_def.size}"
+            )
+
+        for entry in outputs:
+            if entry.get("sha256") != produced_hash:
+                findings.append(
+                    f"{rel}: output hash mismatch (pinned {entry.get('sha256')!r}, "
+                    f"produced {produced_hash})"
+                )
+            if entry.get("size") != produced_size:
+                findings.append(
+                    f"{rel}: output size mismatch (pinned {entry.get('size')!r}, "
+                    f"produced {produced_size})"
+                )
+            if entry.get("published") is not False:
+                findings.append(f"{rel}: outputs must set published=false (no blobs committed)")
+
+    return findings
+
+
+def check(root: Path) -> list[str]:
+    structs, errors = idl.load_schema(root)
+    findings = list(errors)
+    manifest_dir = root / "corpus" / "manifests"
+    manifests = sorted(
+        p for p in manifest_dir.glob("*.json") if not p.name.endswith(".template.json")
+    )
+    if not manifests:
+        findings.append("corpus/manifests: no manifests found")
+    for path in manifests:
+        findings.extend(check_manifest(path, root, structs))
+    return findings
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
+    args = parser.parse_args(argv)
+    findings = check(Path(args.root).resolve())
+    if findings:
+        for item in findings:
+            print(f"FAIL {item}")
+        print(f"verify_corpus: {len(findings)} finding(s)")
+        return 1
+    print("verify_corpus: ok")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
