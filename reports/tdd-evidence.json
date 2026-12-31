@@ -1411,6 +1411,43 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-OPS-006",
+      "statement": "Tier C depth 2: replayed commits apply their redo payloads in LSN order and a failing payload rolls the target back, journal compaction drops records below a retention USN, an integrity record walk rejects tampered or short records, and the strict dashboard checks the TDD evidence index is current",
+      "test_file": "tests/test_tier_c_ops6.py",
+      "tests": [
+        "test_tier_c_ops6.LogApplyWithPayloads.test_committed_payload_is_applied_to_the_target",
+        "test_tier_c_ops6.LogApplyWithPayloads.test_rolled_back_payload_is_not_applied",
+        "test_tier_c_ops6.LogApplyWithPayloads.test_a_failing_payload_rolls_the_target_back",
+        "test_tier_c_ops6.LogApplyWithPayloads.test_two_committed_transactions_apply_in_lsn_order",
+        "test_tier_c_ops6.JournalCompaction.test_compact_drops_records_below_the_retention_and_keeps_the_rest",
+        "test_tier_c_ops6.JournalCompaction.test_compact_keeps_the_journal_able_to_accept_later_records",
+        "test_tier_c_ops6.JournalCompaction.test_compact_with_a_retention_above_all_records_empties_the_journal",
+        "test_tier_c_ops6.IntegrityPropagation.test_walk_accepts_a_clean_record_and_returns_the_payload",
+        "test_tier_c_ops6.IntegrityPropagation.test_walk_rejects_a_tampered_payload",
+        "test_tier_c_ops6.IntegrityPropagation.test_walk_rejects_a_record_shorter_than_the_declared_checksums",
+        "test_tier_c_ops6.StrictDocumentCheck.test_strict_reports_a_stale_tdd_document",
+        "test_tier_c_ops6.StrictDocumentCheck.test_strict_is_clean_on_the_repository"
+      ],
+      "claims": [
+        "T-T-056",
+        "T-T-057",
+        "T-T-058"
+      ],
+      "red": {
+        "sha": "2f70359",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119",
+        "outcome": "failure",
+        "failed_tests": 12
+      },
+      "green": {
+        "sha": "7f1f2ad",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426",
+        "outcome": "success"
+      }
     }
   ]
 }

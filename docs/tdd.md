@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 28
+Entries: 29
 
 ## ATTRIBUTE-BODY-001
 
@@ -497,3 +497,24 @@ Entries: 28
   - `test_tier_c_ops5.ChunkStoreTests.test_lookup_finds_stored_chunks`
   - `test_tier_c_ops5.ChunkStoreTests.test_near_miss_chunks_get_separate_records`
   - `test_tier_c_ops5.ChunkStoreTests.test_store_length_reflects_unique_chunks`
+
+## TIER-C-OPS-006
+
+- statement: Tier C depth 2: replayed commits apply their redo payloads in LSN order and a failing payload rolls the target back, journal compaction drops records below a retention USN, an integrity record walk rejects tampered or short records, and the strict dashboard checks the TDD evidence index is current
+- test file: `tests/test_tier_c_ops6.py`
+- tests: 12
+- red: 2f70359 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119` (failure)
+- green: 7f1f2ad `https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426` (success)
+- claims: 3
+  - `test_tier_c_ops6.LogApplyWithPayloads.test_committed_payload_is_applied_to_the_target`
+  - `test_tier_c_ops6.LogApplyWithPayloads.test_rolled_back_payload_is_not_applied`
+  - `test_tier_c_ops6.LogApplyWithPayloads.test_a_failing_payload_rolls_the_target_back`
+  - `test_tier_c_ops6.LogApplyWithPayloads.test_two_committed_transactions_apply_in_lsn_order`
+  - `test_tier_c_ops6.JournalCompaction.test_compact_drops_records_below_the_retention_and_keeps_the_rest`
+  - `test_tier_c_ops6.JournalCompaction.test_compact_keeps_the_journal_able_to_accept_later_records`
+  - `test_tier_c_ops6.JournalCompaction.test_compact_with_a_retention_above_all_records_empties_the_journal`
+  - `test_tier_c_ops6.IntegrityPropagation.test_walk_accepts_a_clean_record_and_returns_the_payload`
+  - `test_tier_c_ops6.IntegrityPropagation.test_walk_rejects_a_tampered_payload`
+  - `test_tier_c_ops6.IntegrityPropagation.test_walk_rejects_a_record_shorter_than_the_declared_checksums`
+  - `test_tier_c_ops6.StrictDocumentCheck.test_strict_reports_a_stale_tdd_document`
+  - `test_tier_c_ops6.StrictDocumentCheck.test_strict_is_clean_on_the_repository`
