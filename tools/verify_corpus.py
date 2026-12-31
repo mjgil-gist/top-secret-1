@@ -41,6 +41,8 @@ PARAM_FLAGS = {
     "lcn_start": "--lcn-start",
     "length_units": "--length-units",
     "flags": "--flags",
+    "meta_index": "--meta-index",
+    "cluster_size": "--cluster-size",
     "file_reference": "--file-reference",
     "entry_length": "--entry-length",
     "stream_length": "--stream-length",

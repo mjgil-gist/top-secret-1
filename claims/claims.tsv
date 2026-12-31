@@ -138,6 +138,13 @@ F-INDEX_ALLOCATION_HEADER.usa_offset	field	INDEX_ALLOCATION_HEADER.usa_offset	IN
 F-INDEX_ALLOCATION_HEADER.usa_count	field	INDEX_ALLOCATION_HEADER.usa_count	INDEX_ALLOCATION_HEADER.usa_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 F-INDEX_ALLOCATION_HEADER.lsn	field	INDEX_ALLOCATION_HEADER.lsn	INDEX_ALLOCATION_HEADER.lsn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 F-INDEX_ALLOCATION_HEADER.vcn	field	INDEX_ALLOCATION_HEADER.vcn	INDEX_ALLOCATION_HEADER.vcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
+F-BITMAP.cluster_count	field	BITMAP.cluster_count	BITMAP.cluster_count declared with provenance DOC	unverified		
+F-BITMAP.flags	field	BITMAP.flags	BITMAP.flags declared with provenance DOC	unverified		
+F-BITMAP.reserved	field	BITMAP.reserved	BITMAP.reserved declared with provenance DOC	unverified		
+F-MFT_META_LAYOUT.meta_index	field	MFT_META_LAYOUT.meta_index	MFT_META_LAYOUT.meta_index declared with provenance DOC	unverified		
+F-MFT_META_LAYOUT.record_size	field	MFT_META_LAYOUT.record_size	MFT_META_LAYOUT.record_size declared with provenance DOC	unverified		
+F-MFT_META_LAYOUT.cluster_size	field	MFT_META_LAYOUT.cluster_size	MFT_META_LAYOUT.cluster_size declared with provenance DOC	unverified		
+F-MFT_META_LAYOUT.flags	field	MFT_META_LAYOUT.flags	MFT_META_LAYOUT.flags declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -232,6 +239,26 @@ V-FILE_NAME_ATTRIBUTE.name_namespace=3	enum	FILE_NAME_ATTRIBUTE.name_namespace=3
 V-INDEX_ENTRY.flags=0	enum	INDEX_ENTRY.flags=0	INDEX_ENTRY.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 V-INDEX_ENTRY.flags=1	enum	INDEX_ENTRY.flags=1	INDEX_ENTRY.flags=1 means entry points to a sub-node	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 V-INDEX_ENTRY.flags=2	enum	INDEX_ENTRY.flags=2	INDEX_ENTRY.flags=2 means last entry in the node	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
+V-BITMAP.flags=0	enum	BITMAP.flags=0	BITMAP.flags=0 means no flags set	unverified		
+V-BITMAP.flags=1	enum	BITMAP.flags=1	BITMAP.flags=1 means volume allocation bitmap	unverified		
+V-MFT_META_LAYOUT.meta_index=0	enum	MFT_META_LAYOUT.meta_index=0	MFT_META_LAYOUT.meta_index=0 means mirror table	unverified		
+V-MFT_META_LAYOUT.meta_index=1	enum	MFT_META_LAYOUT.meta_index=1	MFT_META_LAYOUT.meta_index=1 means mirror table copy	unverified		
+V-MFT_META_LAYOUT.meta_index=2	enum	MFT_META_LAYOUT.meta_index=2	MFT_META_LAYOUT.meta_index=2 means log	unverified		
+V-MFT_META_LAYOUT.meta_index=3	enum	MFT_META_LAYOUT.meta_index=3	MFT_META_LAYOUT.meta_index=3 means volume information	unverified		
+V-MFT_META_LAYOUT.meta_index=4	enum	MFT_META_LAYOUT.meta_index=4	MFT_META_LAYOUT.meta_index=4 means attribute definitions	unverified		
+V-MFT_META_LAYOUT.meta_index=5	enum	MFT_META_LAYOUT.meta_index=5	MFT_META_LAYOUT.meta_index=5 means root index	unverified		
+V-MFT_META_LAYOUT.meta_index=6	enum	MFT_META_LAYOUT.meta_index=6	MFT_META_LAYOUT.meta_index=6 means allocation bitmap	unverified		
+V-MFT_META_LAYOUT.meta_index=7	enum	MFT_META_LAYOUT.meta_index=7	MFT_META_LAYOUT.meta_index=7 means boot region	unverified		
+V-MFT_META_LAYOUT.meta_index=8	enum	MFT_META_LAYOUT.meta_index=8	MFT_META_LAYOUT.meta_index=8 means bad cluster list	unverified		
+V-MFT_META_LAYOUT.meta_index=9	enum	MFT_META_LAYOUT.meta_index=9	MFT_META_LAYOUT.meta_index=9 means security descriptors	unverified		
+V-MFT_META_LAYOUT.meta_index=10	enum	MFT_META_LAYOUT.meta_index=10	MFT_META_LAYOUT.meta_index=10 means uppercase table	unverified		
+V-MFT_META_LAYOUT.meta_index=11	enum	MFT_META_LAYOUT.meta_index=11	MFT_META_LAYOUT.meta_index=11 means extend directory	unverified		
+V-MFT_META_LAYOUT.meta_index=12	enum	MFT_META_LAYOUT.meta_index=12	MFT_META_LAYOUT.meta_index=12 means quota table	unverified		
+V-MFT_META_LAYOUT.meta_index=13	enum	MFT_META_LAYOUT.meta_index=13	MFT_META_LAYOUT.meta_index=13 means object id index	unverified		
+V-MFT_META_LAYOUT.meta_index=14	enum	MFT_META_LAYOUT.meta_index=14	MFT_META_LAYOUT.meta_index=14 means reparse index	unverified		
+V-MFT_META_LAYOUT.flags=0	enum	MFT_META_LAYOUT.flags=0	MFT_META_LAYOUT.flags=0 means no flags set	unverified		
+V-MFT_META_LAYOUT.flags=1	enum	MFT_META_LAYOUT.flags=1	MFT_META_LAYOUT.flags=1 means metafile is mirrored	unverified		
+V-MFT_META_LAYOUT.flags=2	enum	MFT_META_LAYOUT.flags=2	MFT_META_LAYOUT.flags=2 means metafile is contiguous	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -300,6 +327,11 @@ I-INV-IDX-006	invariant	INV-IDX-006	INV-IDX-006: index entry length covers the f
 I-INV-IDX-007	invariant	INV-IDX-007	INV-IDX-007: index allocation block signature matches the fixed index block marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 I-INV-IDX-008	invariant	INV-IDX-008	INV-IDX-008: index allocation block update sequence array verifies across its sectors	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
 I-INV-IDX-009	invariant	INV-IDX-009	INV-IDX-009: index allocation array sits after the block header and fits the block	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419	https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115
+I-INV-VOL-006	invariant	INV-VOL-006	INV-VOL-006: bitmap flags belong to the enumerated value set	unverified		
+I-INV-VOL-007	invariant	INV-VOL-007	INV-VOL-007: bitmap cluster count is non-zero and reserved bytes are zero-filled	unverified		
+I-INV-MFT-011	invariant	INV-MFT-011	INV-MFT-011: metafile index belongs to the enumerated metafile set	unverified		
+I-INV-MFT-012	invariant	INV-MFT-012	INV-MFT-012: metafile record and cluster sizes are power-of-two and 8-byte aligned	unverified		
+I-INV-MFT-013	invariant	INV-MFT-013	INV-MFT-013: metafile flags belong to the enumerated value set	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

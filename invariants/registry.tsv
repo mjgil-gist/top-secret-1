@@ -67,3 +67,8 @@ INV-IDX-006	IDX	A	index entry length covers the fixed entry and stream length co
 INV-IDX-007	IDX	A	index allocation block signature matches the fixed index block marker	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC
 INV-IDX-008	IDX	A	index allocation block update sequence array verifies across its sectors	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC
 INV-IDX-009	IDX	B	index allocation array sits after the block header and fits the block	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC
+INV-VOL-006	VOL	A	bitmap flags belong to the enumerated value set	tools/check_meta_bitmap_invariants.py	corpus/manifests/bitmap-001.json	DOC
+INV-VOL-007	VOL	A	bitmap cluster count is non-zero and reserved bytes are zero-filled	tools/check_meta_bitmap_invariants.py	corpus/manifests/bitmap-001.json	DOC
+INV-MFT-011	MFT	A	metafile index belongs to the enumerated metafile set	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC
+INV-MFT-012	MFT	A	metafile record and cluster sizes are power-of-two and 8-byte aligned	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC
+INV-MFT-013	MFT	A	metafile flags belong to the enumerated value set	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC

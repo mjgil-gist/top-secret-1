@@ -521,6 +521,104 @@
           "meaning": "last entry in the node"
         }
       ]
+    },
+    {
+      "field": "BITMAP.flags",
+      "type": "u8",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "volume allocation bitmap"
+        }
+      ]
+    },
+    {
+      "field": "MFT_META_LAYOUT.meta_index",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "mirror table"
+        },
+        {
+          "raw": 1,
+          "meaning": "mirror table copy"
+        },
+        {
+          "raw": 2,
+          "meaning": "log"
+        },
+        {
+          "raw": 3,
+          "meaning": "volume information"
+        },
+        {
+          "raw": 4,
+          "meaning": "attribute definitions"
+        },
+        {
+          "raw": 5,
+          "meaning": "root index"
+        },
+        {
+          "raw": 6,
+          "meaning": "allocation bitmap"
+        },
+        {
+          "raw": 7,
+          "meaning": "boot region"
+        },
+        {
+          "raw": 8,
+          "meaning": "bad cluster list"
+        },
+        {
+          "raw": 9,
+          "meaning": "security descriptors"
+        },
+        {
+          "raw": 10,
+          "meaning": "uppercase table"
+        },
+        {
+          "raw": 11,
+          "meaning": "extend directory"
+        },
+        {
+          "raw": 12,
+          "meaning": "quota table"
+        },
+        {
+          "raw": 13,
+          "meaning": "object id index"
+        },
+        {
+          "raw": 14,
+          "meaning": "reparse index"
+        }
+      ]
+    },
+    {
+      "field": "MFT_META_LAYOUT.flags",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "metafile is mirrored"
+        },
+        {
+          "raw": 2,
+          "meaning": "metafile is contiguous"
+        }
+      ]
     }
   ]
 }

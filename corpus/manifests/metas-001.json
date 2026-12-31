@@ -1,0 +1,26 @@
+{
+  "fixture_id": "metas-001",
+  "description": "abstract metafile layout fixture: mirror table, 1024-byte records, 4096-byte clusters, mirrored, session seed 1",
+  "structure": "MFT_META_LAYOUT",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_meta_layout.py",
+    "sha256": "21640e5e610acbed52f2ee97035ae23d7a64ac22ebeabf94202a6373084fdf32"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "MFT_META_LAYOUT"},
+  "seed": 1,
+  "parameters": {
+    "meta_index": 0,
+    "record_size": 1024,
+    "cluster_size": 4096,
+    "flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "519606bdca36a5051238755d5488a06da0b677b4a08d18cdc878cef54863cd09",
+      "published": false
+    }
+  ]
+}

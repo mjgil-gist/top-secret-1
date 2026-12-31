@@ -1,0 +1,24 @@
+{
+  "fixture_id": "bitmap-001",
+  "description": "abstract bitmap fixture: volume allocation bitmap over 8192 clusters, session seed 1",
+  "structure": "BITMAP",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_bitmap.py",
+    "sha256": "843801aae6e4c63b8eabf721d956b2dabf3469a8b4c5e9f58cfb05de0bdf3073"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "BITMAP"},
+  "seed": 1,
+  "parameters": {
+    "cluster_count": 8192,
+    "flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 8,
+      "sha256": "45b4b514657e8190e79dc0309a4ae8dd91c7b3ee7ec175db09d6896429301c0b",
+      "published": false
+    }
+  ]
+}

@@ -191,3 +191,16 @@ struct INDEX_ALLOCATION_HEADER @0x00 size 24 {
   0x08   u64        lsn             ; DOC
   0x10   u64        vcn             ; DOC
 }
+
+struct BITMAP @0x00 size 8 {
+  0x00   u32        cluster_count ; DOC
+  0x04   u8         flags         ; DOC  enumerated unsigned value set
+  0x05   [u8; 3]    reserved      ; DOC  reserved region, zero-filled
+}
+
+struct MFT_META_LAYOUT @0x00 size 16 {
+  0x00   u32        meta_index   ; DOC  enumerated metafile index
+  0x04   u32        record_size  ; DOC
+  0x08   u32        cluster_size ; DOC
+  0x0C   u32        flags        ; DOC  enumerated unsigned value set
+}

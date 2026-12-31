@@ -652,7 +652,8 @@ class VolumeInvariantNegatives(unittest.TestCase):
     def test_registry_covers_volume_area(self) -> None:
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "VOL"),
-                         ["INV-VOL-001", "INV-VOL-002", "INV-VOL-003", "INV-VOL-004", "INV-VOL-005"])
+                         ["INV-VOL-001", "INV-VOL-002", "INV-VOL-003", "INV-VOL-004", "INV-VOL-005",
+                          "INV-VOL-006", "INV-VOL-007"])
 
 
 class AcceptanceGate(unittest.TestCase):
@@ -736,7 +737,8 @@ class MftInvariantNegatives(unittest.TestCase):
         rows = idl.load_registry(self.ws.root)
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "MFT"),
                          ["INV-MFT-001", "INV-MFT-002", "INV-MFT-003", "INV-MFT-004", "INV-MFT-005",
-                          "INV-MFT-006", "INV-MFT-007", "INV-MFT-008", "INV-MFT-009", "INV-MFT-010"])
+                          "INV-MFT-006", "INV-MFT-007", "INV-MFT-008", "INV-MFT-009", "INV-MFT-010",
+                          "INV-MFT-011", "INV-MFT-012", "INV-MFT-013"])
 
     def test_all_transition_ids_are_covered(self) -> None:
         import json as _json
