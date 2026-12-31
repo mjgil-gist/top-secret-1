@@ -253,6 +253,52 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "INDEX-GRAMMAR-001",
+      "statement": "INDEX_ENTRY (16 bytes) and INDEX_ALLOCATION_HEADER (24 bytes) grammar with enumerated flags, block signature and fixup verification",
+      "test_file": "tests/test_index_grammar.py",
+      "tests": [
+        "test_index_grammar.IndexGrammar.test_index_entry_struct_declared",
+        "test_index_grammar.IndexGrammar.test_index_block_struct_declared",
+        "test_index_grammar.IndexGrammar.test_index_entry_fixture_bounds",
+        "test_index_grammar.IndexGrammar.test_index_entry_flags_enumerated",
+        "test_index_grammar.IndexGrammar.test_index_block_fixture_signature_and_fixup",
+        "test_index_grammar.IndexGrammar.test_invariant_tool_passes"
+      ],
+      "claims": [
+        "F-INDEX_ENTRY.file_reference",
+        "F-INDEX_ENTRY.entry_length",
+        "F-INDEX_ENTRY.stream_length",
+        "F-INDEX_ENTRY.key_length",
+        "F-INDEX_ENTRY.flags",
+        "F-INDEX_ALLOCATION_HEADER.block_signature",
+        "F-INDEX_ALLOCATION_HEADER.usa_offset",
+        "F-INDEX_ALLOCATION_HEADER.usa_count",
+        "F-INDEX_ALLOCATION_HEADER.lsn",
+        "F-INDEX_ALLOCATION_HEADER.vcn",
+        "V-INDEX_ENTRY.flags=0",
+        "V-INDEX_ENTRY.flags=1",
+        "V-INDEX_ENTRY.flags=2",
+        "I-INV-IDX-005",
+        "I-INV-IDX-006",
+        "I-INV-IDX-007",
+        "I-INV-IDX-008",
+        "I-INV-IDX-009"
+      ],
+      "red": {
+        "sha": "36cd35f",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419",
+        "outcome": "failure",
+        "failed_tests": 6
+      },
+      "green": {
+        "sha": "39ed4d5",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115",
+        "outcome": "success"
+      }
     }
   ]
 }
