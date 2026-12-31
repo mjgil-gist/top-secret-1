@@ -155,7 +155,7 @@ class DescriptorGate(unittest.TestCase):
         buf[6:8] = (0).to_bytes(2, "big")
         buf[8:10] = (28).to_bytes(2, "big")
         buf[12:16] = (1).to_bytes(4, "big")
-        self.assertEqual(secure_ops.validate(bytes(buf), 16), [])
+        self.assertEqual(secure_ops.validate(bytes(buf), 32), [])
 
     def test_validate_flags_an_offset_pointing_past_the_record(self) -> None:
         buf = bytearray(16)

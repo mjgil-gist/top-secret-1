@@ -1,0 +1,13 @@
+{
+  "note": "abstract Tier C transition fixture: end-to-end logged transaction application, USN journal restart and descriptor gate; exercised by tests/test_tier_c_ops8.py",
+  "transitions": [
+    "T-063",
+    "T-064",
+    "T-065"
+  ],
+  "tests": [
+    "test_tier_c_ops8.EndToEndTransaction",
+    "test_tier_c_ops8.JournalRestart",
+    "test_tier_c_ops8.DescriptorGate"
+  ]
+}

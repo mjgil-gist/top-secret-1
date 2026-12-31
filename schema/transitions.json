@@ -305,6 +305,21 @@
       "id": "T-062",
       "area": "SYS",
       "statement": "the version matrix resolves features by version or build and returns an empty tuple for an undeclared version"
+    },
+    {
+      "id": "T-063",
+      "area": "LOG",
+      "statement": "end-to-end logged application applies only redo records of committed transactions and rolls the target back when the frame stream ends torn"
+    },
+    {
+      "id": "T-064",
+      "area": "USN",
+      "statement": "a restarted USN journal continues strictly after the persisted records and can be serialized again"
+    },
+    {
+      "id": "T-065",
+      "area": "SEC",
+      "statement": "descriptor validation accepts offsets inside the record and flags offsets past the record"
     }
   ]
 }
