@@ -613,6 +613,34 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "ROADMAP-MATRIX-001",
+      "statement": "roadmap coverage matrix: schema/roadmap.json declares Tier A/B/C roadmap items with the structs and transitions each expects; the dashboard derives covered/partial/missing status and verified-claim ratios",
+      "test_file": "tests/test_roadmap.py",
+      "tests": [
+        "test_roadmap.RoadmapMatrix.test_roadmap_file_declares_all_three_tiers",
+        "test_roadmap.RoadmapMatrix.test_roadmap_items_are_well_formed",
+        "test_roadmap.RoadmapMatrix.test_dashboard_reports_roadmap_section",
+        "test_roadmap.RoadmapMatrix.test_tier_a_items_have_no_missing_structs_or_transitions",
+        "test_roadmap.RoadmapMatrix.test_missing_tier_c_features_are_reported_as_missing",
+        "test_roadmap.RoadmapMatrix.test_unverified_claims_count_against_coverage",
+        "test_roadmap.RoadmapMatrix.test_roadmap_status_is_partial_while_claims_unverified"
+      ],
+      "claims": [],
+      "red": {
+        "sha": "6658b31",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52902697893",
+        "outcome": "failure",
+        "failed_tests": 6
+      },
+      "green": {
+        "sha": "8a865ed",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52906624331",
+        "outcome": "success"
+      }
     }
   ]
 }
