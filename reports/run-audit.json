@@ -1,0 +1,414 @@
+{
+  "note": "Observed conclusions of every CI run referenced by the claim register and the TDD evidence file. Refreshed with tools/audit_runs.py --fetch.",
+  "runs": {
+    "52839353567": {
+      "conclusion": "failure",
+      "created_at": "2026-12-30T21:02:47Z",
+      "sha": "0e740bdb63dcb72c3f1584ac33ddfec0f9dd4b4c",
+      "workflow": "windows"
+    },
+    "52841165486": {
+      "conclusion": "success",
+      "created_at": "2026-12-30T21:13:32Z",
+      "sha": "ff5f51cd0d5e517351c410986d8a87c544cd7722",
+      "workflow": "windows"
+    },
+    "52846169790": {
+      "conclusion": "failure",
+      "created_at": "2026-12-30T21:44:20Z",
+      "sha": "9eb9298b451299fd112232e5ca05111521cb2f41",
+      "workflow": "windows"
+    },
+    "52850880910": {
+      "conclusion": "success",
+      "created_at": "2026-12-30T22:14:11Z",
+      "sha": "061a801a7d3420da9a896af8e565f1952907102c",
+      "workflow": "windows"
+    },
+    "52852777403": {
+      "conclusion": "failure",
+      "created_at": "2026-12-30T22:26:05Z",
+      "sha": "60e7f451d3ed010768b873174b1c532c1a0e2bc9",
+      "workflow": "windows"
+    },
+    "52855587786": {
+      "conclusion": "success",
+      "created_at": "2026-12-30T22:44:34Z",
+      "sha": "8be4ae46c1b4ba7f08c3ee121ecc892eec8c9e0a",
+      "workflow": "windows"
+    },
+    "52857695213": {
+      "conclusion": "failure",
+      "created_at": "2026-12-30T22:58:47Z",
+      "sha": "9fdf78e56f484cae585fd8f747cf4b1618d3fc28",
+      "workflow": "windows"
+    },
+    "52860265987": {
+      "conclusion": "success",
+      "created_at": "2026-12-30T23:15:44Z",
+      "sha": "62f052804a2322d8b2146b8d59f1a7551fd89e6f",
+      "workflow": "windows"
+    },
+    "52862301278": {
+      "conclusion": "failure",
+      "created_at": "2026-12-30T23:29:43Z",
+      "sha": "73bfd166ce752f5b7923c1bd6f75fbb27dc3d9c7",
+      "workflow": "windows"
+    },
+    "52865119556": {
+      "conclusion": "success",
+      "created_at": "2026-12-30T23:49:08Z",
+      "sha": "f7a9da788febe844b4b1f857c54a55f9cac438e6",
+      "workflow": "windows"
+    },
+    "52867364419": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T00:05:11Z",
+      "sha": "36cd35fedbf1fafeacb19a4eb02b7d9cebb0b717",
+      "workflow": "windows"
+    },
+    "52870444115": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T00:27:08Z",
+      "sha": "39ed4d5a2bce1dbc5ad072b23e82817cc6bef2ac",
+      "workflow": "windows"
+    },
+    "52874665493": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T00:57:21Z",
+      "sha": "66acff15f8a85424a2f3d7ca945df910c199b7fd",
+      "workflow": "windows"
+    },
+    "52877673867": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T01:19:37Z",
+      "sha": "7448d93038bfd2f85aba4304113cf208eadfcde1",
+      "workflow": "windows"
+    },
+    "52879140504": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T01:30:50Z",
+      "sha": "5a74749f946b07d4f3438d0201a71e8fb9ff0a98",
+      "workflow": "windows"
+    },
+    "52881020653": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T01:45:16Z",
+      "sha": "a0a724a7b6307c54cd79a8f6900c7f56d0dd4a10",
+      "workflow": "windows"
+    },
+    "52882437400": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T01:56:32Z",
+      "sha": "dae1d1501cea9845b75fc50bac206cbc3440996a",
+      "workflow": "windows"
+    },
+    "52884703620": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T02:14:16Z",
+      "sha": "0c9eae43cc3a613b0bbfda68c4d228640ff7762b",
+      "workflow": "windows"
+    },
+    "52886377194": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T02:27:16Z",
+      "sha": "b773586d76c7f65e65c6b63dc9bee011cecc5b7d",
+      "workflow": "windows"
+    },
+    "52887473098": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T02:35:50Z",
+      "sha": "63f923893dec5c5103b49e74a4e7313851e8a3a1",
+      "workflow": "windows"
+    },
+    "52889213984": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T02:49:48Z",
+      "sha": "5abe10c17121910e04097df928c8bfac18d67676",
+      "workflow": "windows"
+    },
+    "52890502141": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:00:22Z",
+      "sha": "10c1a9923b57975efea8922a0de178909d0154bc",
+      "workflow": "windows"
+    },
+    "52893131947": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T03:20:53Z",
+      "sha": "0323737a2959ace48331e6752f019e4c8ebde6b7",
+      "workflow": "windows"
+    },
+    "52895434650": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T03:39:24Z",
+      "sha": "a5cae32cb261230a8d8b1d4aa80993f0c85d638a",
+      "workflow": "windows"
+    },
+    "52896952211": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T03:51:59Z",
+      "sha": "e98bb5afc25ec9d3f1ced44bede24e33f453c6b5",
+      "workflow": "windows"
+    },
+    "52900957241": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T04:24:07Z",
+      "sha": "cab36bf9480358da7afe973914f062c8c786944f",
+      "workflow": "windows"
+    },
+    "52902697893": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T04:38:10Z",
+      "sha": "6658b31f110f5f90c7bc60af1bd194019b8a8eb5",
+      "workflow": "windows"
+    },
+    "52906624331": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T05:11:04Z",
+      "sha": "8a865ed185272448ab4465da04c5179b790c8139",
+      "workflow": "windows"
+    },
+    "52908932921": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T05:30:05Z",
+      "sha": "82329b8c55592d1099c495cd338701a58502657b",
+      "workflow": "windows"
+    },
+    "52913157374": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:05:31Z",
+      "sha": "4e328f2bdefd88b7fb749ad77b4f74912a0b0297",
+      "workflow": "windows"
+    },
+    "52915971895": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T06:28:04Z",
+      "sha": "3e12fe2bbcf8daf27fb0e75f5703a78f7f514519",
+      "workflow": "windows"
+    },
+    "52918911689": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T06:51:33Z",
+      "sha": "fb01c045b17b1c5117d320640e115af6f517966d",
+      "workflow": "windows"
+    },
+    "52922369255": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T07:18:27Z",
+      "sha": "d1a3f78ec1e7eaed63e7b90dc3732ff4590837d3",
+      "workflow": "windows"
+    },
+    "52923581146": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T07:27:51Z",
+      "sha": "859a8f4a5407ec63f61ebe663f59dc574eca5489",
+      "workflow": "windows"
+    },
+    "52928315828": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T08:05:01Z",
+      "sha": "1f254cef6332de4c63489c11a67236fef76dcb91",
+      "workflow": "windows"
+    },
+    "52932427832": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T08:35:14Z",
+      "sha": "c8e5a0054d751d7d3f927eb176fa5ed780833ea6",
+      "workflow": "windows"
+    },
+    "52934929253": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T08:53:52Z",
+      "sha": "d749e6db7d775630d0ecd9c405cca6e37f833351",
+      "workflow": "windows"
+    },
+    "52939642698": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T09:27:37Z",
+      "sha": "c9fb1e47d2fcfbddd056af2444b91409a9e8c7f6",
+      "workflow": "windows"
+    },
+    "52941657957": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T09:42:06Z",
+      "sha": "a8ae972cd3ef1818af44315d7e22a2680ffa5d64",
+      "workflow": "windows"
+    },
+    "52944370627": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T10:01:43Z",
+      "sha": "5cea4c77510735bb6d8fa86812566d0fc5501c95",
+      "workflow": "windows"
+    },
+    "52947191219": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T10:21:39Z",
+      "sha": "9ecfffb89931a2eb193f56825b585b4ce510a61c",
+      "workflow": "windows"
+    },
+    "52951853325": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T10:55:30Z",
+      "sha": "7d73ec8de61a273f3d1069af551c9f2b444ab563",
+      "workflow": "windows"
+    },
+    "52956325887": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T11:27:40Z",
+      "sha": "b818e8aeedb876a8f2d155591f44022ff9ed5cc7",
+      "workflow": "windows"
+    },
+    "52959475032": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T11:50:58Z",
+      "sha": "6ce4ece83d73dbde6474188c9c3d78eb8a6a48ec",
+      "workflow": "windows"
+    },
+    "52962543535": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T12:13:24Z",
+      "sha": "a563e4b9751a6df6d66288c30328139f5b0ee2b4",
+      "workflow": "windows"
+    },
+    "52965075270": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T12:31:20Z",
+      "sha": "5b4d79c641f7a78758e1dc31c80cd7bed56d4e2a",
+      "workflow": "windows"
+    },
+    "52967417937": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T12:48:05Z",
+      "sha": "932b53ca483f3a4f0ab3f44da294be0bca527ace",
+      "workflow": "windows"
+    },
+    "52969644906": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T13:04:05Z",
+      "sha": "df48594a078904fdd45aec4a2125e3a4a5988e05",
+      "workflow": "windows"
+    },
+    "52973354416": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T13:29:59Z",
+      "sha": "4c0cfaa9776b934f6eab075eae97d0ce5084b9bb",
+      "workflow": "windows"
+    },
+    "52977427866": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T13:58:37Z",
+      "sha": "8380b83c5069d26f619d0af4506f5834826540cd",
+      "workflow": "windows"
+    },
+    "52981172182": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T14:23:57Z",
+      "sha": "1184e89d94fad2c47cb89209903deb003ef4f787",
+      "workflow": "windows"
+    },
+    "52984902017": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T14:49:24Z",
+      "sha": "0ffc218f982e84c3f370be9cd1bee998e88c1b32",
+      "workflow": "windows"
+    },
+    "52987327902": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T15:05:53Z",
+      "sha": "d848db23f927a42c64577132b234392cc7162c1b",
+      "workflow": "windows"
+    },
+    "52990897905": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T15:29:47Z",
+      "sha": "557a246b1cfb187d3a05c26890269b6f04aa502a",
+      "workflow": "windows"
+    },
+    "52993962104": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T15:50:17Z",
+      "sha": "aa9ab8f59a9ffd2b1ff02c0a8204135f1b7d48fc",
+      "workflow": "windows"
+    },
+    "52999152066": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T16:25:03Z",
+      "sha": "7d11b7870b3f9044029719b932e3dd50e71db8b1",
+      "workflow": "windows"
+    },
+    "53001932119": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T16:43:41Z",
+      "sha": "2f70359e91bb1baf758d763f8bfab888299dd941",
+      "workflow": "windows"
+    },
+    "53004885426": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T17:04:00Z",
+      "sha": "7f1f2ad12831e0f43a1f2525097d556a0e11d45c",
+      "workflow": "windows"
+    },
+    "53009290667": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T17:33:51Z",
+      "sha": "763babea0264ed000b9224b3676f3090ab71d947",
+      "workflow": "windows"
+    },
+    "53014275544": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T18:08:52Z",
+      "sha": "5f06fea82443a66389a9c9aea0d555cfb3cbbbf1",
+      "workflow": "windows"
+    },
+    "53017333508": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T18:30:13Z",
+      "sha": "527b36f1ea74981b99791f16bfc495fdb2cfa17a",
+      "workflow": "windows"
+    },
+    "53020007632": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T18:49:18Z",
+      "sha": "f738a7adf4dc04e82c7437933455d165fd5be238",
+      "workflow": "windows"
+    },
+    "53023990394": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T19:17:54Z",
+      "sha": "f42ab96db082eec9689c2a12b231e4a4be58a678",
+      "workflow": "windows"
+    },
+    "53030196965": {
+      "conclusion": "success",
+      "created_at": "2026-12-31T20:04:25Z",
+      "sha": "bd0256b1846f81f0e178861471613ddf46b4c2e6",
+      "workflow": "windows"
+    },
+    "53032277703": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T20:19:49Z",
+      "sha": "32824aa5fbd294ef493c8c7e9d5b72ef89226018",
+      "workflow": "windows"
+    },
+    "53036532222": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T20:52:30Z",
+      "sha": "97dd3c2e38179e7d4fd2f8b8aeacf82633feb820",
+      "workflow": "windows"
+    },
+    "53039425452": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T21:14:50Z",
+      "sha": "d395ce87dae0beadd2f4509061f6875c2f4646cf",
+      "workflow": "windows"
+    },
+    "53042011384": {
+      "conclusion": "failure",
+      "created_at": "2026-12-31T21:34:59Z",
+      "sha": "a02ff7e8b0f52bf0dd059126f29ef3972f7e8733",
+      "workflow": "windows"
+    }
+  },
+  "source": "workflow run API projection (run id, commit sha, conclusion)"
+}
