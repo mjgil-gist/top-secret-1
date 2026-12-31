@@ -397,6 +397,41 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-B-OPS-002",
+      "statement": "Tier B transitions: index node insertion in file-reference order, duplicate/full rejection, median split; resident attribute value extension inside the record envelope",
+      "test_file": "tests/test_tier_b_ops2.py",
+      "tests": [
+        "test_tier_b_ops2.IndexTransitions.test_insert_keeps_entries_sorted_by_file_reference",
+        "test_tier_b_ops2.IndexTransitions.test_insert_rejects_a_duplicate_file_reference",
+        "test_tier_b_ops2.IndexTransitions.test_insert_raises_when_the_node_is_full",
+        "test_tier_b_ops2.IndexTransitions.test_split_returns_two_halves_and_the_median_separator",
+        "test_tier_b_ops2.IndexTransitions.test_split_keeps_the_last_entry_of_the_left_half_flagged",
+        "test_tier_b_ops2.IndexTransitions.test_insert_then_split_round_trips_all_keys",
+        "test_tier_b_ops2.AttributeExtensionTransitions.test_append_grows_the_value_length_and_writes_the_bytes",
+        "test_tier_b_ops2.AttributeExtensionTransitions.test_append_past_the_record_length_is_rejected",
+        "test_tier_b_ops2.AttributeExtensionTransitions.test_append_to_a_non_resident_attribute_is_rejected",
+        "test_tier_b_ops2.AttributeExtensionTransitions.test_value_reads_the_declared_slice",
+        "test_tier_b_ops2.AttributeExtensionTransitions.test_append_keeps_the_record_length_unchanged"
+      ],
+      "claims": [
+        "T-T-010",
+        "T-T-011"
+      ],
+      "red": {
+        "sha": "dae1d15",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52882437400",
+        "outcome": "failure",
+        "failed_tests": 11
+      },
+      "green": {
+        "sha": "0c9eae4",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52884703620",
+        "outcome": "success"
+      }
     }
   ]
 }
