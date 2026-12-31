@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 33
+Entries: 34
 
 ## ATTRIBUTE-BODY-001
 
@@ -169,6 +169,22 @@ Entries: 33
   - `test_gap_close_001.PersistedLogChainRestart.test_chain_persists_to_disk_and_restarts_from_the_persisted_tail`
   - `test_gap_close_001.PersistedLogChainRestart.test_appending_a_frame_below_the_persisted_tail_is_rejected`
   - `test_gap_close_001.PersistedLogChainRestart.test_loading_a_chain_with_a_torn_frame_stops_before_it`
+
+## GAP-CLOSE-USN-001
+
+- statement: closes the c-usn-journal gaps: the journal persists to disk and reloads across a restart with ordering enforced, and compaction drops only records below the retention USN derived from the newest record and the retention window
+- test file: `tests/test_gap_close_002.py`
+- tests: 7
+- red: d395ce8 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53039425452` (failure)
+- green: a02ff7e `https://github.com/mjgil-gist/top-secret-1/actions/runs/53042011384` (success)
+- claims: 2
+  - `test_gap_close_002.JournalOnDisk.test_journal_survives_a_disk_restart`
+  - `test_gap_close_002.JournalOnDisk.test_a_disk_restart_rejects_a_usn_below_the_persisted_tail`
+  - `test_gap_close_002.JournalOnDisk.test_a_restarted_journal_can_be_saved_again`
+  - `test_gap_close_002.JournalOnDisk.test_loading_a_missing_journal_returns_an_empty_journal`
+  - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_keeps_only_records_at_or_above_the_retention_usn`
+  - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_by_policy_is_idempotent_and_continues_ordering`
+  - `test_gap_close_002.RetentionPolicyCompaction.test_policy_retention_is_the_tail_minus_a_window`
 
 ## INDEX-GRAMMAR-001
 

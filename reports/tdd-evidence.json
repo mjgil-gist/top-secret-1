@@ -1581,6 +1581,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53036532222",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-USN-001",
+      "statement": "closes the c-usn-journal gaps: the journal persists to disk and reloads across a restart with ordering enforced, and compaction drops only records below the retention USN derived from the newest record and the retention window",
+      "test_file": "tests/test_gap_close_002.py",
+      "tests": [
+        "test_gap_close_002.JournalOnDisk.test_journal_survives_a_disk_restart",
+        "test_gap_close_002.JournalOnDisk.test_a_disk_restart_rejects_a_usn_below_the_persisted_tail",
+        "test_gap_close_002.JournalOnDisk.test_a_restarted_journal_can_be_saved_again",
+        "test_gap_close_002.JournalOnDisk.test_loading_a_missing_journal_returns_an_empty_journal",
+        "test_gap_close_002.RetentionPolicyCompaction.test_compaction_keeps_only_records_at_or_above_the_retention_usn",
+        "test_gap_close_002.RetentionPolicyCompaction.test_compaction_by_policy_is_idempotent_and_continues_ordering",
+        "test_gap_close_002.RetentionPolicyCompaction.test_policy_retention_is_the_tail_minus_a_window"
+      ],
+      "claims": [
+        "T-T-068",
+        "T-T-069"
+      ],
+      "red": {
+        "sha": "d395ce8",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53039425452",
+        "outcome": "failure",
+        "failed_tests": 7
+      },
+      "green": {
+        "sha": "a02ff7e",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53042011384",
+        "outcome": "success"
+      }
     }
   ]
 }
