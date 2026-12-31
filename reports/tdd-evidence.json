@@ -1079,6 +1079,41 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52939642698",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-OPS-002",
+      "statement": "Tier C operational depth: replay applies committed transactions in LSN order (skipping rolled-back/active, stopping at torn frames, rejecting duplicate ids) and the USN journal enforces increasing sequence numbers with file-reference/reason filtering and retention truncation",
+      "test_file": "tests/test_tier_c_ops2.py",
+      "tests": [
+        "test_tier_c_ops2.ReplayApplication.test_committed_transactions_are_applied_in_lsn_order",
+        "test_tier_c_ops2.ReplayApplication.test_rolled_back_transactions_are_skipped",
+        "test_tier_c_ops2.ReplayApplication.test_active_transactions_are_not_applied",
+        "test_tier_c_ops2.ReplayApplication.test_a_torn_frame_prevents_later_transactions_from_applying",
+        "test_tier_c_ops2.ReplayApplication.test_duplicate_transaction_ids_are_rejected",
+        "test_tier_c_ops2.UsnJournalOps.test_append_requires_a_strictly_increasing_usn",
+        "test_tier_c_ops2.UsnJournalOps.test_by_file_reference_returns_only_matching_records",
+        "test_tier_c_ops2.UsnJournalOps.test_reason_filter_selects_file_create_records",
+        "test_tier_c_ops2.UsnJournalOps.test_truncate_drops_records_below_the_retention_usn",
+        "test_tier_c_ops2.UsnJournalOps.test_a_record_with_a_bad_length_is_rejected",
+        "test_tier_c_ops2.StructConstants.test_usn_record_offsets_match_the_schema"
+      ],
+      "claims": [
+        "T-T-023",
+        "T-T-024"
+      ],
+      "red": {
+        "sha": "a8ae972",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52941657957",
+        "outcome": "failure",
+        "failed_tests": 11
+      },
+      "green": {
+        "sha": "5cea4c7",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627",
+        "outcome": "success"
+      }
     }
   ]
 }
