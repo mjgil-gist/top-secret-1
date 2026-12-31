@@ -1262,6 +1262,40 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52969644906",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "FIXTURE-TIERB-001",
+      "statement": "fixture-level Tier B flows over pinned manifests: index insert/split, resident attribute append, two-sector fixup verify, runlist decode of the pinned geometry, rename + hard link, and dashboard fixture coverage per roadmap item",
+      "test_file": "tests/test_fixture_ops_tierb.py",
+      "tests": [
+        "test_fixture_ops_tierb.FixtureLevelTierB.test_index_flow_inserts_a_clone_and_splits_the_node",
+        "test_fixture_ops_tierb.FixtureLevelTierB.test_attribute_flow_appends_the_declared_value_length",
+        "test_fixture_ops_tierb.FixtureLevelTierB.test_fixup_flow_verifies_the_header_fixture_sectors",
+        "test_fixture_ops_tierb.FixtureLevelTierB.test_runlist_flow_decodes_the_idx_entry_geometry",
+        "test_fixture_ops_tierb.FixtureLevelTierB.test_tier_b_flows_are_named",
+        "test_fixture_ops_tierb.RoadmapDerivation.test_dashboard_reports_fixture_coverage_per_roadmap_item",
+        "test_fixture_ops_tierb.RoadmapDerivation.test_tier_b_items_have_fixture_level_flows"
+      ],
+      "claims": [
+        "T-T-036",
+        "T-T-037",
+        "T-T-038",
+        "T-T-039",
+        "T-T-040"
+      ],
+      "red": {
+        "sha": "4c0cfaa",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416",
+        "outcome": "failure",
+        "failed_tests": 7
+      },
+      "green": {
+        "sha": "8380b83",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866",
+        "outcome": "success"
+      }
     }
   ]
 }
