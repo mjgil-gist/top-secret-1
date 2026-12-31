@@ -1,0 +1,11 @@
+{
+  "note": "abstract gap-closing transition fixture: payload-carrying redo/undo over pinned log fixtures and persisted log chain restart; exercised by tests/test_gap_close_001.py",
+  "transitions": [
+    "T-066",
+    "T-067"
+  ],
+  "tests": [
+    "test_gap_close_001.PayloadLogReplayOverFixtures",
+    "test_gap_close_001.PersistedLogChainRestart"
+  ]
+}

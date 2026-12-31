@@ -1,10 +1,10 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 510,
-    "unverified": 0,
+    "total": 512,
+    "unverified": 2,
     "verified": 510,
-    "verified_ratio": 1.0
+    "verified_ratio": 0.9961
   },
   "invariants": {
     "implemented": 95,
@@ -13,7 +13,7 @@
     "total": 95
   },
   "roadmap": {
-    "gaps_total": 13,
+    "gaps_total": 11,
     "items": [
       {
         "claims_total": 27,
@@ -299,10 +299,7 @@
         "fixture_flows": [
           "log"
         ],
-        "gaps": [
-          "payload-carrying redo/undo history over generated log fixtures",
-          "restart protocol across a persisted log chain"
-        ],
+        "gaps": [],
         "id": "c-log-replay-protocol",
         "missing_structs": [],
         "missing_transitions": [],
@@ -486,7 +483,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 12,
+        "gaps": 10,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -500,9 +497,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 64,
+    "covered": 66,
     "covered_ratio": 1.0,
-    "expected": 64,
+    "expected": 66,
     "uncovered": 0
   },
   "unknowns": {

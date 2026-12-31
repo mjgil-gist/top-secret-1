@@ -320,6 +320,16 @@
       "id": "T-065",
       "area": "SEC",
       "statement": "descriptor validation accepts offsets inside the record and flags offsets past the record"
+    },
+    {
+      "id": "T-066",
+      "area": "LOG",
+      "statement": "a payload-carrying redo record derived from the pinned fixtures applies to the target and the undo history rolls it back; a torn fixture frame rolls the chain back"
+    },
+    {
+      "id": "T-067",
+      "area": "LOG",
+      "statement": "a persisted log chain reloads its valid frames and accepts a new frame only above the persisted tail"
     }
   ]
 }

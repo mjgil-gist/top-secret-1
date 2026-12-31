@@ -259,10 +259,7 @@
           "T-016"
         ]
       },
-      "gaps": [
-        "payload-carrying redo/undo history over generated log fixtures",
-        "restart protocol across a persisted log chain"
-      ]
+      "gaps": []
     },
     {
       "id": "c-usn-journal",
