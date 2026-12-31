@@ -13,6 +13,7 @@
     "total": 95
   },
   "roadmap": {
+    "gaps_total": 13,
     "items": [
       {
         "claims_total": 27,
@@ -20,6 +21,9 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "header"
+        ],
+        "gaps": [
+          "geometry constraints beyond the declared struct offsets"
         ],
         "id": "a-boot-header",
         "missing_structs": [],
@@ -35,6 +39,7 @@
         "fixture_flows": [
           "fixup"
         ],
+        "gaps": [],
         "id": "a-mft-record",
         "missing_structs": [],
         "missing_transitions": [],
@@ -49,6 +54,7 @@
         "fixture_flows": [
           "fixup"
         ],
+        "gaps": [],
         "id": "a-fixup",
         "missing_structs": [],
         "missing_transitions": [],
@@ -63,6 +69,7 @@
         "fixture_flows": [
           "attribute"
         ],
+        "gaps": [],
         "id": "a-attribute-header",
         "missing_structs": [],
         "missing_transitions": [],
@@ -78,6 +85,7 @@
           "attribute",
           "runlist"
         ],
+        "gaps": [],
         "id": "a-attribute-bodies",
         "missing_structs": [],
         "missing_transitions": [],
@@ -92,6 +100,7 @@
         "fixture_flows": [
           "runlist"
         ],
+        "gaps": [],
         "id": "a-runlist",
         "missing_structs": [],
         "missing_transitions": [],
@@ -106,6 +115,7 @@
         "fixture_flows": [
           "attribute_list"
         ],
+        "gaps": [],
         "id": "a-attribute-list",
         "missing_structs": [],
         "missing_transitions": [],
@@ -120,6 +130,7 @@
         "fixture_flows": [
           "naming"
         ],
+        "gaps": [],
         "id": "a-file-name",
         "missing_structs": [],
         "missing_transitions": [],
@@ -135,6 +146,7 @@
           "index",
           "index_root"
         ],
+        "gaps": [],
         "id": "a-index",
         "missing_structs": [],
         "missing_transitions": [],
@@ -149,6 +161,7 @@
         "fixture_flows": [
           "bitmap"
         ],
+        "gaps": [],
         "id": "a-bitmap",
         "missing_structs": [],
         "missing_transitions": [],
@@ -164,6 +177,7 @@
           "metafile",
           "naming"
         ],
+        "gaps": [],
         "id": "a-metafile",
         "missing_structs": [],
         "missing_transitions": [],
@@ -178,6 +192,7 @@
         "fixture_flows": [
           "bitmap"
         ],
+        "gaps": [],
         "id": "b-allocation",
         "missing_structs": [],
         "missing_transitions": [],
@@ -192,6 +207,7 @@
         "fixture_flows": [
           "index"
         ],
+        "gaps": [],
         "id": "b-btree-index",
         "missing_structs": [],
         "missing_transitions": [],
@@ -206,6 +222,7 @@
         "fixture_flows": [
           "attribute"
         ],
+        "gaps": [],
         "id": "b-attribute-insert-extend",
         "missing_structs": [],
         "missing_transitions": [],
@@ -220,6 +237,7 @@
         "fixture_flows": [
           "runlist"
         ],
+        "gaps": [],
         "id": "b-compression",
         "missing_structs": [],
         "missing_transitions": [],
@@ -235,6 +253,7 @@
           "fixup",
           "naming"
         ],
+        "gaps": [],
         "id": "b-hardlink-rename",
         "missing_structs": [],
         "missing_transitions": [],
@@ -249,6 +268,7 @@
         "fixture_flows": [
           "log"
         ],
+        "gaps": [],
         "id": "b-log-replay",
         "missing_structs": [],
         "missing_transitions": [],
@@ -264,6 +284,7 @@
           "fixup",
           "log"
         ],
+        "gaps": [],
         "id": "b-crash-consistency",
         "missing_structs": [],
         "missing_transitions": [],
@@ -277,6 +298,10 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "log"
+        ],
+        "gaps": [
+          "payload-carrying redo/undo history over generated log fixtures",
+          "restart protocol across a persisted log chain"
         ],
         "id": "c-log-replay-protocol",
         "missing_structs": [],
@@ -292,6 +317,10 @@
         "fixture_flows": [
           "usn"
         ],
+        "gaps": [
+          "journal persisted across a process restart from disk",
+          "compaction driven by the retention policy only (no closed-loop replay)"
+        ],
         "id": "c-usn-journal",
         "missing_structs": [],
         "missing_transitions": [],
@@ -305,6 +334,9 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "secure"
+        ],
+        "gaps": [
+          "SDS table built from the record stream rather than synthetic descriptors"
         ],
         "id": "c-secure-metadata",
         "missing_structs": [],
@@ -320,6 +352,9 @@
         "fixture_flows": [
           "quota"
         ],
+        "gaps": [
+          "quota enforcement wired into a record-level write path"
+        ],
         "id": "c-quotas",
         "missing_structs": [],
         "missing_transitions": [],
@@ -333,6 +368,9 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "reparse"
+        ],
+        "gaps": [
+          "target resolution walking a generated chain fixture"
         ],
         "id": "c-reparse-points",
         "missing_structs": [],
@@ -348,6 +386,9 @@
         "fixture_flows": [
           "txf"
         ],
+        "gaps": [
+          "transaction manager driving begin/commit/rollback over replayed log frames"
+        ],
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
@@ -361,6 +402,9 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "efs"
+        ],
+        "gaps": [
+          "boundary enforcement applied inside the record walk rather than standalone"
         ],
         "id": "c-efs-boundary",
         "missing_structs": [],
@@ -376,6 +420,9 @@
         "fixture_flows": [
           "integrity"
         ],
+        "gaps": [
+          "failure propagation into a record-level accept/reject path"
+        ],
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
@@ -389,6 +436,9 @@
         "covered_by_fixture": true,
         "fixture_flows": [
           "dedup"
+        ],
+        "gaps": [
+          "chunk store backed by the pinned dedup fixture rather than synthetic records"
         ],
         "id": "c-dedup",
         "missing_structs": [],
@@ -404,6 +454,9 @@
         "fixture_flows": [
           "sys_version"
         ],
+        "gaps": [
+          "per-build behaviour table with behaviour checked per build"
+        ],
         "id": "c-version-matrix",
         "missing_structs": [],
         "missing_transitions": [],
@@ -417,6 +470,7 @@
       "A": {
         "covered": 11,
         "fixture_missing": 0,
+        "gaps": 1,
         "missing": 0,
         "partial": 0,
         "total": 11
@@ -424,6 +478,7 @@
       "B": {
         "covered": 7,
         "fixture_missing": 0,
+        "gaps": 0,
         "missing": 0,
         "partial": 0,
         "total": 7
@@ -431,6 +486,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
+        "gaps": 12,
         "missing": 0,
         "partial": 0,
         "total": 10

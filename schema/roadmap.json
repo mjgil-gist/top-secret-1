@@ -11,7 +11,10 @@
           "VOLUME_INFO"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "geometry constraints beyond the declared struct offsets"
+      ]
     },
     {
       "id": "a-mft-record",
@@ -22,7 +25,8 @@
           "MFT_RECORD_HEADER"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-fixup",
@@ -33,7 +37,8 @@
           "MFT_RECORD_HEADER"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-attribute-header",
@@ -44,7 +49,8 @@
           "ATTRIBUTE_HEADER"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-attribute-bodies",
@@ -56,7 +62,8 @@
           "NON_RESIDENT_ATTRIBUTE"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-runlist",
@@ -68,7 +75,8 @@
           "IDX_ENTRY"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-attribute-list",
@@ -79,7 +87,8 @@
           "ATTRIBUTE_LIST_ENTRY"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-file-name",
@@ -90,7 +99,8 @@
           "FILE_NAME_ATTRIBUTE"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-index",
@@ -103,7 +113,8 @@
           "INDEX_ALLOCATION_HEADER"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-bitmap",
@@ -114,7 +125,8 @@
           "BITMAP"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "a-metafile",
@@ -126,7 +138,8 @@
           "MFT_ENTRY"
         ],
         "transitions": []
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-allocation",
@@ -139,7 +152,8 @@
         "transitions": [
           "T-008"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-btree-index",
@@ -153,7 +167,8 @@
         "transitions": [
           "T-010"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-attribute-insert-extend",
@@ -168,7 +183,8 @@
           "T-011",
           "T-017"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-compression",
@@ -181,7 +197,8 @@
         "transitions": [
           "T-012"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-hardlink-rename",
@@ -196,7 +213,8 @@
           "T-009",
           "T-015"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-log-replay",
@@ -209,7 +227,8 @@
         "transitions": [
           "T-013"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "b-crash-consistency",
@@ -224,7 +243,8 @@
           "T-014",
           "T-016"
         ]
-      }
+      },
+      "gaps": []
     },
     {
       "id": "c-log-replay-protocol",
@@ -238,7 +258,11 @@
           "T-013",
           "T-016"
         ]
-      }
+      },
+      "gaps": [
+        "payload-carrying redo/undo history over generated log fixtures",
+        "restart protocol across a persisted log chain"
+      ]
     },
     {
       "id": "c-usn-journal",
@@ -249,7 +273,11 @@
           "USN_RECORD"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "journal persisted across a process restart from disk",
+        "compaction driven by the retention policy only (no closed-loop replay)"
+      ]
     },
     {
       "id": "c-secure-metadata",
@@ -260,7 +288,10 @@
           "SECURITY_DESCRIPTOR"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "SDS table built from the record stream rather than synthetic descriptors"
+      ]
     },
     {
       "id": "c-quotas",
@@ -271,7 +302,10 @@
           "QUOTA_RECORD"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "quota enforcement wired into a record-level write path"
+      ]
     },
     {
       "id": "c-reparse-points",
@@ -282,7 +316,10 @@
           "REPARSE_POINT"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "target resolution walking a generated chain fixture"
+      ]
     },
     {
       "id": "c-txf",
@@ -293,7 +330,10 @@
           "TXF_TRANSACTION"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "transaction manager driving begin/commit/rollback over replayed log frames"
+      ]
     },
     {
       "id": "c-efs-boundary",
@@ -304,7 +344,10 @@
           "EFS_HEADER"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "boundary enforcement applied inside the record walk rather than standalone"
+      ]
     },
     {
       "id": "c-integrity-streams",
@@ -315,7 +358,10 @@
           "INTEGRITY_STREAM"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "failure propagation into a record-level accept/reject path"
+      ]
     },
     {
       "id": "c-dedup",
@@ -326,7 +372,10 @@
           "DEDUP_CHUNK_RECORD"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "chunk store backed by the pinned dedup fixture rather than synthetic records"
+      ]
     },
     {
       "id": "c-version-matrix",
@@ -337,7 +386,10 @@
           "SYS_INFO"
         ],
         "transitions": []
-      }
+      },
+      "gaps": [
+        "per-build behaviour table with behaviour checked per build"
+      ]
     }
   ]
 }

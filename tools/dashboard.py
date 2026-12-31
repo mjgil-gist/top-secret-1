@@ -262,6 +262,7 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
         else:
             status = "covered"
         flows = sorted({struct_flows[s] for s in structs if s in struct_flows})
+        gaps = list(item.get("gaps", []))
         covered_by_fixture = bool(structs) and all(s in struct_flows for s in structs)
         if COVERED_REQUIRES_FIXTURE and status == "covered" and not covered_by_fixture:
             status = "partial"
@@ -276,6 +277,7 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             "claims_total": len(claim_ids),
             "fixture_flows": flows,
             "covered_by_fixture": covered_by_fixture,
+            "gaps": gaps,
         })
     tiers: dict[str, dict] = {}
     for tier in ("A", "B", "C"):
@@ -286,8 +288,14 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             "partial": sum(1 for i in members if i["status"] == "partial"),
             "missing": sum(1 for i in members if i["status"] == "missing"),
             "fixture_missing": sum(1 for i in members if not i.get("covered_by_fixture")),
+            "gaps": sum(len(i.get("gaps", [])) for i in members),
         }
-    return {"items_total": len(items), "items": items, "tiers": tiers}
+    return {
+        "items_total": len(items),
+        "items": items,
+        "tiers": tiers,
+        "gaps_total": sum(len(i.get("gaps", [])) for i in items),
+    }
 
 
 def compute(root: Path) -> dict:
@@ -336,6 +344,9 @@ def strict_findings(root: Path, metrics: dict) -> list[str]:
         findings.append(f"{metrics['invariants']['pending']} pending invariant(s)")
     if metrics.get("transitions", {}).get("uncovered"):
         findings.append(f"{metrics['transitions']['uncovered']} uncovered transition(s)")
+    gaps = metrics.get("roadmap", {}).get("gaps_total", 0)
+    if gaps:
+        findings.append(f"{gaps} declared roadmap gap(s) beyond the covered flows")
     claims = metrics.get("claims", {})
     if claims.get("unverified"):
         findings.append(
