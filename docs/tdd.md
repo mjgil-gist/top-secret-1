@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 27
+Entries: 28
 
 ## ATTRIBUTE-BODY-001
 
@@ -474,3 +474,26 @@ Entries: 27
   - `test_tier_c_ops4.UsnJournalPersistence.test_restored_journal_still_enforces_increasing_usn`
   - `test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_returns_the_result_of_every_record`
   - `test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_leaves_the_target_unchanged_on_failure`
+
+## TIER-C-OPS-005
+
+- statement: Tier C depth: redo application keeps an undo history that rolls the target back to its original bytes, a quota cycle charges to the limit and recharges after a credit, the EFS record enforcement accepts exact span ends and rejects short or trailing bytes, and a chunk store dedups identical chunks while keeping near-miss chunks separate
+- test file: `tests/test_tier_c_ops5.py`
+- tests: 14
+- red: aa9ab8f `https://github.com/mjgil-gist/top-secret-1/actions/runs/52993962104` (failure)
+- green: 7d11b78 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066` (success)
+- claims: 4
+  - `test_tier_c_ops5.UndoHistory.test_apply_with_undo_returns_the_applied_target`
+  - `test_tier_c_ops5.UndoHistory.test_rollback_restores_the_original_target`
+  - `test_tier_c_ops5.UndoHistory.test_rollback_restores_after_a_zero_range_record`
+  - `test_tier_c_ops5.UndoHistory.test_apply_with_undo_history_has_one_entry_per_record`
+  - `test_tier_c_ops5.QuotaCycle.test_a_full_cycle_charges_refuses_credits_and_recharges`
+  - `test_tier_c_ops5.QuotaCycle.test_exceeded_flag_is_set_when_refused`
+  - `test_tier_c_ops5.QuotaCycle.test_credit_after_refusal_restores_room`
+  - `test_tier_c_ops5.EfsEnforcement.test_enforce_accepts_a_record_ending_at_the_span`
+  - `test_tier_c_ops5.EfsEnforcement.test_enforce_rejects_trailing_bytes`
+  - `test_tier_c_ops5.EfsEnforcement.test_enforce_rejects_a_short_record`
+  - `test_tier_c_ops5.ChunkStoreTests.test_put_returns_the_same_record_for_identical_chunks`
+  - `test_tier_c_ops5.ChunkStoreTests.test_lookup_finds_stored_chunks`
+  - `test_tier_c_ops5.ChunkStoreTests.test_near_miss_chunks_get_separate_records`
+  - `test_tier_c_ops5.ChunkStoreTests.test_store_length_reflects_unique_chunks`
