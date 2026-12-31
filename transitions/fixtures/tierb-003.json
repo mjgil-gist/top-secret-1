@@ -1,0 +1,13 @@
+{
+  "note": "abstract Tier B transition fixture: compression unit rules, log replay ordering and torn-sector rejection; exercised by tests/test_tier_b_ops3.py",
+  "transitions": [
+    "T-012",
+    "T-013",
+    "T-014"
+  ],
+  "tests": [
+    "test_tier_b_ops3.CompressionUnitRules",
+    "test_tier_b_ops3.LogReplayRules",
+    "test_tier_b_ops3.TornSectorRejection"
+  ]
+}

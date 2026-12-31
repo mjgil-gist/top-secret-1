@@ -50,6 +50,21 @@
       "id": "T-011",
       "area": "ATT",
       "statement": "a resident attribute value extends inside the record_length envelope"
+    },
+    {
+      "id": "T-012",
+      "area": "RUN",
+      "statement": "compressed runlists lay out every dense and sparse run in whole compression units"
+    },
+    {
+      "id": "T-013",
+      "area": "LOG",
+      "statement": "log frames replay in strictly increasing LSN order and resume after the last checkpoint marker"
+    },
+    {
+      "id": "T-014",
+      "area": "MFT",
+      "statement": "a record with a torn sector tail fails the update sequence check and is not replayed"
     }
   ]
 }
