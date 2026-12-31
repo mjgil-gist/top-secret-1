@@ -1,0 +1,9 @@
+{
+  "note": "abstract Tier B transition fixture: attribute insertion into the MFT attribute area; exercised by tests/test_tier_b_ops5.py",
+  "transitions": [
+    "T-017"
+  ],
+  "tests": [
+    "test_tier_b_ops5.AttributeInsertion"
+  ]
+}

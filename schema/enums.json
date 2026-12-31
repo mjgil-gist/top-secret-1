@@ -619,6 +619,24 @@
           "meaning": "metafile is contiguous"
         }
       ]
+    },
+    {
+      "field": "INDEX_ROOT.collation_rule",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 1,
+          "meaning": "binary collation"
+        },
+        {
+          "raw": 2,
+          "meaning": "file name collation"
+        },
+        {
+          "raw": 3,
+          "meaning": "unicode string collation"
+        }
+      ]
     }
   ]
 }

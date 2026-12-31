@@ -72,3 +72,7 @@ INV-VOL-007	VOL	A	bitmap cluster count is non-zero and reserved bytes are zero-f
 INV-MFT-011	MFT	A	metafile index belongs to the enumerated metafile set	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC
 INV-MFT-012	MFT	A	metafile record and cluster sizes are power-of-two and 8-byte aligned	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC
 INV-MFT-013	MFT	A	metafile flags belong to the enumerated value set	tools/check_meta_bitmap_invariants.py	corpus/manifests/metas-001.json	DOC
+INV-IDX-010	IDX	A	index root attr_type belongs to the attribute type value set	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
+INV-IDX-011	IDX	A	index entry size is a power of two of at least the index entry width	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
+INV-IDX-012	IDX	A	collation rule belongs to the enumerated value set	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
+INV-IDX-013	IDX	B	clusters per index record is non-zero and reserved bytes are zero-filled	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC

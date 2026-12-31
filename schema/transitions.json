@@ -75,6 +75,11 @@
       "id": "T-016",
       "area": "LOG",
       "statement": "replay stops before the first frame whose checksum does not match and drops every later frame"
+    },
+    {
+      "id": "T-017",
+      "area": "ATT",
+      "statement": "an attribute record inserts into the MFT attribute area eight-byte aligned, growing used_size inside the allocation"
     }
   ]
 }

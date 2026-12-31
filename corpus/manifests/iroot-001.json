@@ -1,0 +1,26 @@
+{
+  "fixture_id": "iroot-001",
+  "description": "abstract index root fixture: index root over a file name attribute, 32-byte index entries, one cluster per record, session seed 1",
+  "structure": "INDEX_ROOT",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_index_root.py",
+    "sha256": "d484d478054733f544afcad04ec99b6f83f2391779edeea216f0add9f982e7bf"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "INDEX_ROOT"},
+  "seed": 1,
+  "parameters": {
+    "attr_type": 144,
+    "collation_rule": 2,
+    "index_entry_size": 32,
+    "clusters_per_index_record": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "92a99ff5ae4d53dd2b3ab99c8d5fd7dce19da62089624e156d6613858fe6e2dd",
+      "published": false
+    }
+  ]
+}

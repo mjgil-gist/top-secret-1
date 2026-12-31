@@ -204,3 +204,11 @@ struct MFT_META_LAYOUT @0x00 size 16 {
   0x08   u32        cluster_size ; DOC
   0x0C   u32        flags        ; DOC  enumerated unsigned value set
 }
+
+struct INDEX_ROOT @0x00 size 16 {
+  0x00   u32        attr_type                ; DOC  value from the attribute type value set
+  0x04   u32        collation_rule           ; DOC  enumerated unsigned value set
+  0x08   u32        index_entry_size         ; DOC
+  0x0C   u8         clusters_per_index_record ; DOC
+  0x0D   [u8; 3]    reserved                 ; DOC  reserved region, zero-filled
+}

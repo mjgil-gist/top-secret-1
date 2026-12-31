@@ -466,7 +466,8 @@ class IndexInvariantNegatives(unittest.TestCase):
         self.assertEqual(sorted(r["id"] for r in rows if r["area"] == "IDX"),
                          ["INV-IDX-001", "INV-IDX-002", "INV-IDX-003", "INV-IDX-004",
                           "INV-IDX-005", "INV-IDX-006", "INV-IDX-007", "INV-IDX-008",
-                          "INV-IDX-009"])
+                          "INV-IDX-009", "INV-IDX-010", "INV-IDX-011", "INV-IDX-012",
+                          "INV-IDX-013"])
 
 
 class RunInvariantNegatives(unittest.TestCase):
