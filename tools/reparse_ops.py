@@ -39,3 +39,16 @@ def target(record: bytes) -> bytes:
 
 def is_symlink(record: bytes) -> bool:
     return tag(record) == TAG_SYMLINK
+
+
+def resolve(record: bytes) -> bytes | None:
+    """Return the symlink target, None for a mount point, reject trailing bytes."""
+    length = int.from_bytes(record[4:6], "big") if len(record) >= HEADER_SIZE else 0
+    end = HEADER_SIZE + length
+    if len(record) < HEADER_SIZE or end > len(record):
+        raise ReparseError("reparse record is shorter than its declared data")
+    if end < len(record):
+        raise ReparseError("reparse record has trailing bytes after its data")
+    if is_symlink(record):
+        return target(record)
+    return None

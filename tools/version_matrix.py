@@ -75,6 +75,22 @@ def build_version(root: Path, build: int) -> tuple[int, int] | None:
     return None
 
 
+def resolve(root: Path, major: int, minor: int) -> tuple[str, ...]:
+    """Return the features of a declared version, or an empty tuple."""
+    for entry in _load(root):
+        if entry.get("major") == major and entry.get("minor") == minor:
+            return tuple(entry.get("features", []))
+    return ()
+
+
+def resolve_by_build(root: Path, build: int) -> tuple[str, ...]:
+    """Return the features for a build number, or an empty tuple."""
+    version = build_version(root, build)
+    if version is None:
+        return ()
+    return resolve(root, version[0], version[1])
+
+
 def requires(root: Path, major: int, minor: int, feature: str) -> None:
     """Raise VersionError when the feature is not known or not supported."""
     if feature not in _known_features(root):

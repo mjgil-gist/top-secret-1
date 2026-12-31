@@ -285,6 +285,26 @@
       "id": "T-058",
       "area": "INT",
       "statement": "an integrity record walk accepts a clean record and rejects a tampered payload or a short record"
+    },
+    {
+      "id": "T-059",
+      "area": "SEC",
+      "statement": "a security descriptor validates offsets inside the record, enumerates the control flag and requires a non-zero SDS id"
+    },
+    {
+      "id": "T-060",
+      "area": "TXF",
+      "statement": "transaction state is consistent with the replayed outcome and only active may transition to committed or rolled back"
+    },
+    {
+      "id": "T-061",
+      "area": "RPR",
+      "statement": "a symlink reparse record resolves to its target, a mount point resolves to none and trailing bytes are rejected"
+    },
+    {
+      "id": "T-062",
+      "area": "SYS",
+      "statement": "the version matrix resolves features by version or build and returns an empty tuple for an undeclared version"
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "note": "abstract Tier C transition fixture: security descriptor validation, transaction state machine, reparse resolve and version resolution; exercised by tests/test_tier_c_ops7.py",
+  "transitions": [
+    "T-059",
+    "T-060",
+    "T-061",
+    "T-062"
+  ],
+  "tests": [
+    "test_tier_c_ops7.SecureMetadataOps",
+    "test_tier_c_ops7.TxfStateMachine",
+    "test_tier_c_ops7.ReparseResolve",
+    "test_tier_c_ops7.VersionResolution"
+  ]
+}

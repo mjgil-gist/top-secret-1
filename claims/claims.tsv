@@ -502,3 +502,7 @@ T-T-055	transition	T-055	T-055: a chunk store deduplicates identical chunks to o
 T-T-056	transition	T-056	T-056: a replayed commit applies its redo payloads to the target in LSN order and a failing payload rolls the target back	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119	https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426
 T-T-057	transition	T-057	T-057: a journal compaction drops records below the retention USN and keeps accepting later records	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119	https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426
 T-T-058	transition	T-058	T-058: an integrity record walk accepts a clean record and rejects a tampered payload or a short record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119	https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426
+T-T-059	transition	T-059	T-059: a security descriptor validates offsets inside the record, enumerates the control flag and requires a non-zero SDS id	unverified		
+T-T-060	transition	T-060	T-060: transaction state is consistent with the replayed outcome and only active may transition to committed or rolled back	unverified		
+T-T-061	transition	T-061	T-061: a symlink reparse record resolves to its target, a mount point resolves to none and trailing bytes are rejected	unverified		
+T-T-062	transition	T-062	T-062: the version matrix resolves features by version or build and returns an empty tuple for an undeclared version	unverified		
