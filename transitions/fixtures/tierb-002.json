@@ -1,0 +1,11 @@
+{
+  "note": "abstract Tier B transition fixture: index node insert/split and resident attribute extension; exercised by tests/test_tier_b_ops2.py",
+  "transitions": [
+    "T-010",
+    "T-011"
+  ],
+  "tests": [
+    "test_tier_b_ops2.IndexTransitions",
+    "test_tier_b_ops2.AttributeExtensionTransitions"
+  ]
+}

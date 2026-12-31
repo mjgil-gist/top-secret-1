@@ -40,6 +40,16 @@
       "id": "T-009",
       "area": "MFT",
       "statement": "adding a link increments the record hard link count on an in-use record; removing the last link reports the record free"
+    },
+    {
+      "id": "T-010",
+      "area": "IDX",
+      "statement": "an index entry inserts in file-reference order and a full node splits around its median entry"
+    },
+    {
+      "id": "T-011",
+      "area": "ATT",
+      "statement": "a resident attribute value extends inside the record_length envelope"
     }
   ]
 }

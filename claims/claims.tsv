@@ -340,3 +340,5 @@ T-T-006	transition	T-006	T-006: a log frame declares a non-empty payload within 
 T-T-007	transition	T-007	T-007: a system information record declares a non-zero unit count and a versioned signature	unverified		
 T-T-008	transition	T-008	T-008: allocation marks the lowest free clusters used; deallocation frees them for reallocation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504	https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653
 T-T-009	transition	T-009	T-009: adding a link increments the record hard link count on an in-use record; removing the last link reports the record free	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504	https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653
+T-T-010	transition	T-010	T-010: an index entry inserts in file-reference order and a full node splits around its median entry	unverified		
+T-T-011	transition	T-011	T-011: a resident attribute value extends inside the record_length envelope	unverified		
