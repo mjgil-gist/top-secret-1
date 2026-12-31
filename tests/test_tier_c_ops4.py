@@ -99,7 +99,7 @@ class QuotaEnforcement(unittest.TestCase):
     def test_exceeded_flag_is_set_when_a_charge_crosses_the_limit(self) -> None:
         record = quota_ops.charge(quota_record(100, 50), 25)[0]
         self.assertEqual(int.from_bytes(record[20:24], "big"), 1)
-        denied = quota_ops.enforce(quota_record(100, 95), 10)
+        denied = quota_ops.enforce(quota_record(100, 95, flags=0), 10)
         self.assertEqual(int.from_bytes(denied[20:24], "big"), 2)
 
     def test_usage_ratio_and_limit_checks(self) -> None:

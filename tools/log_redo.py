@@ -67,6 +67,18 @@ def apply(target: bytes, record: bytes, payload: bytes) -> bytes:
     return bytes(out)
 
 
+def apply_atomic(target: bytes, records: list[tuple[bytes, bytes]]) -> bytes:
+    """Apply every record or raise without touching the caller's target.
+
+    The caller's buffer is never modified in place: a failure raises RedoError
+    and the original target remains the value the caller holds.
+    """
+    out = target
+    for record, payload in records:
+        out = apply(out, record, payload)
+    return out
+
+
 def apply_sequence(target: bytes, records: list[tuple[bytes, bytes]]) -> bytes:
     """Apply (record, payload) pairs in order."""
     out = target

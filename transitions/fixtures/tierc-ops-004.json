@@ -1,0 +1,15 @@
+{
+  "note": "abstract Tier C transition fixture: quota enforcement, reparse targets, USN persistence and atomic redo; exercised by tests/test_tier_c_ops4.py",
+  "transitions": [
+    "T-028",
+    "T-029",
+    "T-030",
+    "T-031"
+  ],
+  "tests": [
+    "test_tier_c_ops4.QuotaEnforcement",
+    "test_tier_c_ops4.ReparsePointTargets",
+    "test_tier_c_ops4.UsnJournalPersistence",
+    "test_tier_c_ops4.AtomicRedoApplication"
+  ]
+}

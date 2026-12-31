@@ -70,6 +70,24 @@ class Journal:
     def by_reason(self, reason: int) -> list[bytes]:
         return [r for r in self._records if reason_of(r) == reason]
 
+    def to_bytes(self) -> bytes:
+        """Serialize the journal as the concatenation of its records."""
+        return b"".join(self._records)
+
+    @classmethod
+    def from_bytes(cls, raw: bytes) -> "Journal":
+        """Load a journal from a serialized buffer; records must tile it exactly."""
+        journal = cls()
+        offset = 0
+        while offset < len(raw):
+            if len(raw) - offset < RECORD_SIZE:
+                raise JournalError(
+                    f"truncated record at offset {offset}: {len(raw) - offset} bytes remain")
+            record = raw[offset : offset + RECORD_SIZE]
+            journal.append(record)
+            offset += RECORD_SIZE
+        return journal
+
     def truncate_below(self, retention_usn: int) -> int:
         """Drop records with a USN below retention_usn; return the count dropped."""
         kept = [r for r in self._records if usn_of(r) >= retention_usn]

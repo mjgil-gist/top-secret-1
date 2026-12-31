@@ -130,6 +130,26 @@
       "id": "T-027",
       "area": "EFS",
       "statement": "an EFS record walk returns exactly the encrypted span after the header"
+    },
+    {
+      "id": "T-028",
+      "area": "QTA",
+      "statement": "a quota charge within the limit increases quota_used; a refused charge leaves the record unchanged and enforce sets the exceeded flag"
+    },
+    {
+      "id": "T-029",
+      "area": "RPR",
+      "statement": "a reparse point target is the declared data after the header and the reserved bytes stay zero"
+    },
+    {
+      "id": "T-030",
+      "area": "USN",
+      "statement": "a USN journal serializes to its record buffer and reloads with its ordering rules intact"
+    },
+    {
+      "id": "T-031",
+      "area": "LOG",
+      "statement": "atomic redo application applies every record or leaves the target unchanged on a failure"
     }
   ]
 }
