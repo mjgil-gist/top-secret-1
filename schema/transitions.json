@@ -150,6 +150,26 @@
       "id": "T-031",
       "area": "LOG",
       "statement": "atomic redo application applies every record or leaves the target unchanged on a failure"
+    },
+    {
+      "id": "T-032",
+      "area": "VOL",
+      "statement": "a fixture-driven bitmap flow allocates every declared cluster and frees it back to the full count"
+    },
+    {
+      "id": "T-033",
+      "area": "USN",
+      "statement": "a fixture-driven journal flow appends the pinned USN record and finds it by file reference"
+    },
+    {
+      "id": "T-034",
+      "area": "QTA",
+      "statement": "a fixture-driven quota flow charges to the limit and refuses the next byte"
+    },
+    {
+      "id": "T-035",
+      "area": "LOG",
+      "statement": "a fixture-driven log frame check reports whether the pinned frame checksum is valid and whether it replays"
     }
   ]
 }

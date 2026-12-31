@@ -1,0 +1,12 @@
+{
+  "note": "abstract fixture-level transition fixture: bitmap, USN, log frame and quota operations over pinned manifests; exercised by tests/test_fixture_ops.py",
+  "transitions": [
+    "T-032",
+    "T-033",
+    "T-034",
+    "T-035"
+  ],
+  "tests": [
+    "test_fixture_ops.FixtureOperations"
+  ]
+}

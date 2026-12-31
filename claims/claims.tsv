@@ -475,3 +475,7 @@ T-T-028	transition	T-028	T-028: a quota charge within the limit increases quota_
 T-T-029	transition	T-029	T-029: a reparse point target is the declared data after the header and the reserved bytes stay zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887	https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032
 T-T-030	transition	T-030	T-030: a USN journal serializes to its record buffer and reloads with its ordering rules intact	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887	https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032
 T-T-031	transition	T-031	T-031: atomic redo application applies every record or leaves the target unchanged on a failure	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887	https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032
+T-T-032	transition	T-032	T-032: a fixture-driven bitmap flow allocates every declared cluster and frees it back to the full count	unverified		
+T-T-033	transition	T-033	T-033: a fixture-driven journal flow appends the pinned USN record and finds it by file reference	unverified		
+T-T-034	transition	T-034	T-034: a fixture-driven quota flow charges to the limit and refuses the next byte	unverified		
+T-T-035	transition	T-035	T-035: a fixture-driven log frame check reports whether the pinned frame checksum is valid and whether it replays	unverified		
