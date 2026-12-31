@@ -1048,6 +1048,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52932427832",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "CHAIN-AND-VERSION-MATRIX-001",
+      "statement": "cross-structure chain fixture (record header, fixup, data attribute with runlist, trailing index entry referencing the record) verified by chain_check, and per-structure version support in the version matrix",
+      "test_file": "tests/test_chain.py",
+      "tests": [
+        "test_chain.ChainFixture.test_manifest_and_generator_exist",
+        "test_chain.ChainFixture.test_chain_length_and_manifest_hash",
+        "test_chain.ChainFixture.test_chain_check_passes_on_the_fixture",
+        "test_chain.ChainFixture.test_chain_check_reports_a_broken_index_reference",
+        "test_chain.ChainFixture.test_chain_check_reports_a_broken_runlist",
+        "test_chain.VersionMatrixStructs.test_every_schema_struct_is_declared_by_version_2_0",
+        "test_chain.VersionMatrixStructs.test_unknown_struct_is_not_supported",
+        "test_chain.VersionMatrixStructs.test_version_1_0_declares_only_the_foundation_structs"
+      ],
+      "claims": [
+        "T-T-022"
+      ],
+      "red": {
+        "sha": "d749e6d",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52934929253",
+        "outcome": "failure",
+        "failed_tests": 8
+      },
+      "green": {
+        "sha": "c9fb1e4",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52939642698",
+        "outcome": "success"
+      }
     }
   ]
 }
