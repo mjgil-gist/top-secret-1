@@ -1114,6 +1114,58 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-OPS-003",
+      "statement": "Tier C: LOG_RECORD_PAYLOAD redo record grammar and application (write payload / zero range with crc and bounds checks), integrity failure policy verdict, EFS boundary walk and build->version table",
+      "test_file": "tests/test_tier_c_ops3.py",
+      "tests": [
+        "test_tier_c_ops3.LogRecordPayloadGrammar.test_struct_declared_with_expected_fields",
+        "test_tier_c_ops3.LogRecordPayloadGrammar.test_op_kind_is_enumerated",
+        "test_tier_c_ops3.LogRecordPayloadGrammar.test_fixture_passes_invariant_tool",
+        "test_tier_c_ops3.LogRedoApplication.test_write_payload_overwrites_the_target_range",
+        "test_tier_c_ops3.LogRedoApplication.test_zero_payload_zeroes_the_target_range",
+        "test_tier_c_ops3.LogRedoApplication.test_payload_length_mismatch_is_rejected",
+        "test_tier_c_ops3.LogRedoApplication.test_out_of_bounds_range_is_rejected",
+        "test_tier_c_ops3.LogRedoApplication.test_bad_crc_is_rejected",
+        "test_tier_c_ops3.LogRedoApplication.test_apply_sequence_applies_records_in_transaction_order",
+        "test_tier_c_ops3.IntegrityFailurePolicy.test_policy_reports_reject_on_a_checksum_mismatch",
+        "test_tier_c_ops3.EfsBoundaryWalk.test_walk_returns_the_encrypted_span_bytes",
+        "test_tier_c_ops3.EfsBoundaryWalk.test_walk_rejects_a_record_shorter_than_the_span",
+        "test_tier_c_ops3.BuildTable.test_build_status_map_resolves_a_build_to_its_version",
+        "test_tier_c_ops3.BuildTable.test_unknown_build_is_not_resolved",
+        "test_tier_c_ops3.BuildTable.test_every_build_entry_declares_a_version_in_the_matrix"
+      ],
+      "claims": [
+        "F-LOG_RECORD_PAYLOAD.op_kind",
+        "F-LOG_RECORD_PAYLOAD.payload_length",
+        "F-LOG_RECORD_PAYLOAD.target_offset",
+        "F-LOG_RECORD_PAYLOAD.target_range_length",
+        "F-LOG_RECORD_PAYLOAD.transaction_id",
+        "F-LOG_RECORD_PAYLOAD.crc",
+        "F-LOG_RECORD_PAYLOAD.reserved",
+        "V-LOG_RECORD_PAYLOAD.op_kind=0",
+        "V-LOG_RECORD_PAYLOAD.op_kind=1",
+        "I-INV-LOG-001",
+        "I-INV-LOG-002",
+        "I-INV-LOG-003",
+        "T-T-025",
+        "T-T-026",
+        "T-T-027"
+      ],
+      "red": {
+        "sha": "9ecfffb",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52947191219",
+        "outcome": "failure",
+        "failed_tests": 15
+      },
+      "green": {
+        "sha": "7d73ec8",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52951853325",
+        "outcome": "success"
+      }
     }
   ]
 }
