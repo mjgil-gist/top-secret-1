@@ -46,15 +46,16 @@ def build(struct_def: idl.Struct, params: dict) -> bytes:
         if len(raw) != f.size:
             raise ValueError(f"{name}: encoded width {len(raw)} != field width {f.size}")
         base[f.offset : f.offset + f.size] = raw
+    # Declared padding and reserved regions are zero-filled before the crc is
+    # computed, so the checksum covers the final bytes of the frame.
+    for f in struct_def.fields:
+        if f.name.startswith("pad") or f.name.startswith("reserved"):
+            base[f.offset : f.end] = b"\x00" * f.size
     crc = field_map.get("crc")
     if crc is not None and "crc" not in params:
         body = bytes(base[crc.end :]) + bytes(base[: crc.offset])
         value = sum(body) & 0xFFFF
         base[crc.offset : crc.end] = value.to_bytes(crc.size, "big")
-    # Declared padding and reserved regions are zero-filled.
-    for f in struct_def.fields:
-        if f.name.startswith("pad") or f.name.startswith("reserved"):
-            base[f.offset : f.end] = b"\x00" * f.size
     return bytes(base)
 
 

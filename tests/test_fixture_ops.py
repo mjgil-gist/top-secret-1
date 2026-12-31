@@ -47,8 +47,8 @@ class FixtureOperations(unittest.TestCase):
     def test_log_flow_reports_the_pinned_frame_checksum_state(self) -> None:
         result = fixture_ops.log_flow(ROOT)
         self.assertEqual(result["lsn"], 1000)
-        self.assertEqual(result["crc_valid"], False)
-        self.assertEqual(result["replayed"], 0)
+        self.assertEqual(result["crc_valid"], True)
+        self.assertEqual(result["replayed"], 1)
 
     def test_quota_flow_charges_up_to_the_limit_and_refuses_past_it(self) -> None:
         result = fixture_ops.quota_flow(ROOT)
