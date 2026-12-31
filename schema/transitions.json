@@ -270,6 +270,21 @@
       "id": "T-055",
       "area": "DED",
       "statement": "a chunk store deduplicates identical chunks to one record and keeps near-miss chunks separate"
+    },
+    {
+      "id": "T-056",
+      "area": "LOG",
+      "statement": "a replayed commit applies its redo payloads to the target in LSN order and a failing payload rolls the target back"
+    },
+    {
+      "id": "T-057",
+      "area": "USN",
+      "statement": "a journal compaction drops records below the retention USN and keeps accepting later records"
+    },
+    {
+      "id": "T-058",
+      "area": "INT",
+      "statement": "an integrity record walk accepts a clean record and rejects a tampered payload or a short record"
     }
   ]
 }

@@ -2,9 +2,9 @@
 USN journal compaction, integrity failure propagation, and the strict
 dashboard checking the TDD evidence index.
 
-Written before https://github.com/mjgil-gist/top-secret-1/… the implementation
-lands (tools/log_apply.py, the journal compaction, the integrity walk and the
-strict-document check): these tests fail first and pass only once implemented.
+Written before the implementation lands (tools/log_apply.py, the journal
+compaction, the integrity walk and the strict-document check): these tests
+fail first and pass only once implemented.
 """
 
 from __future__ import annotations

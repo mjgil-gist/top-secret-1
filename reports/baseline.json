@@ -1,10 +1,10 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 500,
-    "unverified": 0,
+    "total": 503,
+    "unverified": 3,
     "verified": 500,
-    "verified_ratio": 1.0
+    "verified_ratio": 0.994
   },
   "invariants": {
     "implemented": 95,
@@ -444,9 +444,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 54,
+    "covered": 57,
     "covered_ratio": 1.0,
-    "expected": 54,
+    "expected": 57,
     "uncovered": 0
   },
   "unknowns": {

@@ -499,3 +499,6 @@ T-T-052	transition	T-052	T-052: applying redo payload records keeps an undo hist
 T-T-053	transition	T-053	T-053: a quota cycle charges up to the limit, refuses and marks the exceeded flag, credits usage and recharges	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52993962104	https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066
 T-T-054	transition	T-054	T-054: the EFS record enforcement accepts a record ending exactly at the span and rejects trailing or short bytes	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52993962104	https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066
 T-T-055	transition	T-055	T-055: a chunk store deduplicates identical chunks to one record and keeps near-miss chunks separate	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52993962104	https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066
+T-T-056	transition	T-056	T-056: a replayed commit applies its redo payloads to the target in LSN order and a failing payload rolls the target back	unverified		
+T-T-057	transition	T-057	T-057: a journal compaction drops records below the retention USN and keeps accepting later records	unverified		
+T-T-058	transition	T-058	T-058: an integrity record walk accepts a clean record and rejects a tampered payload or a short record	unverified		

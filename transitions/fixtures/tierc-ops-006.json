@@ -1,0 +1,13 @@
+{
+  "note": "abstract Tier C depth 2 transition fixture: replay payload application with rollback, journal compaction and integrity record walk; exercised by tests/test_tier_c_ops6.py",
+  "transitions": [
+    "T-056",
+    "T-057",
+    "T-058"
+  ],
+  "tests": [
+    "test_tier_c_ops6.LogApplyWithPayloads",
+    "test_tier_c_ops6.JournalCompaction",
+    "test_tier_c_ops6.IntegrityPropagation"
+  ]
+}

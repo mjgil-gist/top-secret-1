@@ -341,6 +341,12 @@ def strict_findings(root: Path, metrics: dict) -> list[str]:
         findings.append(
             f"{claims['unverified']} claim(s) without red-then-green TDD evidence"
         )
+    try:
+        import tdd_index
+
+        findings.extend(tdd_index.check(root))
+    except Exception as exc:  # pragma: no cover - defensive
+        findings.append(f"tdd index check failed: {exc}")
     return findings
 
 

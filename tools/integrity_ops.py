@@ -62,6 +62,30 @@ def seal(header: bytes, payload: bytes) -> bytes:
     return bytes(out)
 
 
+def walk_record(record: bytes, payload: bytes) -> tuple[bool, bytes, list[str]]:
+    """Check a record whose header is followed by its per-chunk checksums.
+
+    Returns (ok, payload, findings). The record must be at least header plus
+    the declared checksum bytes.
+    """
+    findings: list[str] = []
+    if len(record) < 16:
+        return False, payload, ["record is shorter than the 16-byte header"]
+    checksum_type, checksum_size, chunk_size, stream_size = _fields(record)
+    if checksum_type != NONE:
+        chunks = (stream_size + chunk_size - 1) // chunk_size if chunk_size else 0
+        needed = 16 + chunks * checksum_size
+        if len(record) < needed:
+            findings.append(
+                f"record of {len(record)} bytes is shorter than header plus {chunks} "
+                f"checksum(s) ({needed} bytes)"
+            )
+    if not findings:
+        checksums = record[16:]
+        findings.extend(verify(record[:16], payload, checksums))
+    return (not findings), payload, findings
+
+
 def policy(header: bytes, payload: bytes, checksums: bytes) -> dict:
     """Return the acceptance verdict for a payload against its checksums."""
     findings = verify(header, payload, checksums)

@@ -88,6 +88,10 @@ class Journal:
             offset += RECORD_SIZE
         return journal
 
+    def compact(self, retention_usn: int) -> int:
+        """Drop records below retention_usn and return the number dropped."""
+        return self.truncate_below(retention_usn)
+
     def truncate_below(self, retention_usn: int) -> int:
         """Drop records with a USN below retention_usn; return the count dropped."""
         kept = [r for r in self._records if usn_of(r) >= retention_usn]
