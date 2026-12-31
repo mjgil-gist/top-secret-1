@@ -1206,6 +1206,38 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "FIXTURE-OPS-001",
+      "statement": "fixture-level operations over the pinned manifests: bitmap allocate/free of the whole volume, USN record append and lookup, log frame verification/replay report and quota charge-to-limit refusal",
+      "test_file": "tests/test_fixture_ops.py",
+      "tests": [
+        "test_fixture_ops.FixtureOperations.test_generate_reproduces_the_pinned_fixture_bytes",
+        "test_fixture_ops.FixtureOperations.test_bitmap_flow_allocates_and_frees_the_whole_volume",
+        "test_fixture_ops.FixtureOperations.test_usn_flow_appends_the_pinned_record_and_queries_it",
+        "test_fixture_ops.FixtureOperations.test_log_flow_reports_the_pinned_frame_checksum_state",
+        "test_fixture_ops.FixtureOperations.test_quota_flow_charges_up_to_the_limit_and_refuses_past_it",
+        "test_fixture_ops.FixtureOperations.test_flows_are_declared_for_every_pinned_fixture_family"
+      ],
+      "claims": [
+        "T-T-032",
+        "T-T-033",
+        "T-T-034",
+        "T-T-035"
+      ],
+      "red": {
+        "sha": "a563e4b",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52962543535",
+        "outcome": "failure",
+        "failed_tests": 6
+      },
+      "green": {
+        "sha": "5b4d79c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52965075270",
+        "outcome": "success"
+      }
     }
   ]
 }
