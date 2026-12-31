@@ -171,32 +171,32 @@ F-QUOTA_RECORD.quota_limit	field	QUOTA_RECORD.quota_limit	QUOTA_RECORD.quota_lim
 F-QUOTA_RECORD.quota_used	field	QUOTA_RECORD.quota_used	QUOTA_RECORD.quota_used declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 F-QUOTA_RECORD.flags	field	QUOTA_RECORD.flags	QUOTA_RECORD.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 F-QUOTA_RECORD.reserved	field	QUOTA_RECORD.reserved	QUOTA_RECORD.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
-F-SECURITY_DESCRIPTOR.revision	field	SECURITY_DESCRIPTOR.revision	SECURITY_DESCRIPTOR.revision declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.control	field	SECURITY_DESCRIPTOR.control	SECURITY_DESCRIPTOR.control declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.owner_offset	field	SECURITY_DESCRIPTOR.owner_offset	SECURITY_DESCRIPTOR.owner_offset declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.group_offset	field	SECURITY_DESCRIPTOR.group_offset	SECURITY_DESCRIPTOR.group_offset declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.sacl_offset	field	SECURITY_DESCRIPTOR.sacl_offset	SECURITY_DESCRIPTOR.sacl_offset declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.dacl_offset	field	SECURITY_DESCRIPTOR.dacl_offset	SECURITY_DESCRIPTOR.dacl_offset declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.reserved	field	SECURITY_DESCRIPTOR.reserved	SECURITY_DESCRIPTOR.reserved declared with provenance DOC	unverified		
-F-SECURITY_DESCRIPTOR.sds_id	field	SECURITY_DESCRIPTOR.sds_id	SECURITY_DESCRIPTOR.sds_id declared with provenance DOC	unverified		
-F-TXF_TRANSACTION.version	field	TXF_TRANSACTION.version	TXF_TRANSACTION.version declared with provenance DOC	unverified		
-F-TXF_TRANSACTION.tx_state	field	TXF_TRANSACTION.tx_state	TXF_TRANSACTION.tx_state declared with provenance DOC	unverified		
-F-TXF_TRANSACTION.tx_id	field	TXF_TRANSACTION.tx_id	TXF_TRANSACTION.tx_id declared with provenance DOC	unverified		
-F-TXF_TRANSACTION.isolation_level	field	TXF_TRANSACTION.isolation_level	TXF_TRANSACTION.isolation_level declared with provenance DOC	unverified		
-F-TXF_TRANSACTION.log_frame_lsn	field	TXF_TRANSACTION.log_frame_lsn	TXF_TRANSACTION.log_frame_lsn declared with provenance DOC	unverified		
-F-EFS_HEADER.efs_marker	field	EFS_HEADER.efs_marker	EFS_HEADER.efs_marker declared with provenance DOC	unverified		
-F-EFS_HEADER.version	field	EFS_HEADER.version	EFS_HEADER.version declared with provenance DOC	unverified		
-F-EFS_HEADER.key_size_bits	field	EFS_HEADER.key_size_bits	EFS_HEADER.key_size_bits declared with provenance DOC	unverified		
-F-EFS_HEADER.cipher_suite	field	EFS_HEADER.cipher_suite	EFS_HEADER.cipher_suite declared with provenance DOC	unverified		
-F-EFS_HEADER.data_length	field	EFS_HEADER.data_length	EFS_HEADER.data_length declared with provenance DOC	unverified		
-F-INTEGRITY_STREAM.checksum_type	field	INTEGRITY_STREAM.checksum_type	INTEGRITY_STREAM.checksum_type declared with provenance DOC	unverified		
-F-INTEGRITY_STREAM.checksum_size	field	INTEGRITY_STREAM.checksum_size	INTEGRITY_STREAM.checksum_size declared with provenance DOC	unverified		
-F-INTEGRITY_STREAM.chunk_size	field	INTEGRITY_STREAM.chunk_size	INTEGRITY_STREAM.chunk_size declared with provenance DOC	unverified		
-F-INTEGRITY_STREAM.stream_size	field	INTEGRITY_STREAM.stream_size	INTEGRITY_STREAM.stream_size declared with provenance DOC	unverified		
-F-DEDUP_CHUNK_RECORD.chunk_offset	field	DEDUP_CHUNK_RECORD.chunk_offset	DEDUP_CHUNK_RECORD.chunk_offset declared with provenance DOC	unverified		
-F-DEDUP_CHUNK_RECORD.chunk_length	field	DEDUP_CHUNK_RECORD.chunk_length	DEDUP_CHUNK_RECORD.chunk_length declared with provenance DOC	unverified		
-F-DEDUP_CHUNK_RECORD.hash_algorithm	field	DEDUP_CHUNK_RECORD.hash_algorithm	DEDUP_CHUNK_RECORD.hash_algorithm declared with provenance DOC	unverified		
-F-DEDUP_CHUNK_RECORD.hash_prefix	field	DEDUP_CHUNK_RECORD.hash_prefix	DEDUP_CHUNK_RECORD.hash_prefix declared with provenance DOC	unverified		
+F-SECURITY_DESCRIPTOR.revision	field	SECURITY_DESCRIPTOR.revision	SECURITY_DESCRIPTOR.revision declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.control	field	SECURITY_DESCRIPTOR.control	SECURITY_DESCRIPTOR.control declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.owner_offset	field	SECURITY_DESCRIPTOR.owner_offset	SECURITY_DESCRIPTOR.owner_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.group_offset	field	SECURITY_DESCRIPTOR.group_offset	SECURITY_DESCRIPTOR.group_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.sacl_offset	field	SECURITY_DESCRIPTOR.sacl_offset	SECURITY_DESCRIPTOR.sacl_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.dacl_offset	field	SECURITY_DESCRIPTOR.dacl_offset	SECURITY_DESCRIPTOR.dacl_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.reserved	field	SECURITY_DESCRIPTOR.reserved	SECURITY_DESCRIPTOR.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-SECURITY_DESCRIPTOR.sds_id	field	SECURITY_DESCRIPTOR.sds_id	SECURITY_DESCRIPTOR.sds_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-TXF_TRANSACTION.version	field	TXF_TRANSACTION.version	TXF_TRANSACTION.version declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-TXF_TRANSACTION.tx_state	field	TXF_TRANSACTION.tx_state	TXF_TRANSACTION.tx_state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-TXF_TRANSACTION.tx_id	field	TXF_TRANSACTION.tx_id	TXF_TRANSACTION.tx_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-TXF_TRANSACTION.isolation_level	field	TXF_TRANSACTION.isolation_level	TXF_TRANSACTION.isolation_level declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-TXF_TRANSACTION.log_frame_lsn	field	TXF_TRANSACTION.log_frame_lsn	TXF_TRANSACTION.log_frame_lsn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-EFS_HEADER.efs_marker	field	EFS_HEADER.efs_marker	EFS_HEADER.efs_marker declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-EFS_HEADER.version	field	EFS_HEADER.version	EFS_HEADER.version declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-EFS_HEADER.key_size_bits	field	EFS_HEADER.key_size_bits	EFS_HEADER.key_size_bits declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-EFS_HEADER.cipher_suite	field	EFS_HEADER.cipher_suite	EFS_HEADER.cipher_suite declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-EFS_HEADER.data_length	field	EFS_HEADER.data_length	EFS_HEADER.data_length declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-INTEGRITY_STREAM.checksum_type	field	INTEGRITY_STREAM.checksum_type	INTEGRITY_STREAM.checksum_type declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-INTEGRITY_STREAM.checksum_size	field	INTEGRITY_STREAM.checksum_size	INTEGRITY_STREAM.checksum_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-INTEGRITY_STREAM.chunk_size	field	INTEGRITY_STREAM.chunk_size	INTEGRITY_STREAM.chunk_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-INTEGRITY_STREAM.stream_size	field	INTEGRITY_STREAM.stream_size	INTEGRITY_STREAM.stream_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-DEDUP_CHUNK_RECORD.chunk_offset	field	DEDUP_CHUNK_RECORD.chunk_offset	DEDUP_CHUNK_RECORD.chunk_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-DEDUP_CHUNK_RECORD.chunk_length	field	DEDUP_CHUNK_RECORD.chunk_length	DEDUP_CHUNK_RECORD.chunk_length declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-DEDUP_CHUNK_RECORD.hash_algorithm	field	DEDUP_CHUNK_RECORD.hash_algorithm	DEDUP_CHUNK_RECORD.hash_algorithm declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-DEDUP_CHUNK_RECORD.hash_prefix	field	DEDUP_CHUNK_RECORD.hash_prefix	DEDUP_CHUNK_RECORD.hash_prefix declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -326,21 +326,21 @@ V-REPARSE_POINT.reparse_tag=2147483659	enum	REPARSE_POINT.reparse_tag=2147483659
 V-QUOTA_RECORD.flags=0	enum	QUOTA_RECORD.flags=0	QUOTA_RECORD.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 V-QUOTA_RECORD.flags=1	enum	QUOTA_RECORD.flags=1	QUOTA_RECORD.flags=1 means quota window enabled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 V-QUOTA_RECORD.flags=2	enum	QUOTA_RECORD.flags=2	QUOTA_RECORD.flags=2 means quota limit exceeded	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
-V-SECURITY_DESCRIPTOR.control=0	enum	SECURITY_DESCRIPTOR.control=0	SECURITY_DESCRIPTOR.control=0 means no control flags set	unverified		
-V-SECURITY_DESCRIPTOR.control=1	enum	SECURITY_DESCRIPTOR.control=1	SECURITY_DESCRIPTOR.control=1 means self-relative descriptor	unverified		
-V-SECURITY_DESCRIPTOR.control=2	enum	SECURITY_DESCRIPTOR.control=2	SECURITY_DESCRIPTOR.control=2 means default owner assigned	unverified		
-V-TXF_TRANSACTION.tx_state=0	enum	TXF_TRANSACTION.tx_state=0	TXF_TRANSACTION.tx_state=0 means active	unverified		
-V-TXF_TRANSACTION.tx_state=1	enum	TXF_TRANSACTION.tx_state=1	TXF_TRANSACTION.tx_state=1 means committed	unverified		
-V-TXF_TRANSACTION.tx_state=2	enum	TXF_TRANSACTION.tx_state=2	TXF_TRANSACTION.tx_state=2 means rolled back	unverified		
-V-TXF_TRANSACTION.isolation_level=0	enum	TXF_TRANSACTION.isolation_level=0	TXF_TRANSACTION.isolation_level=0 means serializable	unverified		
-V-TXF_TRANSACTION.isolation_level=1	enum	TXF_TRANSACTION.isolation_level=1	TXF_TRANSACTION.isolation_level=1 means read committed	unverified		
-V-EFS_HEADER.cipher_suite=0	enum	EFS_HEADER.cipher_suite=0	EFS_HEADER.cipher_suite=0 means AES-256	unverified		
-V-EFS_HEADER.cipher_suite=1	enum	EFS_HEADER.cipher_suite=1	EFS_HEADER.cipher_suite=1 means AES-128	unverified		
-V-INTEGRITY_STREAM.checksum_type=0	enum	INTEGRITY_STREAM.checksum_type=0	INTEGRITY_STREAM.checksum_type=0 means no checksum	unverified		
-V-INTEGRITY_STREAM.checksum_type=1	enum	INTEGRITY_STREAM.checksum_type=1	INTEGRITY_STREAM.checksum_type=1 means CRC-32C	unverified		
-V-INTEGRITY_STREAM.checksum_type=2	enum	INTEGRITY_STREAM.checksum_type=2	INTEGRITY_STREAM.checksum_type=2 means SHA-256	unverified		
-V-DEDUP_CHUNK_RECORD.hash_algorithm=0	enum	DEDUP_CHUNK_RECORD.hash_algorithm=0	DEDUP_CHUNK_RECORD.hash_algorithm=0 means SHA-256	unverified		
-V-DEDUP_CHUNK_RECORD.hash_algorithm=1	enum	DEDUP_CHUNK_RECORD.hash_algorithm=1	DEDUP_CHUNK_RECORD.hash_algorithm=1 means SHA-1	unverified		
+V-SECURITY_DESCRIPTOR.control=0	enum	SECURITY_DESCRIPTOR.control=0	SECURITY_DESCRIPTOR.control=0 means no control flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-SECURITY_DESCRIPTOR.control=1	enum	SECURITY_DESCRIPTOR.control=1	SECURITY_DESCRIPTOR.control=1 means self-relative descriptor	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-SECURITY_DESCRIPTOR.control=2	enum	SECURITY_DESCRIPTOR.control=2	SECURITY_DESCRIPTOR.control=2 means default owner assigned	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-TXF_TRANSACTION.tx_state=0	enum	TXF_TRANSACTION.tx_state=0	TXF_TRANSACTION.tx_state=0 means active	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-TXF_TRANSACTION.tx_state=1	enum	TXF_TRANSACTION.tx_state=1	TXF_TRANSACTION.tx_state=1 means committed	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-TXF_TRANSACTION.tx_state=2	enum	TXF_TRANSACTION.tx_state=2	TXF_TRANSACTION.tx_state=2 means rolled back	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-TXF_TRANSACTION.isolation_level=0	enum	TXF_TRANSACTION.isolation_level=0	TXF_TRANSACTION.isolation_level=0 means serializable	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-TXF_TRANSACTION.isolation_level=1	enum	TXF_TRANSACTION.isolation_level=1	TXF_TRANSACTION.isolation_level=1 means read committed	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-EFS_HEADER.cipher_suite=0	enum	EFS_HEADER.cipher_suite=0	EFS_HEADER.cipher_suite=0 means AES-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-EFS_HEADER.cipher_suite=1	enum	EFS_HEADER.cipher_suite=1	EFS_HEADER.cipher_suite=1 means AES-128	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-INTEGRITY_STREAM.checksum_type=0	enum	INTEGRITY_STREAM.checksum_type=0	INTEGRITY_STREAM.checksum_type=0 means no checksum	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-INTEGRITY_STREAM.checksum_type=1	enum	INTEGRITY_STREAM.checksum_type=1	INTEGRITY_STREAM.checksum_type=1 means CRC-32C	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-INTEGRITY_STREAM.checksum_type=2	enum	INTEGRITY_STREAM.checksum_type=2	INTEGRITY_STREAM.checksum_type=2 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-DEDUP_CHUNK_RECORD.hash_algorithm=0	enum	DEDUP_CHUNK_RECORD.hash_algorithm=0	DEDUP_CHUNK_RECORD.hash_algorithm=0 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-DEDUP_CHUNK_RECORD.hash_algorithm=1	enum	DEDUP_CHUNK_RECORD.hash_algorithm=1	DEDUP_CHUNK_RECORD.hash_algorithm=1 means SHA-1	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -425,17 +425,17 @@ I-INV-RPR-001	invariant	INV-RPR-001	INV-RPR-001: reparse tag belongs to the enum
 I-INV-RPR-002	invariant	INV-RPR-002	INV-RPR-002: reparse data length is non-zero and reserved is zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 I-INV-QTA-001	invariant	INV-QTA-001	INV-QTA-001: quota flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
 I-INV-QTA-002	invariant	INV-QTA-002	INV-QTA-002: quota used does not exceed quota limit and reserved is zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211	https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241
-I-INV-SEC-001	invariant	INV-SEC-001	INV-SEC-001: security descriptor revision is 1	unverified		
-I-INV-SEC-002	invariant	INV-SEC-002	INV-SEC-002: security descriptor control flags belong to the enumerated value set	unverified		
-I-INV-SEC-003	invariant	INV-SEC-003	INV-SEC-003: security descriptor reserved bytes are zero-filled	unverified		
-I-INV-TXF-001	invariant	INV-TXF-001	INV-TXF-001: transaction state belongs to the enumerated value set	unverified		
-I-INV-TXF-002	invariant	INV-TXF-002	INV-TXF-002: transaction id is non-zero and the isolation level is enumerated	unverified		
-I-INV-EFS-001	invariant	INV-EFS-001	INV-EFS-001: EFS metadata boundary marker matches the fixed signature	unverified		
-I-INV-EFS-002	invariant	INV-EFS-002	INV-EFS-002: EFS cipher suite is enumerated and the key size is non-zero	unverified		
-I-INV-INT-001	invariant	INV-INT-001	INV-INT-001: integrity checksum type belongs to the enumerated value set	unverified		
-I-INV-INT-002	invariant	INV-INT-002	INV-INT-002: integrity chunk size is a power of two and the checksum size is non-zero	unverified		
-I-INV-DED-001	invariant	INV-DED-001	INV-DED-001: dedup hash algorithm belongs to the enumerated value set	unverified		
-I-INV-DED-002	invariant	INV-DED-002	INV-DED-002: dedup chunk length is non-zero	unverified		
+I-INV-SEC-001	invariant	INV-SEC-001	INV-SEC-001: security descriptor revision is 1	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-SEC-002	invariant	INV-SEC-002	INV-SEC-002: security descriptor control flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-SEC-003	invariant	INV-SEC-003	INV-SEC-003: security descriptor reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-TXF-001	invariant	INV-TXF-001	INV-TXF-001: transaction state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-TXF-002	invariant	INV-TXF-002	INV-TXF-002: transaction id is non-zero and the isolation level is enumerated	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-EFS-001	invariant	INV-EFS-001	INV-EFS-001: EFS metadata boundary marker matches the fixed signature	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-EFS-002	invariant	INV-EFS-002	INV-EFS-002: EFS cipher suite is enumerated and the key size is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-INT-001	invariant	INV-INT-001	INV-INT-001: integrity checksum type belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-INT-002	invariant	INV-INT-002	INV-INT-002: integrity chunk size is a power of two and the checksum size is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-DED-001	invariant	INV-DED-001	INV-DED-001: dedup hash algorithm belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+I-INV-DED-002	invariant	INV-DED-002	INV-DED-002: dedup chunk length is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

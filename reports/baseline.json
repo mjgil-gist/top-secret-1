@@ -2,9 +2,9 @@
   "claims": {
     "rejected": 0,
     "total": 453,
-    "unverified": 228,
-    "verified": 225,
-    "verified_ratio": 0.4967
+    "unverified": 176,
+    "verified": 277,
+    "verified_ratio": 0.6115
   },
   "invariants": {
     "implemented": 95,
@@ -216,11 +216,11 @@
       },
       {
         "claims_total": 8,
-        "claims_verified": 0,
+        "claims_verified": 8,
         "id": "c-secure-metadata",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "secure metadata"
       },
@@ -246,41 +246,41 @@
       },
       {
         "claims_total": 5,
-        "claims_verified": 0,
+        "claims_verified": 5,
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "transactional file system records"
       },
       {
         "claims_total": 5,
-        "claims_verified": 0,
+        "claims_verified": 5,
         "id": "c-efs-boundary",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "encrypted file system metadata boundary"
       },
       {
         "claims_total": 4,
-        "claims_verified": 0,
+        "claims_verified": 4,
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "integrity streams"
       },
       {
         "claims_total": 4,
-        "claims_verified": 0,
+        "claims_verified": 4,
         "id": "c-dedup",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "deduplication chunk records"
       },
@@ -310,9 +310,9 @@
         "total": 7
       },
       "C": {
-        "covered": 3,
+        "covered": 8,
         "missing": 0,
-        "partial": 7,
+        "partial": 2,
         "total": 10
       }
     }
