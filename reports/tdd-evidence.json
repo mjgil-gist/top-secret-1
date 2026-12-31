@@ -432,6 +432,44 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52884703620",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-B-OPS-003",
+      "statement": "Tier B transitions: compression unit alignment rules and unit mapping, log replay ordering with duplicate rejection and restart point, torn-sector fixup rejection",
+      "test_file": "tests/test_tier_b_ops3.py",
+      "tests": [
+        "test_tier_b_ops3.CompressionUnitRules.test_unit_size_is_cluster_size_shifted_by_the_compression_unit",
+        "test_tier_b_ops3.CompressionUnitRules.test_validate_accepts_runs_aligned_to_the_compression_unit",
+        "test_tier_b_ops3.CompressionUnitRules.test_validate_rejects_a_dense_run_not_aligned_to_the_unit",
+        "test_tier_b_ops3.CompressionUnitRules.test_validate_rejects_a_sparse_run_not_aligned_to_the_unit",
+        "test_tier_b_ops3.CompressionUnitRules.test_map_units_expands_runs_to_unit_granularity",
+        "test_tier_b_ops3.CompressionUnitRules.test_map_units_rejects_an_unaligned_run",
+        "test_tier_b_ops3.LogReplayRules.test_replay_orders_frames_by_log_sequence_number",
+        "test_tier_b_ops3.LogReplayRules.test_replay_rejects_a_duplicate_log_sequence_number",
+        "test_tier_b_ops3.LogReplayRules.test_restart_point_is_the_last_checkpoint_marker",
+        "test_tier_b_ops3.LogReplayRules.test_restart_point_is_zero_without_a_checkpoint_marker",
+        "test_tier_b_ops3.LogReplayRules.test_frames_since_a_checkpoint_returns_later_frames_only",
+        "test_tier_b_ops3.LogReplayRules.test_a_frame_shorter_than_the_header_is_rejected",
+        "test_tier_b_ops3.TornSectorRejection.test_torn_sector_tail_is_rejected_by_fixup"
+      ],
+      "claims": [
+        "T-T-012",
+        "T-T-013",
+        "T-T-014"
+      ],
+      "red": {
+        "sha": "b773586",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194",
+        "outcome": "failure",
+        "failed_tests": 13
+      },
+      "green": {
+        "sha": "63f9238",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098",
+        "outcome": "success"
+      }
     }
   ]
 }
