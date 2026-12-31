@@ -145,11 +145,11 @@ F-MFT_META_LAYOUT.meta_index	field	MFT_META_LAYOUT.meta_index	MFT_META_LAYOUT.me
 F-MFT_META_LAYOUT.record_size	field	MFT_META_LAYOUT.record_size	MFT_META_LAYOUT.record_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 F-MFT_META_LAYOUT.cluster_size	field	MFT_META_LAYOUT.cluster_size	MFT_META_LAYOUT.cluster_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 F-MFT_META_LAYOUT.flags	field	MFT_META_LAYOUT.flags	MFT_META_LAYOUT.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
-F-INDEX_ROOT.attr_type	field	INDEX_ROOT.attr_type	INDEX_ROOT.attr_type declared with provenance DOC	unverified		
-F-INDEX_ROOT.collation_rule	field	INDEX_ROOT.collation_rule	INDEX_ROOT.collation_rule declared with provenance DOC	unverified		
-F-INDEX_ROOT.index_entry_size	field	INDEX_ROOT.index_entry_size	INDEX_ROOT.index_entry_size declared with provenance DOC	unverified		
-F-INDEX_ROOT.clusters_per_index_record	field	INDEX_ROOT.clusters_per_index_record	INDEX_ROOT.clusters_per_index_record declared with provenance DOC	unverified		
-F-INDEX_ROOT.reserved	field	INDEX_ROOT.reserved	INDEX_ROOT.reserved declared with provenance DOC	unverified		
+F-INDEX_ROOT.attr_type	field	INDEX_ROOT.attr_type	INDEX_ROOT.attr_type declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+F-INDEX_ROOT.collation_rule	field	INDEX_ROOT.collation_rule	INDEX_ROOT.collation_rule declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+F-INDEX_ROOT.index_entry_size	field	INDEX_ROOT.index_entry_size	INDEX_ROOT.index_entry_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+F-INDEX_ROOT.clusters_per_index_record	field	INDEX_ROOT.clusters_per_index_record	INDEX_ROOT.clusters_per_index_record declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+F-INDEX_ROOT.reserved	field	INDEX_ROOT.reserved	INDEX_ROOT.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -264,9 +264,9 @@ V-MFT_META_LAYOUT.meta_index=14	enum	MFT_META_LAYOUT.meta_index=14	MFT_META_LAYO
 V-MFT_META_LAYOUT.flags=0	enum	MFT_META_LAYOUT.flags=0	MFT_META_LAYOUT.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 V-MFT_META_LAYOUT.flags=1	enum	MFT_META_LAYOUT.flags=1	MFT_META_LAYOUT.flags=1 means metafile is mirrored	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 V-MFT_META_LAYOUT.flags=2	enum	MFT_META_LAYOUT.flags=2	MFT_META_LAYOUT.flags=2 means metafile is contiguous	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
-V-INDEX_ROOT.collation_rule=1	enum	INDEX_ROOT.collation_rule=1	INDEX_ROOT.collation_rule=1 means binary collation	unverified		
-V-INDEX_ROOT.collation_rule=2	enum	INDEX_ROOT.collation_rule=2	INDEX_ROOT.collation_rule=2 means file name collation	unverified		
-V-INDEX_ROOT.collation_rule=3	enum	INDEX_ROOT.collation_rule=3	INDEX_ROOT.collation_rule=3 means unicode string collation	unverified		
+V-INDEX_ROOT.collation_rule=1	enum	INDEX_ROOT.collation_rule=1	INDEX_ROOT.collation_rule=1 means binary collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+V-INDEX_ROOT.collation_rule=2	enum	INDEX_ROOT.collation_rule=2	INDEX_ROOT.collation_rule=2 means file name collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+V-INDEX_ROOT.collation_rule=3	enum	INDEX_ROOT.collation_rule=3	INDEX_ROOT.collation_rule=3 means unicode string collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -340,10 +340,10 @@ I-INV-VOL-007	invariant	INV-VOL-007	INV-VOL-007: bitmap cluster count is non-zer
 I-INV-MFT-011	invariant	INV-MFT-011	INV-MFT-011: metafile index belongs to the enumerated metafile set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 I-INV-MFT-012	invariant	INV-MFT-012	INV-MFT-012: metafile record and cluster sizes are power-of-two and 8-byte aligned	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
 I-INV-MFT-013	invariant	INV-MFT-013	INV-MFT-013: metafile flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493	https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867
-I-INV-IDX-010	invariant	INV-IDX-010	INV-IDX-010: index root attr_type belongs to the attribute type value set	unverified		
-I-INV-IDX-011	invariant	INV-IDX-011	INV-IDX-011: index entry size is a power of two of at least the index entry width	unverified		
-I-INV-IDX-012	invariant	INV-IDX-012	INV-IDX-012: collation rule belongs to the enumerated value set	unverified		
-I-INV-IDX-013	invariant	INV-IDX-013	INV-IDX-013: clusters per index record is non-zero and reserved bytes are zero-filled	unverified		
+I-INV-IDX-010	invariant	INV-IDX-010	INV-IDX-010: index root attr_type belongs to the attribute type value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+I-INV-IDX-011	invariant	INV-IDX-011	INV-IDX-011: index entry size is a power of two of at least the index entry width	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+I-INV-IDX-012	invariant	INV-IDX-012	INV-IDX-012: collation rule belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+I-INV-IDX-013	invariant	INV-IDX-013	INV-IDX-013: clusters per index record is non-zero and reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		
@@ -359,4 +359,4 @@ T-T-013	transition	T-013	T-013: log frames replay in strictly increasing LSN ord
 T-T-014	transition	T-014	T-014: a record with a torn sector tail fails the update sequence check and is not replayed	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194	https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098
 T-T-015	transition	T-015	T-015: a rename replaces the file name in the name attribute and updates the name length	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52889213984	https://github.com/mjgil-gist/top-secret-1/actions/runs/52890502141
 T-T-016	transition	T-016	T-016: replay stops before the first frame whose checksum does not match and drops every later frame	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52889213984	https://github.com/mjgil-gist/top-secret-1/actions/runs/52890502141
-T-T-017	transition	T-017	T-017: an attribute record inserts into the MFT attribute area eight-byte aligned, growing used_size inside the allocation	unverified		
+T-T-017	transition	T-017	T-017: an attribute record inserts into the MFT attribute area eight-byte aligned, growing used_size inside the allocation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
