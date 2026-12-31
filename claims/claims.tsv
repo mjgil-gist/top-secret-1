@@ -1,80 +1,80 @@
 claim_id	kind	ref	statement	status	red_run	green_run
-F-HEADER.entry	field	HEADER.entry	HEADER.entry declared with provenance DOC	unverified		
-F-HEADER.marker	field	HEADER.marker	HEADER.marker declared with provenance DOC	unverified		
-F-HEADER.unit_size	field	HEADER.unit_size	HEADER.unit_size declared with provenance DOC	unverified		
-F-HEADER.group_size	field	HEADER.group_size	HEADER.group_size declared with provenance DOC	unverified		
-F-HEADER.volume_serial	field	HEADER.volume_serial	HEADER.volume_serial declared with provenance DOC	unverified		
-F-HEADER.journal_lcn	field	HEADER.journal_lcn	HEADER.journal_lcn declared with provenance DOC	unverified		
-F-HEADER.feature_bits	field	HEADER.feature_bits	HEADER.feature_bits declared with provenance DOC	unverified		
-F-HEADER.flags	field	HEADER.flags	HEADER.flags declared with provenance DOC	unverified		
-F-HEADER.header_checksum	field	HEADER.header_checksum	HEADER.header_checksum declared with provenance DOC	unverified		
-F-HEADER.pad_checksum	field	HEADER.pad_checksum	HEADER.pad_checksum declared with provenance DOC	unverified		
-F-HEADER.total_units	field	HEADER.total_units	HEADER.total_units declared with provenance DOC	unverified		
-F-HEADER.index_lcn	field	HEADER.index_lcn	HEADER.index_lcn declared with provenance DOC	unverified		
-F-HEADER.mirror_lcn	field	HEADER.mirror_lcn	HEADER.mirror_lcn declared with provenance DOC	unverified		
-F-HEADER.record_code	field	HEADER.record_code	HEADER.record_code declared with provenance DOC	unverified		
-F-HEADER.pad_block	field	HEADER.pad_block	HEADER.pad_block declared with provenance DOC	unverified		
-F-HEADER.block_code	field	HEADER.block_code	HEADER.block_code declared with provenance DOC	unverified		
-F-HEADER.pad_identity	field	HEADER.pad_identity	HEADER.pad_identity declared with provenance DOC	unverified		
-F-HEADER.identity	field	HEADER.identity	HEADER.identity declared with provenance DOC	unverified		
-F-HEADER.reserved_tail	field	HEADER.reserved_tail	HEADER.reserved_tail declared with provenance DOC	unverified		
-F-IDX_ENTRY.lcn_start	field	IDX_ENTRY.lcn_start	IDX_ENTRY.lcn_start declared with provenance DOC	unverified		
-F-IDX_ENTRY.length_units	field	IDX_ENTRY.length_units	IDX_ENTRY.length_units declared with provenance DOC	unverified		
-F-IDX_ENTRY.flags	field	IDX_ENTRY.flags	IDX_ENTRY.flags declared with provenance DOC	unverified		
-F-IDX_ENTRY.run_offset	field	IDX_ENTRY.run_offset	IDX_ENTRY.run_offset declared with provenance INF	unverified		
-F-IDX_ENTRY.reserved	field	IDX_ENTRY.reserved	IDX_ENTRY.reserved declared with provenance DOC	unverified		
-F-IDX_ENTRY.identity	field	IDX_ENTRY.identity	IDX_ENTRY.identity declared with provenance DOC	unverified		
-F-RUN_ENTRY.run_kind	field	RUN_ENTRY.run_kind	RUN_ENTRY.run_kind declared with provenance DOC	unverified		
-F-RUN_ENTRY.run_length	field	RUN_ENTRY.run_length	RUN_ENTRY.run_length declared with provenance DOC	unverified		
-F-RUN_ENTRY.pad	field	RUN_ENTRY.pad	RUN_ENTRY.pad declared with provenance DOC	unverified		
-F-RUN_ENTRY.data_lcn	field	RUN_ENTRY.data_lcn	RUN_ENTRY.data_lcn declared with provenance DOC	unverified		
-F-RUN_ENTRY.state	field	RUN_ENTRY.state	RUN_ENTRY.state declared with provenance DOC	unverified		
-F-RUN_ENTRY.cluster_count	field	RUN_ENTRY.cluster_count	RUN_ENTRY.cluster_count declared with provenance INF	unverified		
-F-RUN_ENTRY.checksum	field	RUN_ENTRY.checksum	RUN_ENTRY.checksum declared with provenance DOC	unverified		
-F-RECORD.record_type	field	RECORD.record_type	RECORD.record_type declared with provenance DOC	unverified		
-F-RECORD.flags	field	RECORD.flags	RECORD.flags declared with provenance DOC	unverified		
-F-RECORD.attr_offset	field	RECORD.attr_offset	RECORD.attr_offset declared with provenance DOC	unverified		
-F-RECORD.sequence	field	RECORD.sequence	RECORD.sequence declared with provenance DOC	unverified		
-F-RECORD.timestamp	field	RECORD.timestamp	RECORD.timestamp declared with provenance DOC	unverified		
-F-RECORD.reserved	field	RECORD.reserved	RECORD.reserved declared with provenance DOC	unverified		
-F-RECORD.payload_size	field	RECORD.payload_size	RECORD.payload_size declared with provenance DOC	unverified		
-F-RECORD.payload_checksum	field	RECORD.payload_checksum	RECORD.payload_checksum declared with provenance DOC	unverified		
-F-RECORD.owner_ref	field	RECORD.owner_ref	RECORD.owner_ref declared with provenance INF	unverified		
-F-RECORD.state	field	RECORD.state	RECORD.state declared with provenance DOC	unverified		
-F-RECORD.pad	field	RECORD.pad	RECORD.pad declared with provenance DOC	unverified		
-F-VOLUME_INFO.signature	field	VOLUME_INFO.signature	VOLUME_INFO.signature declared with provenance DOC	unverified		
-F-VOLUME_INFO.sector_size	field	VOLUME_INFO.sector_size	VOLUME_INFO.sector_size declared with provenance DOC	unverified		
-F-VOLUME_INFO.sectors_per_unit	field	VOLUME_INFO.sectors_per_unit	VOLUME_INFO.sectors_per_unit declared with provenance DOC	unverified		
-F-VOLUME_INFO.flags	field	VOLUME_INFO.flags	VOLUME_INFO.flags declared with provenance DOC	unverified		
-F-VOLUME_INFO.unit_count	field	VOLUME_INFO.unit_count	VOLUME_INFO.unit_count declared with provenance DOC	unverified		
-F-VOLUME_INFO.record_offset	field	VOLUME_INFO.record_offset	VOLUME_INFO.record_offset declared with provenance DOC	unverified		
-F-VOLUME_INFO.state	field	VOLUME_INFO.state	VOLUME_INFO.state declared with provenance DOC	unverified		
-F-VOLUME_INFO.reserved	field	VOLUME_INFO.reserved	VOLUME_INFO.reserved declared with provenance DOC	unverified		
-F-MFT_ENTRY.record_id	field	MFT_ENTRY.record_id	MFT_ENTRY.record_id declared with provenance DOC	unverified		
-F-MFT_ENTRY.flags	field	MFT_ENTRY.flags	MFT_ENTRY.flags declared with provenance DOC	unverified		
-F-MFT_ENTRY.owner_ref	field	MFT_ENTRY.owner_ref	MFT_ENTRY.owner_ref declared with provenance DOC	unverified		
-F-MFT_ENTRY.base_record	field	MFT_ENTRY.base_record	MFT_ENTRY.base_record declared with provenance DOC	unverified		
-F-MFT_ENTRY.sequence	field	MFT_ENTRY.sequence	MFT_ENTRY.sequence declared with provenance DOC	unverified		
-F-MFT_ENTRY.link_count	field	MFT_ENTRY.link_count	MFT_ENTRY.link_count declared with provenance DOC	unverified		
-F-MFT_ENTRY.attr_list_offset	field	MFT_ENTRY.attr_list_offset	MFT_ENTRY.attr_list_offset declared with provenance DOC	unverified		
-F-MFT_ENTRY.state	field	MFT_ENTRY.state	MFT_ENTRY.state declared with provenance DOC	unverified		
-F-MFT_ENTRY.used_size	field	MFT_ENTRY.used_size	MFT_ENTRY.used_size declared with provenance DOC	unverified		
-F-MFT_ENTRY.reserved	field	MFT_ENTRY.reserved	MFT_ENTRY.reserved declared with provenance DOC	unverified		
-F-LOG_FRAME.lsn	field	LOG_FRAME.lsn	LOG_FRAME.lsn declared with provenance DOC	unverified		
-F-LOG_FRAME.frame_kind	field	LOG_FRAME.frame_kind	LOG_FRAME.frame_kind declared with provenance DOC	unverified		
-F-LOG_FRAME.payload_len	field	LOG_FRAME.payload_len	LOG_FRAME.payload_len declared with provenance DOC	unverified		
-F-LOG_FRAME.crc	field	LOG_FRAME.crc	LOG_FRAME.crc declared with provenance DOC	unverified		
-F-LOG_FRAME.flags	field	LOG_FRAME.flags	LOG_FRAME.flags declared with provenance DOC	unverified		
-F-LOG_FRAME.reserved	field	LOG_FRAME.reserved	LOG_FRAME.reserved declared with provenance DOC	unverified		
-F-SYS_INFO.signature	field	SYS_INFO.signature	SYS_INFO.signature declared with provenance DOC	unverified		
-F-SYS_INFO.version_major	field	SYS_INFO.version_major	SYS_INFO.version_major declared with provenance DOC	unverified		
-F-SYS_INFO.version_minor	field	SYS_INFO.version_minor	SYS_INFO.version_minor declared with provenance DOC	unverified		
-F-SYS_INFO.built_at	field	SYS_INFO.built_at	SYS_INFO.built_at declared with provenance DOC	unverified		
-F-SYS_INFO.boot_mode	field	SYS_INFO.boot_mode	SYS_INFO.boot_mode declared with provenance DOC	unverified		
-F-SYS_INFO.state	field	SYS_INFO.state	SYS_INFO.state declared with provenance DOC	unverified		
-F-SYS_INFO.unit_count	field	SYS_INFO.unit_count	SYS_INFO.unit_count declared with provenance DOC	unverified		
-F-SYS_INFO.record_count	field	SYS_INFO.record_count	SYS_INFO.record_count declared with provenance DOC	unverified		
-F-SYS_INFO.reserved	field	SYS_INFO.reserved	SYS_INFO.reserved declared with provenance DOC	unverified		
+F-HEADER.entry	field	HEADER.entry	HEADER.entry declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.marker	field	HEADER.marker	HEADER.marker declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.unit_size	field	HEADER.unit_size	HEADER.unit_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.group_size	field	HEADER.group_size	HEADER.group_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.volume_serial	field	HEADER.volume_serial	HEADER.volume_serial declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.journal_lcn	field	HEADER.journal_lcn	HEADER.journal_lcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.feature_bits	field	HEADER.feature_bits	HEADER.feature_bits declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.flags	field	HEADER.flags	HEADER.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.header_checksum	field	HEADER.header_checksum	HEADER.header_checksum declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.pad_checksum	field	HEADER.pad_checksum	HEADER.pad_checksum declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.total_units	field	HEADER.total_units	HEADER.total_units declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.index_lcn	field	HEADER.index_lcn	HEADER.index_lcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.mirror_lcn	field	HEADER.mirror_lcn	HEADER.mirror_lcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.record_code	field	HEADER.record_code	HEADER.record_code declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.pad_block	field	HEADER.pad_block	HEADER.pad_block declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.block_code	field	HEADER.block_code	HEADER.block_code declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.pad_identity	field	HEADER.pad_identity	HEADER.pad_identity declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.identity	field	HEADER.identity	HEADER.identity declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-HEADER.reserved_tail	field	HEADER.reserved_tail	HEADER.reserved_tail declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.lcn_start	field	IDX_ENTRY.lcn_start	IDX_ENTRY.lcn_start declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.length_units	field	IDX_ENTRY.length_units	IDX_ENTRY.length_units declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.flags	field	IDX_ENTRY.flags	IDX_ENTRY.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.run_offset	field	IDX_ENTRY.run_offset	IDX_ENTRY.run_offset declared with provenance INF	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.reserved	field	IDX_ENTRY.reserved	IDX_ENTRY.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-IDX_ENTRY.identity	field	IDX_ENTRY.identity	IDX_ENTRY.identity declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.run_kind	field	RUN_ENTRY.run_kind	RUN_ENTRY.run_kind declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.run_length	field	RUN_ENTRY.run_length	RUN_ENTRY.run_length declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.pad	field	RUN_ENTRY.pad	RUN_ENTRY.pad declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.data_lcn	field	RUN_ENTRY.data_lcn	RUN_ENTRY.data_lcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.state	field	RUN_ENTRY.state	RUN_ENTRY.state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.cluster_count	field	RUN_ENTRY.cluster_count	RUN_ENTRY.cluster_count declared with provenance INF	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RUN_ENTRY.checksum	field	RUN_ENTRY.checksum	RUN_ENTRY.checksum declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.record_type	field	RECORD.record_type	RECORD.record_type declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.flags	field	RECORD.flags	RECORD.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.attr_offset	field	RECORD.attr_offset	RECORD.attr_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.sequence	field	RECORD.sequence	RECORD.sequence declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.timestamp	field	RECORD.timestamp	RECORD.timestamp declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.reserved	field	RECORD.reserved	RECORD.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.payload_size	field	RECORD.payload_size	RECORD.payload_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.payload_checksum	field	RECORD.payload_checksum	RECORD.payload_checksum declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.owner_ref	field	RECORD.owner_ref	RECORD.owner_ref declared with provenance INF	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.state	field	RECORD.state	RECORD.state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-RECORD.pad	field	RECORD.pad	RECORD.pad declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.signature	field	VOLUME_INFO.signature	VOLUME_INFO.signature declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.sector_size	field	VOLUME_INFO.sector_size	VOLUME_INFO.sector_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.sectors_per_unit	field	VOLUME_INFO.sectors_per_unit	VOLUME_INFO.sectors_per_unit declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.flags	field	VOLUME_INFO.flags	VOLUME_INFO.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.unit_count	field	VOLUME_INFO.unit_count	VOLUME_INFO.unit_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.record_offset	field	VOLUME_INFO.record_offset	VOLUME_INFO.record_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.state	field	VOLUME_INFO.state	VOLUME_INFO.state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-VOLUME_INFO.reserved	field	VOLUME_INFO.reserved	VOLUME_INFO.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.record_id	field	MFT_ENTRY.record_id	MFT_ENTRY.record_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.flags	field	MFT_ENTRY.flags	MFT_ENTRY.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.owner_ref	field	MFT_ENTRY.owner_ref	MFT_ENTRY.owner_ref declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.base_record	field	MFT_ENTRY.base_record	MFT_ENTRY.base_record declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.sequence	field	MFT_ENTRY.sequence	MFT_ENTRY.sequence declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.link_count	field	MFT_ENTRY.link_count	MFT_ENTRY.link_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.attr_list_offset	field	MFT_ENTRY.attr_list_offset	MFT_ENTRY.attr_list_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.state	field	MFT_ENTRY.state	MFT_ENTRY.state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.used_size	field	MFT_ENTRY.used_size	MFT_ENTRY.used_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-MFT_ENTRY.reserved	field	MFT_ENTRY.reserved	MFT_ENTRY.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.lsn	field	LOG_FRAME.lsn	LOG_FRAME.lsn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.frame_kind	field	LOG_FRAME.frame_kind	LOG_FRAME.frame_kind declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.payload_len	field	LOG_FRAME.payload_len	LOG_FRAME.payload_len declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.crc	field	LOG_FRAME.crc	LOG_FRAME.crc declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.flags	field	LOG_FRAME.flags	LOG_FRAME.flags declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-LOG_FRAME.reserved	field	LOG_FRAME.reserved	LOG_FRAME.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.signature	field	SYS_INFO.signature	SYS_INFO.signature declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.version_major	field	SYS_INFO.version_major	SYS_INFO.version_major declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.version_minor	field	SYS_INFO.version_minor	SYS_INFO.version_minor declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.built_at	field	SYS_INFO.built_at	SYS_INFO.built_at declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.boot_mode	field	SYS_INFO.boot_mode	SYS_INFO.boot_mode declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.state	field	SYS_INFO.state	SYS_INFO.state declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.unit_count	field	SYS_INFO.unit_count	SYS_INFO.unit_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.record_count	field	SYS_INFO.record_count	SYS_INFO.record_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+F-SYS_INFO.reserved	field	SYS_INFO.reserved	SYS_INFO.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
 F-MFT_RECORD_HEADER.record_signature	field	MFT_RECORD_HEADER.record_signature	MFT_RECORD_HEADER.record_signature declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 F-MFT_RECORD_HEADER.usa_offset	field	MFT_RECORD_HEADER.usa_offset	MFT_RECORD_HEADER.usa_offset declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 F-MFT_RECORD_HEADER.usa_count	field	MFT_RECORD_HEADER.usa_count	MFT_RECORD_HEADER.usa_count declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
@@ -197,59 +197,59 @@ F-DEDUP_CHUNK_RECORD.chunk_offset	field	DEDUP_CHUNK_RECORD.chunk_offset	DEDUP_CH
 F-DEDUP_CHUNK_RECORD.chunk_length	field	DEDUP_CHUNK_RECORD.chunk_length	DEDUP_CHUNK_RECORD.chunk_length declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 F-DEDUP_CHUNK_RECORD.hash_algorithm	field	DEDUP_CHUNK_RECORD.hash_algorithm	DEDUP_CHUNK_RECORD.hash_algorithm declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 F-DEDUP_CHUNK_RECORD.hash_prefix	field	DEDUP_CHUNK_RECORD.hash_prefix	DEDUP_CHUNK_RECORD.hash_prefix declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
-V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
-V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
-V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
-V-MFT_ENTRY.flags=3	enum	MFT_ENTRY.flags=3	MFT_ENTRY.flags=3 means in use and directory	unverified		
-V-MFT_ENTRY.flags=4	enum	MFT_ENTRY.flags=4	MFT_ENTRY.flags=4 means reserved value; not produced by conforming writers	unverified		
-V-MFT_ENTRY.state=0	enum	MFT_ENTRY.state=0	MFT_ENTRY.state=0 means in use	unverified		
-V-MFT_ENTRY.state=1	enum	MFT_ENTRY.state=1	MFT_ENTRY.state=1 means free	unverified		
-V-MFT_ENTRY.state=2	enum	MFT_ENTRY.state=2	MFT_ENTRY.state=2 means reserved value; not produced by conforming writers	unverified		
-V-HEADER.record_code=-1	enum	HEADER.record_code=-1	HEADER.record_code=-1 means single record per run entry	unverified		
-V-HEADER.record_code=0	enum	HEADER.record_code=0	HEADER.record_code=0 means reserved value; not produced by conforming writers	unverified		
-V-RECORD.record_type=0	enum	RECORD.record_type=0	RECORD.record_type=0 means data record	unverified		
-V-RECORD.record_type=1	enum	RECORD.record_type=1	RECORD.record_type=1 means directory record	unverified		
-V-RECORD.record_type=2	enum	RECORD.record_type=2	RECORD.record_type=2 means reserved value; not produced by conforming writers	unverified		
-V-RECORD.state=0	enum	RECORD.state=0	RECORD.state=0 means in use	unverified		
-V-RECORD.state=1	enum	RECORD.state=1	RECORD.state=1 means deleted	unverified		
-V-RECORD.state=2	enum	RECORD.state=2	RECORD.state=2 means reserved value; not produced by conforming writers	unverified		
-V-RUN_ENTRY.run_kind=0	enum	RUN_ENTRY.run_kind=0	RUN_ENTRY.run_kind=0 means free run	unverified		
-V-RUN_ENTRY.run_kind=1	enum	RUN_ENTRY.run_kind=1	RUN_ENTRY.run_kind=1 means allocated run	unverified		
-V-RUN_ENTRY.run_kind=2	enum	RUN_ENTRY.run_kind=2	RUN_ENTRY.run_kind=2 means reserved value; not produced by conforming writers	unverified		
-V-RUN_ENTRY.state=0	enum	RUN_ENTRY.state=0	RUN_ENTRY.state=0 means clean	unverified		
-V-RUN_ENTRY.state=1	enum	RUN_ENTRY.state=1	RUN_ENTRY.state=1 means dirty	unverified		
-V-RUN_ENTRY.state=2	enum	RUN_ENTRY.state=2	RUN_ENTRY.state=2 means reserved value; not produced by conforming writers	unverified		
-V-IDX_ENTRY.flags=0	enum	IDX_ENTRY.flags=0	IDX_ENTRY.flags=0 means no flags set	unverified		
-V-IDX_ENTRY.flags=1	enum	IDX_ENTRY.flags=1	IDX_ENTRY.flags=1 means run occupies a single allocated unit range	unverified		
-V-IDX_ENTRY.flags=2	enum	IDX_ENTRY.flags=2	IDX_ENTRY.flags=2 means reserved value; not produced by conforming writers	unverified		
-V-HEADER.block_code=-1	enum	HEADER.block_code=-1	HEADER.block_code=-1 means single cluster per run entry	unverified		
-V-HEADER.block_code=0	enum	HEADER.block_code=0	HEADER.block_code=0 means reserved value; not produced by conforming writers	unverified		
-V-VOLUME_INFO.flags=0	enum	VOLUME_INFO.flags=0	VOLUME_INFO.flags=0 means no flags set	unverified		
-V-VOLUME_INFO.flags=1	enum	VOLUME_INFO.flags=1	VOLUME_INFO.flags=1 means volume marked for verification	unverified		
-V-VOLUME_INFO.flags=2	enum	VOLUME_INFO.flags=2	VOLUME_INFO.flags=2 means reserved value; not produced by conforming writers	unverified		
-V-VOLUME_INFO.state=0	enum	VOLUME_INFO.state=0	VOLUME_INFO.state=0 means clean	unverified		
-V-VOLUME_INFO.state=1	enum	VOLUME_INFO.state=1	VOLUME_INFO.state=1 means dirty	unverified		
-V-VOLUME_INFO.state=2	enum	VOLUME_INFO.state=2	VOLUME_INFO.state=2 means reserved value; not produced by conforming writers	unverified		
-V-LOG_FRAME.frame_kind=0	enum	LOG_FRAME.frame_kind=0	LOG_FRAME.frame_kind=0 means log record	unverified		
-V-LOG_FRAME.frame_kind=1	enum	LOG_FRAME.frame_kind=1	LOG_FRAME.frame_kind=1 means checkpoint marker	unverified		
-V-LOG_FRAME.frame_kind=2	enum	LOG_FRAME.frame_kind=2	LOG_FRAME.frame_kind=2 means reserved value; not produced by conforming writers	unverified		
-V-LOG_FRAME.flags=0	enum	LOG_FRAME.flags=0	LOG_FRAME.flags=0 means no flags set	unverified		
-V-LOG_FRAME.flags=1	enum	LOG_FRAME.flags=1	LOG_FRAME.flags=1 means frame closes a transaction	unverified		
-V-LOG_FRAME.flags=2	enum	LOG_FRAME.flags=2	LOG_FRAME.flags=2 means reserved value; not produced by conforming writers	unverified		
-V-SYS_INFO.boot_mode=0	enum	SYS_INFO.boot_mode=0	SYS_INFO.boot_mode=0 means normal boot	unverified		
-V-SYS_INFO.boot_mode=1	enum	SYS_INFO.boot_mode=1	SYS_INFO.boot_mode=1 means recovery boot	unverified		
-V-SYS_INFO.boot_mode=2	enum	SYS_INFO.boot_mode=2	SYS_INFO.boot_mode=2 means reserved value; not produced by conforming writers	unverified		
-V-SYS_INFO.state=0	enum	SYS_INFO.state=0	SYS_INFO.state=0 means consistent	unverified		
-V-SYS_INFO.state=1	enum	SYS_INFO.state=1	SYS_INFO.state=1 means marked for check	unverified		
-V-SYS_INFO.state=2	enum	SYS_INFO.state=2	SYS_INFO.state=2 means reserved value; not produced by conforming writers	unverified		
-V-HEADER.feature_bits=0	enum	HEADER.feature_bits=0	HEADER.feature_bits=0 means no features enabled	unverified		
-V-HEADER.feature_bits=1	enum	HEADER.feature_bits=1	HEADER.feature_bits=1 means journaling enabled	unverified		
-V-HEADER.feature_bits=2	enum	HEADER.feature_bits=2	HEADER.feature_bits=2 means header checksums enabled	unverified		
-V-HEADER.feature_bits=3	enum	HEADER.feature_bits=3	HEADER.feature_bits=3 means journaling and header checksums enabled	unverified		
-V-HEADER.feature_bits=4	enum	HEADER.feature_bits=4	HEADER.feature_bits=4 means reserved value; not produced by conforming writers	unverified		
-V-HEADER.flags=0	enum	HEADER.flags=0	HEADER.flags=0 means no flags set	unverified		
-V-HEADER.flags=1	enum	HEADER.flags=1	HEADER.flags=1 means volume marked dirty	unverified		
-V-HEADER.flags=2	enum	HEADER.flags=2	HEADER.flags=2 means reserved value; not produced by conforming writers	unverified		
+V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.flags=3	enum	MFT_ENTRY.flags=3	MFT_ENTRY.flags=3 means in use and directory	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.flags=4	enum	MFT_ENTRY.flags=4	MFT_ENTRY.flags=4 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.state=0	enum	MFT_ENTRY.state=0	MFT_ENTRY.state=0 means in use	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.state=1	enum	MFT_ENTRY.state=1	MFT_ENTRY.state=1 means free	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-MFT_ENTRY.state=2	enum	MFT_ENTRY.state=2	MFT_ENTRY.state=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.record_code=-1	enum	HEADER.record_code=-1	HEADER.record_code=-1 means single record per run entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.record_code=0	enum	HEADER.record_code=0	HEADER.record_code=0 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.record_type=0	enum	RECORD.record_type=0	RECORD.record_type=0 means data record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.record_type=1	enum	RECORD.record_type=1	RECORD.record_type=1 means directory record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.record_type=2	enum	RECORD.record_type=2	RECORD.record_type=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.state=0	enum	RECORD.state=0	RECORD.state=0 means in use	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.state=1	enum	RECORD.state=1	RECORD.state=1 means deleted	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RECORD.state=2	enum	RECORD.state=2	RECORD.state=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.run_kind=0	enum	RUN_ENTRY.run_kind=0	RUN_ENTRY.run_kind=0 means free run	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.run_kind=1	enum	RUN_ENTRY.run_kind=1	RUN_ENTRY.run_kind=1 means allocated run	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.run_kind=2	enum	RUN_ENTRY.run_kind=2	RUN_ENTRY.run_kind=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.state=0	enum	RUN_ENTRY.state=0	RUN_ENTRY.state=0 means clean	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.state=1	enum	RUN_ENTRY.state=1	RUN_ENTRY.state=1 means dirty	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-RUN_ENTRY.state=2	enum	RUN_ENTRY.state=2	RUN_ENTRY.state=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-IDX_ENTRY.flags=0	enum	IDX_ENTRY.flags=0	IDX_ENTRY.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-IDX_ENTRY.flags=1	enum	IDX_ENTRY.flags=1	IDX_ENTRY.flags=1 means run occupies a single allocated unit range	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-IDX_ENTRY.flags=2	enum	IDX_ENTRY.flags=2	IDX_ENTRY.flags=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.block_code=-1	enum	HEADER.block_code=-1	HEADER.block_code=-1 means single cluster per run entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.block_code=0	enum	HEADER.block_code=0	HEADER.block_code=0 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.flags=0	enum	VOLUME_INFO.flags=0	VOLUME_INFO.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.flags=1	enum	VOLUME_INFO.flags=1	VOLUME_INFO.flags=1 means volume marked for verification	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.flags=2	enum	VOLUME_INFO.flags=2	VOLUME_INFO.flags=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.state=0	enum	VOLUME_INFO.state=0	VOLUME_INFO.state=0 means clean	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.state=1	enum	VOLUME_INFO.state=1	VOLUME_INFO.state=1 means dirty	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-VOLUME_INFO.state=2	enum	VOLUME_INFO.state=2	VOLUME_INFO.state=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.frame_kind=0	enum	LOG_FRAME.frame_kind=0	LOG_FRAME.frame_kind=0 means log record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.frame_kind=1	enum	LOG_FRAME.frame_kind=1	LOG_FRAME.frame_kind=1 means checkpoint marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.frame_kind=2	enum	LOG_FRAME.frame_kind=2	LOG_FRAME.frame_kind=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.flags=0	enum	LOG_FRAME.flags=0	LOG_FRAME.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.flags=1	enum	LOG_FRAME.flags=1	LOG_FRAME.flags=1 means frame closes a transaction	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-LOG_FRAME.flags=2	enum	LOG_FRAME.flags=2	LOG_FRAME.flags=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.boot_mode=0	enum	SYS_INFO.boot_mode=0	SYS_INFO.boot_mode=0 means normal boot	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.boot_mode=1	enum	SYS_INFO.boot_mode=1	SYS_INFO.boot_mode=1 means recovery boot	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.boot_mode=2	enum	SYS_INFO.boot_mode=2	SYS_INFO.boot_mode=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.state=0	enum	SYS_INFO.state=0	SYS_INFO.state=0 means consistent	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.state=1	enum	SYS_INFO.state=1	SYS_INFO.state=1 means marked for check	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-SYS_INFO.state=2	enum	SYS_INFO.state=2	SYS_INFO.state=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.feature_bits=0	enum	HEADER.feature_bits=0	HEADER.feature_bits=0 means no features enabled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.feature_bits=1	enum	HEADER.feature_bits=1	HEADER.feature_bits=1 means journaling enabled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.feature_bits=2	enum	HEADER.feature_bits=2	HEADER.feature_bits=2 means header checksums enabled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.feature_bits=3	enum	HEADER.feature_bits=3	HEADER.feature_bits=3 means journaling and header checksums enabled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.feature_bits=4	enum	HEADER.feature_bits=4	HEADER.feature_bits=4 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.flags=0	enum	HEADER.flags=0	HEADER.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.flags=1	enum	HEADER.flags=1	HEADER.flags=1 means volume marked dirty	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+V-HEADER.flags=2	enum	HEADER.flags=2	HEADER.flags=2 means reserved value; not produced by conforming writers	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
 V-MFT_RECORD_HEADER.flags=0	enum	MFT_RECORD_HEADER.flags=0	MFT_RECORD_HEADER.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 V-MFT_RECORD_HEADER.flags=1	enum	MFT_RECORD_HEADER.flags=1	MFT_RECORD_HEADER.flags=1 means record in use	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 V-MFT_RECORD_HEADER.flags=2	enum	MFT_RECORD_HEADER.flags=2	MFT_RECORD_HEADER.flags=2 means directory record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
@@ -436,12 +436,12 @@ I-INV-INT-001	invariant	INV-INT-001	INV-INT-001: integrity checksum type belongs
 I-INV-INT-002	invariant	INV-INT-002	INV-INT-002: integrity chunk size is a power of two and the checksum size is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 I-INV-DED-001	invariant	INV-DED-001	INV-DED-001: dedup hash algorithm belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 I-INV-DED-002	invariant	INV-DED-002	INV-DED-002: dedup chunk length is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
-T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
-T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
-T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		
-T-T-005	transition	T-005	T-005: an in-use mirror-table entry points at an attribute list inside the record envelope	unverified		
-T-T-006	transition	T-006	T-006: a log frame declares a non-empty payload within the frame capacity	unverified		
-T-T-007	transition	T-007	T-007: a system information record declares a non-zero unit count and a versioned signature	unverified		
+T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+T-T-005	transition	T-005	T-005: an in-use mirror-table entry points at an attribute list inside the record envelope	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+T-T-006	transition	T-006	T-006: a log frame declares a non-empty payload within the frame capacity	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
+T-T-007	transition	T-007	T-007: a system information record declares a non-zero unit count and a versioned signature	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
 T-T-008	transition	T-008	T-008: allocation marks the lowest free clusters used; deallocation frees them for reallocation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504	https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653
 T-T-009	transition	T-009	T-009: adding a link increments the record hard link count on an in-use record; removing the last link reports the record free	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504	https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653
 T-T-010	transition	T-010	T-010: an index entry inserts in file-reference order and a full node splits around its median entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52882437400	https://github.com/mjgil-gist/top-secret-1/actions/runs/52884703620

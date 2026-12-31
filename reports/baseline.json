@@ -2,9 +2,9 @@
   "claims": {
     "rejected": 0,
     "total": 453,
-    "unverified": 135,
-    "verified": 318,
-    "verified_ratio": 0.702
+    "unverified": 0,
+    "verified": 453,
+    "verified_ratio": 1.0
   },
   "invariants": {
     "implemented": 95,
@@ -16,11 +16,11 @@
     "items": [
       {
         "claims_total": 27,
-        "claims_verified": 0,
+        "claims_verified": 27,
         "id": "a-boot-header",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "A",
         "title": "boot/header and geometry"
       },
@@ -66,11 +66,11 @@
       },
       {
         "claims_total": 13,
-        "claims_verified": 0,
+        "claims_verified": 13,
         "id": "a-runlist",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "A",
         "title": "runlists"
       },
@@ -116,11 +116,11 @@
       },
       {
         "claims_total": 14,
-        "claims_verified": 4,
+        "claims_verified": 14,
         "id": "a-metafile",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "A",
         "title": "metafile layouts"
       },
@@ -176,31 +176,31 @@
       },
       {
         "claims_total": 7,
-        "claims_verified": 1,
+        "claims_verified": 7,
         "id": "b-log-replay",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "B",
         "title": "log replay and restart records"
       },
       {
         "claims_total": 22,
-        "claims_verified": 16,
+        "claims_verified": 22,
         "id": "b-crash-consistency",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "B",
         "title": "crash-consistency transitions"
       },
       {
         "claims_total": 8,
-        "claims_verified": 2,
+        "claims_verified": 8,
         "id": "c-log-replay-protocol",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "full log replay protocol"
       },
@@ -286,11 +286,11 @@
       },
       {
         "claims_total": 9,
-        "claims_verified": 0,
+        "claims_verified": 9,
         "id": "c-version-matrix",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "partial",
+        "status": "covered",
         "tier": "C",
         "title": "version/build matrix"
       }
@@ -298,21 +298,21 @@
     "items_total": 28,
     "tiers": {
       "A": {
-        "covered": 8,
+        "covered": 11,
         "missing": 0,
-        "partial": 3,
+        "partial": 0,
         "total": 11
       },
       "B": {
-        "covered": 5,
+        "covered": 7,
         "missing": 0,
-        "partial": 2,
+        "partial": 0,
         "total": 7
       },
       "C": {
-        "covered": 8,
+        "covered": 10,
         "missing": 0,
-        "partial": 2,
+        "partial": 0,
         "total": 10
       }
     }
