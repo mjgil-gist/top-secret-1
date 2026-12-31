@@ -1,0 +1,11 @@
+{
+  "note": "abstract Tier C transition fixture: log replay application of committed transactions and USN journal operations; exercised by tests/test_tier_c_ops2.py",
+  "transitions": [
+    "T-023",
+    "T-024"
+  ],
+  "tests": [
+    "test_tier_c_ops2.ReplayApplication",
+    "test_tier_c_ops2.UsnJournalOps"
+  ]
+}
