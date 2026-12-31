@@ -65,6 +65,16 @@
       "id": "T-014",
       "area": "MFT",
       "statement": "a record with a torn sector tail fails the update sequence check and is not replayed"
+    },
+    {
+      "id": "T-015",
+      "area": "ATT",
+      "statement": "a rename replaces the file name in the name attribute and updates the name length"
+    },
+    {
+      "id": "T-016",
+      "area": "LOG",
+      "statement": "replay stops before the first frame whose checksum does not match and drops every later frame"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "note": "abstract Tier B transition fixture: rename on the file name attribute and crash-consistent replay stop; exercised by tests/test_tier_b_ops4.py",
+  "transitions": [
+    "T-015",
+    "T-016"
+  ],
+  "tests": [
+    "test_tier_b_ops4.RenameTransitions",
+    "test_tier_b_ops4.CrashConsistencyReplay"
+  ]
+}

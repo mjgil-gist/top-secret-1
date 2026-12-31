@@ -345,3 +345,5 @@ T-T-011	transition	T-011	T-011: a resident attribute value extends inside the re
 T-T-012	transition	T-012	T-012: compressed runlists lay out every dense and sparse run in whole compression units	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194	https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098
 T-T-013	transition	T-013	T-013: log frames replay in strictly increasing LSN order and resume after the last checkpoint marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194	https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098
 T-T-014	transition	T-014	T-014: a record with a torn sector tail fails the update sequence check and is not replayed	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194	https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098
+T-T-015	transition	T-015	T-015: a rename replaces the file name in the name attribute and updates the name length	unverified		
+T-T-016	transition	T-016	T-016: replay stops before the first frame whose checksum does not match and drops every later frame	unverified		

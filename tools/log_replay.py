@@ -35,6 +35,41 @@ def frame_kind(frame: bytes) -> int:
     return int.from_bytes(frame[FRAME_KIND_OFFSET : FRAME_KIND_OFFSET + 4], "big")
 
 
+CRC_OFFSET = 16
+CRC_SIZE = 2
+
+
+def frame_checksum(frame: bytes) -> int:
+    """Compute the folded byte sum of the frame outside the crc field."""
+    body = frame[CRC_OFFSET + CRC_SIZE :] + frame[:CRC_OFFSET]
+    return sum(body) & 0xFFFF
+
+
+def verify_frame(frame: bytes) -> None:
+    """Raise ReplayError when the frame crc does not match its contents."""
+    _check(frame)
+    stored = int.from_bytes(frame[CRC_OFFSET : CRC_OFFSET + CRC_SIZE], "big")
+    computed = frame_checksum(frame)
+    if stored != computed:
+        raise ReplayError(f"frame crc {stored} != computed {computed}")
+
+
+def replay_until_torn(frames: list[bytes]) -> tuple[list[bytes], int]:
+    """Replay ordered frames and stop at the first frame with a bad checksum.
+
+    Returns (applied frames, count of frames dropped after the torn frame).
+    """
+    ordered = replay(frames)
+    applied: list[bytes] = []
+    for index, frame in enumerate(ordered):
+        try:
+            verify_frame(frame)
+        except ReplayError:
+            return applied, len(ordered) - index
+        applied.append(frame)
+    return applied, 0
+
+
 def replay(frames: list[bytes]) -> list[bytes]:
     """Return the frames in ascending LSN order; duplicate LSNs are rejected."""
     seen: set[int] = set()
