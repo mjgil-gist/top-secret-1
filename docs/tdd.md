@@ -61,7 +61,7 @@ Entries: 34
 - test file: `tests/test_chain.py`
 - tests: 8
 - red: d749e6d `https://github.com/mjgil-gist/top-secret-1/actions/runs/52934929253` (failure)
-- green: c9fb1e4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52939642698` (success)
+- green: 9d65273 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52940091670` (success)
 - claims: 1
   - `test_chain.ChainFixture.test_manifest_and_generator_exist`
   - `test_chain.ChainFixture.test_chain_length_and_manifest_hash`
@@ -108,7 +108,7 @@ Entries: 34
 - test file: `tests/test_fixture_ops.py`
 - tests: 6
 - red: a563e4b `https://github.com/mjgil-gist/top-secret-1/actions/runs/52962543535` (failure)
-- green: 5b4d79c `https://github.com/mjgil-gist/top-secret-1/actions/runs/52965075270` (success)
+- green: b43b86d `https://github.com/mjgil-gist/top-secret-1/actions/runs/52965513839` (success)
 - claims: 4
   - `test_fixture_ops.FixtureOperations.test_generate_reproduces_the_pinned_fixture_bytes`
   - `test_fixture_ops.FixtureOperations.test_bitmap_flow_allocates_and_frees_the_whole_volume`
@@ -123,7 +123,7 @@ Entries: 34
 - test file: `tests/test_fixture_ops_roadmap.py`
 - tests: 14
 - red: 1184e89 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182` (failure)
-- green: 0ffc218 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017` (success)
+- green: 51b640f `https://github.com/mjgil-gist/top-secret-1/actions/runs/52985533478` (success)
 - claims: 11
   - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_header_flow_reads_the_pinned_geometry`
   - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_attribute_list_flow_reads_the_pinned_entry`
@@ -146,7 +146,7 @@ Entries: 34
 - test file: `tests/test_fixture_ops_tierb.py`
 - tests: 7
 - red: 4c0cfaa `https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416` (failure)
-- green: 8380b83 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866` (success)
+- green: 3996160 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52978088577` (success)
 - claims: 5
   - `test_fixture_ops_tierb.FixtureLevelTierB.test_index_flow_inserts_a_clone_and_splits_the_node`
   - `test_fixture_ops_tierb.FixtureLevelTierB.test_attribute_flow_appends_the_declared_value_length`
@@ -162,7 +162,7 @@ Entries: 34
 - test file: `tests/test_gap_close_001.py`
 - tests: 5
 - red: 32824aa `https://github.com/mjgil-gist/top-secret-1/actions/runs/53032277703` (failure)
-- green: 97dd3c2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53036532222` (success)
+- green: 2961137 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53037438953` (success)
 - claims: 2
   - `test_gap_close_001.PayloadLogReplayOverFixtures.test_frame_and_redo_payload_from_pinned_fixtures_apply_and_undo`
   - `test_gap_close_001.PayloadLogReplayOverFixtures.test_a_torn_fixture_frame_rolls_back_the_whole_chain`
@@ -176,7 +176,7 @@ Entries: 34
 - test file: `tests/test_gap_close_002.py`
 - tests: 7
 - red: d395ce8 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53039425452` (failure)
-- green: a02ff7e `https://github.com/mjgil-gist/top-secret-1/actions/runs/53042011384` (success)
+- green: afc7173 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53043526152` (success)
 - claims: 2
   - `test_gap_close_002.JournalOnDisk.test_journal_survives_a_disk_restart`
   - `test_gap_close_002.JournalOnDisk.test_a_disk_restart_rejects_a_usn_below_the_persisted_tail`
@@ -428,7 +428,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops.py`
 - tests: 20
 - red: 1f254ce `https://github.com/mjgil-gist/top-secret-1/actions/runs/52928315828` (failure)
-- green: c8e5a00 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52932427832` (success)
+- green: bbe5592 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52933386481` (success)
 - claims: 4
   - `test_tier_c_ops.TransactionReplay.test_committed_transaction_outcome`
   - `test_tier_c_ops.TransactionReplay.test_rolled_back_transaction_outcome`
@@ -457,7 +457,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops2.py`
 - tests: 11
 - red: a8ae972 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52941657957` (failure)
-- green: 5cea4c7 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627` (success)
+- green: a40789b `https://github.com/mjgil-gist/top-secret-1/actions/runs/52945036432` (success)
 - claims: 2
   - `test_tier_c_ops2.ReplayApplication.test_committed_transactions_are_applied_in_lsn_order`
   - `test_tier_c_ops2.ReplayApplication.test_rolled_back_transactions_are_skipped`
@@ -477,7 +477,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops3.py`
 - tests: 15
 - red: 9ecfffb `https://github.com/mjgil-gist/top-secret-1/actions/runs/52947191219` (failure)
-- green: 7d73ec8 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52951853325` (success)
+- green: c78fe64 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52952359525` (success)
 - claims: 15
   - `test_tier_c_ops3.LogRecordPayloadGrammar.test_struct_declared_with_expected_fields`
   - `test_tier_c_ops3.LogRecordPayloadGrammar.test_op_kind_is_enumerated`
@@ -501,7 +501,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops4.py`
 - tests: 14
 - red: b818e8a `https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887` (failure)
-- green: 6ce4ece `https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032` (success)
+- green: efa8d45 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52959988804` (success)
 - claims: 4
   - `test_tier_c_ops4.QuotaEnforcement.test_charge_within_limit_updates_quota_used`
   - `test_tier_c_ops4.QuotaEnforcement.test_charge_over_limit_is_denied_and_leaves_the_record_unchanged`
@@ -524,7 +524,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops5.py`
 - tests: 14
 - red: aa9ab8f `https://github.com/mjgil-gist/top-secret-1/actions/runs/52993962104` (failure)
-- green: 7d11b78 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52999152066` (success)
+- green: c1b4543 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52999849494` (success)
 - claims: 4
   - `test_tier_c_ops5.UndoHistory.test_apply_with_undo_returns_the_applied_target`
   - `test_tier_c_ops5.UndoHistory.test_rollback_restores_the_original_target`
@@ -547,7 +547,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops6.py`
 - tests: 12
 - red: 2f70359 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53001932119` (failure)
-- green: 7f1f2ad `https://github.com/mjgil-gist/top-secret-1/actions/runs/53004885426` (success)
+- green: 194b2b2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53005436104` (success)
 - claims: 3
   - `test_tier_c_ops6.LogApplyWithPayloads.test_committed_payload_is_applied_to_the_target`
   - `test_tier_c_ops6.LogApplyWithPayloads.test_rolled_back_payload_is_not_applied`
@@ -568,7 +568,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops7.py`
 - tests: 18
 - red: 763babe `https://github.com/mjgil-gist/top-secret-1/actions/runs/53009290667` (failure)
-- green: 5f06fea `https://github.com/mjgil-gist/top-secret-1/actions/runs/53014275544` (success)
+- green: 51f4306 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53015046643` (success)
 - claims: 4
   - `test_tier_c_ops7.SecureMetadataOps.test_validate_accepts_a_well_formed_descriptor`
   - `test_tier_c_ops7.SecureMetadataOps.test_validate_rejects_an_offset_past_the_record`
@@ -595,7 +595,7 @@ Entries: 34
 - test file: `tests/test_tier_c_ops8.py`
 - tests: 9
 - red: 527b36f `https://github.com/mjgil-gist/top-secret-1/actions/runs/53017333508` (failure)
-- green: f738a7a `https://github.com/mjgil-gist/top-secret-1/actions/runs/53020007632` (success)
+- green: 7144e6e `https://github.com/mjgil-gist/top-secret-1/actions/runs/53020864456` (success)
 - claims: 3
   - `test_tier_c_ops8.EndToEndTransaction.test_committed_transaction_rewrites_the_target`
   - `test_tier_c_ops8.EndToEndTransaction.test_rolled_back_transaction_keeps_the_original_target`

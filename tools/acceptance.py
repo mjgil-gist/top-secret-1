@@ -26,6 +26,7 @@ BASE_GATES = [
     ("dashboard", ["tools/dashboard.py"]),
     ("claims", ["tools/check_claims.py"]),
     ("evidence", ["tools/check_evidence.py"]),
+    ("evidence_audit", ["tools/audit_runs.py"]),
     ("tdd_index", ["tools/tdd_index.py", "--check"]),
 ]
 
