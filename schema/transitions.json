@@ -330,6 +330,16 @@
       "id": "T-067",
       "area": "LOG",
       "statement": "a persisted log chain reloads its valid frames and accepts a new frame only above the persisted tail"
+    },
+    {
+      "id": "T-068",
+      "area": "USN",
+      "statement": "a USN journal saved to disk reloads with its records and ordering rules intact and can be saved again"
+    },
+    {
+      "id": "T-069",
+      "area": "USN",
+      "statement": "compaction drops only records below the retention USN derived from the newest record and a retention window"
     }
   ]
 }

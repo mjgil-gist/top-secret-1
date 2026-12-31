@@ -1,0 +1,11 @@
+{
+  "note": "abstract gap-closure transition fixture: USN journal disk persistence and retention-policy compaction; exercised by tests/test_gap_close_002.py",
+  "transitions": [
+    "T-068",
+    "T-069"
+  ],
+  "tests": [
+    "test_gap_close_002.JournalOnDisk",
+    "test_gap_close_002.RetentionPolicyCompaction"
+  ]
+}

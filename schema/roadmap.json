@@ -271,10 +271,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "journal persisted across a process restart from disk",
-        "compaction driven by the retention policy only (no closed-loop replay)"
-      ]
+      "gaps": []
     },
     {
       "id": "c-secure-metadata",

@@ -98,3 +98,29 @@ class Journal:
         dropped = len(self._records) - len(kept)
         self._records = kept
         return dropped
+
+
+def save_journal(path, journal: "Journal") -> None:
+    """Write the journal's records to disk as one concatenated buffer."""
+    data = journal.to_bytes()
+    with open(path, "wb") as handle:
+        handle.write(data)
+
+
+def load_journal(path) -> "Journal":
+    """Load a journal from disk; a missing file yields an empty journal."""
+    from pathlib import Path
+
+    target = Path(path)
+    if not target.exists():
+        return Journal()
+    return Journal.from_bytes(target.read_bytes())
+
+
+def retention_for(journal: "Journal", window: int) -> int:
+    """Return the retention USN: the newest record minus the retention window."""
+    records = journal.records()
+    if not records:
+        return 0
+    newest = usn_of(records[-1])
+    return max(newest - window, 0)
