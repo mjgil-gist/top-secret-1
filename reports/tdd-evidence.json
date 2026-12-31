@@ -1238,6 +1238,30 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52965075270",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "LOG-FIXTURE-CRC-001",
+      "statement": "the LOG_FRAME crc is computed over the final frame bytes (reserved zero-filled first) so the pinned log-001 fixture verifies and replays under the replay checksum rule",
+      "test_file": "tests/test_log_fixture_crc.py",
+      "tests": [
+        "test_log_fixture_crc.LogFixtureChecksum.test_pinned_log_frame_passes_checksum_verification",
+        "test_log_fixture_crc.LogFixtureChecksum.test_pinned_log_frame_replays_completely",
+        "test_log_fixture_crc.LogFixtureChecksum.test_fixture_flow_reports_a_valid_frame"
+      ],
+      "claims": [],
+      "red": {
+        "sha": "932b53c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52967417937",
+        "outcome": "failure",
+        "failed_tests": 3
+      },
+      "green": {
+        "sha": "df48594",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52969644906",
+        "outcome": "success"
+      }
     }
   ]
 }
