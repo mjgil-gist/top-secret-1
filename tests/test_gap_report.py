@@ -31,9 +31,10 @@ class GapReport(unittest.TestCase):
     def test_tier_c_items_declare_their_unimplemented_semantics(self) -> None:
         data = json.loads(ROADMAP.read_text())
         by_id = {item["id"]: item for item in data["items"]}
-        self.assertTrue(by_id["c-log-replay-protocol"]["gaps"])
         self.assertTrue(by_id["c-txf"]["gaps"])
         self.assertTrue(by_id["c-usn-journal"]["gaps"])
+        # c-log-replay-protocol closed its declared gaps and is no longer listed
+        self.assertEqual(by_id["c-log-replay-protocol"]["gaps"], [])
 
     def test_dashboard_reports_gap_counts_and_items(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]

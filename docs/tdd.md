@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 32
+Entries: 33
 
 ## ATTRIBUTE-BODY-001
 
@@ -155,6 +155,20 @@ Entries: 32
   - `test_fixture_ops_tierb.FixtureLevelTierB.test_tier_b_flows_are_named`
   - `test_fixture_ops_tierb.RoadmapDerivation.test_dashboard_reports_fixture_coverage_per_roadmap_item`
   - `test_fixture_ops_tierb.RoadmapDerivation.test_tier_b_items_have_fixture_level_flows`
+
+## GAP-CLOSE-LOG-001
+
+- statement: closes the c-log-replay-protocol gaps: payload-carrying redo/undo history over the pinned LOG_FRAME and LOG_RECORD_PAYLOAD fixtures, and a persisted log chain that reloads its valid frames and accepts new frames only above the persisted tail
+- test file: `tests/test_gap_close_001.py`
+- tests: 5
+- red: 32824aa `https://github.com/mjgil-gist/top-secret-1/actions/runs/53032277703` (failure)
+- green: 97dd3c2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53036532222` (success)
+- claims: 2
+  - `test_gap_close_001.PayloadLogReplayOverFixtures.test_frame_and_redo_payload_from_pinned_fixtures_apply_and_undo`
+  - `test_gap_close_001.PayloadLogReplayOverFixtures.test_a_torn_fixture_frame_rolls_back_the_whole_chain`
+  - `test_gap_close_001.PersistedLogChainRestart.test_chain_persists_to_disk_and_restarts_from_the_persisted_tail`
+  - `test_gap_close_001.PersistedLogChainRestart.test_appending_a_frame_below_the_persisted_tail_is_rejected`
+  - `test_gap_close_001.PersistedLogChainRestart.test_loading_a_chain_with_a_torn_frame_stops_before_it`
 
 ## INDEX-GRAMMAR-001
 
