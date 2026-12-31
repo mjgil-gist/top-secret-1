@@ -13,3 +13,8 @@
   strict mode names it, so a covered item is not read as protocol-complete.
 - `docs/tdd.md` is a generated index of the recorded red-then-green evidence
   (see the evidence file and its gate); regenerate it when evidence changes.
+- Every recorded red or green CI run is re-audited against the observed
+  workflow-run projection (`reports/run-audit.json`): a red run must have
+  concluded `failure`, a green run `success`, at the recorded commit. The
+  audit gate runs in acceptance and in both CI workflows; a claim whose run
+  cannot be observed that way is not evidence.

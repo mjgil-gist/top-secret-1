@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 34
+Entries: 35
 
 ## ATTRIBUTE-BODY-001
 
@@ -71,6 +71,24 @@ Entries: 34
   - `test_chain.VersionMatrixStructs.test_every_schema_struct_is_declared_by_version_2_0`
   - `test_chain.VersionMatrixStructs.test_unknown_struct_is_not_supported`
   - `test_chain.VersionMatrixStructs.test_version_1_0_declares_only_the_foundation_structs`
+
+## EVIDENCE-RUN-AUDIT-001
+
+- statement: re-evaluation of the recorded evidence: every recorded red run must have observed a failure and every recorded green run an observed success at the recorded commit; the register and evidence file were remapped to the runs that actually passed, and the recorded-run audit gate is wired into acceptance and both CI workflows
+- test file: `tests/test_evidence_audit.py`
+- tests: 10
+- red: 02867ca `https://github.com/mjgil-gist/top-secret-1/actions/runs/53050115002` (failure)
+- green: e8ea226 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53051465475` (success)
+  - `test_evidence_audit.SnapshotCoverage.test_snapshot_observes_every_recorded_run`
+  - `test_evidence_audit.SnapshotCoverage.test_snapshot_entries_carry_a_sha_and_a_conclusion`
+  - `test_evidence_audit.RecordedOutcomes.test_every_recorded_red_run_actually_failed`
+  - `test_evidence_audit.RecordedOutcomes.test_every_recorded_green_run_actually_succeeded`
+  - `test_evidence_audit.RecordedOutcomes.test_every_evidence_sha_is_the_observed_run_commit`
+  - `test_evidence_audit.RecordedOutcomes.test_audit_gate_reports_no_findings`
+  - `test_evidence_audit.AuditDetectsAMisrecordedRun.test_a_green_run_that_observed_a_failure_is_a_finding`
+  - `test_evidence_audit.AuditDetectsAMisrecordedRun.test_an_observed_successing_green_run_has_no_finding`
+  - `test_evidence_audit.AuditDetectsAMisrecordedRun.test_a_recorded_sha_that_is_not_the_run_commit_is_a_finding`
+  - `test_evidence_audit.AuditDetectsAMisrecordedRun.test_a_run_absent_from_the_snapshot_is_a_finding`
 
 ## FILE-NAME-ATTR-LIST-001
 
