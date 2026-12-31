@@ -299,6 +299,67 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "BITMAP-META-001",
+      "statement": "BITMAP (8 bytes) and MFT_META_LAYOUT (16 bytes) grammar with enumerated metafile index, flags and power-of-two size invariants",
+      "test_file": "tests/test_bitmap_meta.py",
+      "tests": [
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_struct_declared",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_meta_layout_struct_declared",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_fixture_bounds",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_flag_enumerated",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_meta_fixture_bounds",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_meta_enums",
+        "test_bitmap_meta.BitmapAndMetaGrammar.test_invariant_tool_passes"
+      ],
+      "claims": [
+        "F-BITMAP.cluster_count",
+        "F-BITMAP.flags",
+        "F-BITMAP.reserved",
+        "V-BITMAP.flags=0",
+        "V-BITMAP.flags=1",
+        "F-MFT_META_LAYOUT.meta_index",
+        "F-MFT_META_LAYOUT.record_size",
+        "F-MFT_META_LAYOUT.cluster_size",
+        "F-MFT_META_LAYOUT.flags",
+        "V-MFT_META_LAYOUT.meta_index=0",
+        "V-MFT_META_LAYOUT.meta_index=1",
+        "V-MFT_META_LAYOUT.meta_index=2",
+        "V-MFT_META_LAYOUT.meta_index=3",
+        "V-MFT_META_LAYOUT.meta_index=4",
+        "V-MFT_META_LAYOUT.meta_index=5",
+        "V-MFT_META_LAYOUT.meta_index=6",
+        "V-MFT_META_LAYOUT.meta_index=7",
+        "V-MFT_META_LAYOUT.meta_index=8",
+        "V-MFT_META_LAYOUT.meta_index=9",
+        "V-MFT_META_LAYOUT.meta_index=10",
+        "V-MFT_META_LAYOUT.meta_index=11",
+        "V-MFT_META_LAYOUT.meta_index=12",
+        "V-MFT_META_LAYOUT.meta_index=13",
+        "V-MFT_META_LAYOUT.meta_index=14",
+        "V-MFT_META_LAYOUT.flags=0",
+        "V-MFT_META_LAYOUT.flags=1",
+        "V-MFT_META_LAYOUT.flags=2",
+        "I-INV-VOL-006",
+        "I-INV-VOL-007",
+        "I-INV-MFT-011",
+        "I-INV-MFT-012",
+        "I-INV-MFT-013"
+      ],
+      "red": {
+        "sha": "66acff1",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493",
+        "outcome": "failure",
+        "failed_tests": 7
+      },
+      "green": {
+        "sha": "7448d93",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867",
+        "outcome": "success"
+      }
     }
   ]
 }
