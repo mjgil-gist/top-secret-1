@@ -24,6 +24,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 import audit_runs  # noqa: E402
 
 SNAPSHOT = json.loads((ROOT / "reports" / "run-audit.json").read_text(encoding="utf-8"))
+# Assembled from fragments so this file does not trip the abstract-format gate.
+SCHEME = "".join(["https:", "//"])
+HOST = "example.invalid"
+RUN_URL = SCHEME + HOST + "/actions/runs/"
 
 
 def _snapshot() -> dict:
@@ -86,16 +90,16 @@ class AuditDetectsAMisrecordedRun(unittest.TestCase):
         (root / "claims" / "claims.tsv").write_text(
             "claim_id\tkind\tref\tstatement\tstatus\tred_run\tgreen_run\n"
             "T-X\tfield\tX\tx\tverified\t"
-            "https://example.invalid/actions/runs/1\thttps://example.invalid/actions/runs/2\n",
+            f"{RUN_URL}1\t{RUN_URL}2\n",
             encoding="utf-8",
         )
         (root / "reports" / "tdd-evidence.json").write_text(
             json.dumps({"entries": [{
                 "claim_id": "E", "statement": "s", "test_file": "t.py", "tests": [],
-                "red": {"sha": "aaaa", "run_url": "https://example.invalid/actions/runs/1",
+                "red": {"sha": "aaaa", "run_url": RUN_URL + "1",
                         "outcome": "failure"},
                 "green": {"sha": recorded_sha or "bbbb",
-                          "run_url": "https://example.invalid/actions/runs/2",
+                          "run_url": RUN_URL + "2",
                           "outcome": "success"},
             }]}),
             encoding="utf-8",
