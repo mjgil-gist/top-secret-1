@@ -1,0 +1,83 @@
+"""Tier C: integrity-stream chunk checksums.
+
+An INTEGRITY_STREAM header is 16 bytes: checksum_type u16 (0 none, 1 CRC-32C,
+2 SHA-256), checksum_size u16, chunk_size u32, stream_size u64. `seal`
+produces one checksum per chunk of the payload; `verify` checks the payload
+length and every chunk checksum, reporting a finding per mismatch.
+"""
+
+from __future__ import annotations
+
+import hashlib
+
+NONE = 0
+CRC32C = 1
+SHA256 = 2
+
+_CRC32C_TABLE = []
+for _byte in range(256):
+    _crc = _byte
+    for _ in range(8):
+        _crc = (_crc >> 1) ^ (0x82F63B78 if _crc & 1 else 0)
+    _CRC32C_TABLE.append(_crc)
+
+
+def crc32c(data: bytes) -> int:
+    """Return the Castagnoli CRC-32C of data."""
+    crc = 0xFFFFFFFF
+    for byte in data:
+        crc = _CRC32C_TABLE[(crc ^ byte) & 0xFF] ^ (crc >> 8)
+    return crc ^ 0xFFFFFFFF
+
+
+def _fields(header: bytes) -> tuple[int, int, int, int]:
+    if len(header) < 16:
+        raise ValueError("integrity header is shorter than 16 bytes")
+    return (
+        int.from_bytes(header[0:2], "big"),
+        int.from_bytes(header[2:4], "big"),
+        int.from_bytes(header[4:8], "big"),
+        int.from_bytes(header[8:16], "big"),
+    )
+
+
+def _digest(checksum_type: int, chunk: bytes) -> bytes:
+    if checksum_type == CRC32C:
+        return crc32c(chunk).to_bytes(4, "big")
+    if checksum_type == SHA256:
+        return hashlib.sha256(chunk).digest()
+    raise ValueError(f"unsupported checksum type {checksum_type}")
+
+
+def seal(header: bytes, payload: bytes) -> bytes:
+    """Return the concatenated per-chunk checksums of the payload."""
+    checksum_type, checksum_size, chunk_size, stream_size = _fields(header)
+    if checksum_type == NONE:
+        return b""
+    if chunk_size <= 0:
+        raise ValueError("chunk_size must be positive")
+    out = bytearray()
+    for offset in range(0, len(payload), chunk_size):
+        out += _digest(checksum_type, payload[offset : offset + chunk_size])
+    return bytes(out)
+
+
+def verify(header: bytes, payload: bytes, checksums: bytes) -> list[str]:
+    """Return findings for length or per-chunk checksum mismatches."""
+    checksum_type, checksum_size, chunk_size, stream_size = _fields(header)
+    findings: list[str] = []
+    if len(payload) != stream_size:
+        findings.append(
+            f"payload length {len(payload)} != declared stream_size {stream_size}"
+        )
+    if checksum_type == NONE:
+        return findings
+    expected = seal(header, payload)
+    if checksums != expected:
+        for index, offset in enumerate(range(0, len(payload), chunk_size)):
+            want = expected[offset : offset + checksum_size] if checksum_size else b""
+            start = index * checksum_size
+            got = checksums[start : start + checksum_size]
+            if got != want:
+                findings.append(f"chunk {index} checksum mismatch")
+    return findings

@@ -80,6 +80,26 @@
       "id": "T-017",
       "area": "ATT",
       "statement": "an attribute record inserts into the MFT attribute area eight-byte aligned, growing used_size inside the allocation"
+    },
+    {
+      "id": "T-018",
+      "area": "TXF",
+      "statement": "a transaction's closing log frame decides whether it committed or rolled back; a torn frame leaves it active"
+    },
+    {
+      "id": "T-019",
+      "area": "INT",
+      "statement": "integrity stream chunk checksums verify every chunk of the declared payload"
+    },
+    {
+      "id": "T-020",
+      "area": "DED",
+      "statement": "a dedup chunk record matches a chunk whose digest prefix equals the recorded prefix"
+    },
+    {
+      "id": "T-021",
+      "area": "EFS",
+      "statement": "the encrypted metadata boundary spans the aligned data length after the EFS header"
     }
   ]
 }

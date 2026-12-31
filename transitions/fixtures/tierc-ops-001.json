@@ -1,0 +1,15 @@
+{
+  "note": "abstract Tier C transition fixture: transaction outcome, integrity chunks, dedup chunk matching and EFS boundary span; exercised by tests/test_tier_c_ops.py",
+  "transitions": [
+    "T-018",
+    "T-019",
+    "T-020",
+    "T-021"
+  ],
+  "tests": [
+    "test_tier_c_ops.TransactionReplay",
+    "test_tier_c_ops.IntegrityStreams",
+    "test_tier_c_ops.DedupChunks",
+    "test_tier_c_ops.EfsBoundary"
+  ]
+}

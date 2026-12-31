@@ -1,0 +1,34 @@
+{
+  "note": "Version/build matrix: each entry names a header version (major, minor) and the feature identifiers it supports. Used to look up whether a given version declares a feature.",
+  "versions": [
+    {
+      "major": 1,
+      "minor": 0,
+      "features": ["header_geometry", "mft_record", "fixup", "attribute_header"]
+    },
+    {
+      "major": 2,
+      "minor": 0,
+      "features": [
+        "header_geometry", "mft_record", "fixup", "attribute_header",
+        "resident_attribute", "non_resident_attribute", "runlist",
+        "attribute_list", "file_name", "index_root", "index_alloc",
+        "bitmap", "metafile_layout", "log_replay", "usn_journal",
+        "secure_metadata", "quotas", "reparse_points", "txf", "efs_boundary",
+        "integrity_streams", "dedup"
+      ]
+    },
+    {
+      "major": 2,
+      "minor": 1,
+      "features": [
+        "header_geometry", "mft_record", "fixup", "attribute_header",
+        "resident_attribute", "non_resident_attribute", "runlist",
+        "attribute_list", "file_name", "index_root", "index_alloc",
+        "bitmap", "metafile_layout", "log_replay", "usn_journal",
+        "secure_metadata", "quotas", "reparse_points", "txf", "efs_boundary",
+        "integrity_streams", "dedup"
+      ]
+    }
+  ]
+}
