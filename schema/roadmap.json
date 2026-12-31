@@ -1,0 +1,333 @@
+{
+  "note": "Roadmap coverage surface: each item names the structs and transitions it expects to exist. Dashboard status is derived, never asserted by hand.",
+  "items": [
+    {
+      "id": "a-boot-header",
+      "tier": "A",
+      "title": "boot/header and geometry",
+      "covers": {
+        "structs": [
+          "HEADER",
+          "VOLUME_INFO"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-mft-record",
+      "tier": "A",
+      "title": "MFT record headers",
+      "covers": {
+        "structs": [
+          "MFT_RECORD_HEADER"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-fixup",
+      "tier": "A",
+      "title": "MFT fixup (update sequence array) rules",
+      "covers": {
+        "structs": [
+          "MFT_RECORD_HEADER"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-attribute-header",
+      "tier": "A",
+      "title": "attribute headers",
+      "covers": {
+        "structs": [
+          "ATTRIBUTE_HEADER"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-attribute-bodies",
+      "tier": "A",
+      "title": "resident and non-resident attribute bodies",
+      "covers": {
+        "structs": [
+          "RESIDENT_ATTRIBUTE",
+          "NON_RESIDENT_ATTRIBUTE"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-runlist",
+      "tier": "A",
+      "title": "runlists",
+      "covers": {
+        "structs": [
+          "RUN_ENTRY",
+          "IDX_ENTRY"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-attribute-list",
+      "tier": "A",
+      "title": "attribute lists",
+      "covers": {
+        "structs": [
+          "ATTRIBUTE_LIST_ENTRY"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-file-name",
+      "tier": "A",
+      "title": "file names",
+      "covers": {
+        "structs": [
+          "FILE_NAME_ATTRIBUTE"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-index",
+      "tier": "A",
+      "title": "index roots and index allocation entries",
+      "covers": {
+        "structs": [
+          "INDEX_ROOT",
+          "INDEX_ENTRY",
+          "INDEX_ALLOCATION_HEADER"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-bitmap",
+      "tier": "A",
+      "title": "bitmaps",
+      "covers": {
+        "structs": [
+          "BITMAP"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "a-metafile",
+      "tier": "A",
+      "title": "metafile layouts",
+      "covers": {
+        "structs": [
+          "MFT_META_LAYOUT",
+          "MFT_ENTRY"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "b-allocation",
+      "tier": "B",
+      "title": "allocation and deallocation",
+      "covers": {
+        "structs": [
+          "BITMAP"
+        ],
+        "transitions": [
+          "T-008"
+        ]
+      }
+    },
+    {
+      "id": "b-btree-index",
+      "tier": "B",
+      "title": "B-tree index transitions",
+      "covers": {
+        "structs": [
+          "INDEX_ENTRY",
+          "INDEX_ROOT"
+        ],
+        "transitions": [
+          "T-010"
+        ]
+      }
+    },
+    {
+      "id": "b-attribute-insert-extend",
+      "tier": "B",
+      "title": "attribute insertion and extension",
+      "covers": {
+        "structs": [
+          "ATTRIBUTE_HEADER",
+          "RESIDENT_ATTRIBUTE"
+        ],
+        "transitions": [
+          "T-011",
+          "T-017"
+        ]
+      }
+    },
+    {
+      "id": "b-compression",
+      "tier": "B",
+      "title": "compression units",
+      "covers": {
+        "structs": [
+          "NON_RESIDENT_ATTRIBUTE"
+        ],
+        "transitions": [
+          "T-012"
+        ]
+      }
+    },
+    {
+      "id": "b-hardlink-rename",
+      "tier": "B",
+      "title": "hard links and renames",
+      "covers": {
+        "structs": [
+          "MFT_RECORD_HEADER",
+          "FILE_NAME_ATTRIBUTE"
+        ],
+        "transitions": [
+          "T-009",
+          "T-015"
+        ]
+      }
+    },
+    {
+      "id": "b-log-replay",
+      "tier": "B",
+      "title": "log replay and restart records",
+      "covers": {
+        "structs": [
+          "LOG_FRAME"
+        ],
+        "transitions": [
+          "T-013"
+        ]
+      }
+    },
+    {
+      "id": "b-crash-consistency",
+      "tier": "B",
+      "title": "crash-consistency transitions",
+      "covers": {
+        "structs": [
+          "MFT_RECORD_HEADER",
+          "LOG_FRAME"
+        ],
+        "transitions": [
+          "T-014",
+          "T-016"
+        ]
+      }
+    },
+    {
+      "id": "c-log-replay-protocol",
+      "tier": "C",
+      "title": "full log replay protocol",
+      "covers": {
+        "structs": [
+          "LOG_FRAME"
+        ],
+        "transitions": [
+          "T-013",
+          "T-016"
+        ]
+      }
+    },
+    {
+      "id": "c-usn-journal",
+      "tier": "C",
+      "title": "USN journal",
+      "covers": {
+        "structs": [
+          "USN_RECORD"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-secure-metadata",
+      "tier": "C",
+      "title": "secure metadata",
+      "covers": {
+        "structs": [],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-quotas",
+      "tier": "C",
+      "title": "quotas",
+      "covers": {
+        "structs": [
+          "QUOTA_RECORD"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-reparse-points",
+      "tier": "C",
+      "title": "reparse points",
+      "covers": {
+        "structs": [
+          "REPARSE_POINT"
+        ],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-txf",
+      "tier": "C",
+      "title": "transactional file system records",
+      "covers": {
+        "structs": [],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-efs-boundary",
+      "tier": "C",
+      "title": "encrypted file system metadata boundary",
+      "covers": {
+        "structs": [],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-integrity-streams",
+      "tier": "C",
+      "title": "integrity streams",
+      "covers": {
+        "structs": [],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-dedup",
+      "tier": "C",
+      "title": "deduplication chunk records",
+      "covers": {
+        "structs": [],
+        "transitions": []
+      }
+    },
+    {
+      "id": "c-version-matrix",
+      "tier": "C",
+      "title": "version/build matrix",
+      "covers": {
+        "structs": [
+          "SYS_INFO"
+        ],
+        "transitions": []
+      }
+    }
+  ]
+}

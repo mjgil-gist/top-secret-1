@@ -12,6 +12,311 @@
     "pending": 0,
     "total": 84
   },
+  "roadmap": {
+    "items": [
+      {
+        "claims_total": 27,
+        "claims_verified": 0,
+        "id": "a-boot-header",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "A",
+        "title": "boot/header and geometry"
+      },
+      {
+        "claims_total": 14,
+        "claims_verified": 14,
+        "id": "a-mft-record",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "MFT record headers"
+      },
+      {
+        "claims_total": 14,
+        "claims_verified": 14,
+        "id": "a-fixup",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "MFT fixup (update sequence array) rules"
+      },
+      {
+        "claims_total": 7,
+        "claims_verified": 7,
+        "id": "a-attribute-header",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "attribute headers"
+      },
+      {
+        "claims_total": 14,
+        "claims_verified": 14,
+        "id": "a-attribute-bodies",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "resident and non-resident attribute bodies"
+      },
+      {
+        "claims_total": 13,
+        "claims_verified": 0,
+        "id": "a-runlist",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "A",
+        "title": "runlists"
+      },
+      {
+        "claims_total": 7,
+        "claims_verified": 7,
+        "id": "a-attribute-list",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "attribute lists"
+      },
+      {
+        "claims_total": 11,
+        "claims_verified": 11,
+        "id": "a-file-name",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "file names"
+      },
+      {
+        "claims_total": 15,
+        "claims_verified": 15,
+        "id": "a-index",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "index roots and index allocation entries"
+      },
+      {
+        "claims_total": 3,
+        "claims_verified": 3,
+        "id": "a-bitmap",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "A",
+        "title": "bitmaps"
+      },
+      {
+        "claims_total": 14,
+        "claims_verified": 4,
+        "id": "a-metafile",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "A",
+        "title": "metafile layouts"
+      },
+      {
+        "claims_total": 4,
+        "claims_verified": 4,
+        "id": "b-allocation",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "B",
+        "title": "allocation and deallocation"
+      },
+      {
+        "claims_total": 11,
+        "claims_verified": 11,
+        "id": "b-btree-index",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "B",
+        "title": "B-tree index transitions"
+      },
+      {
+        "claims_total": 13,
+        "claims_verified": 13,
+        "id": "b-attribute-insert-extend",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "B",
+        "title": "attribute insertion and extension"
+      },
+      {
+        "claims_total": 11,
+        "claims_verified": 11,
+        "id": "b-compression",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "B",
+        "title": "compression units"
+      },
+      {
+        "claims_total": 27,
+        "claims_verified": 27,
+        "id": "b-hardlink-rename",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "B",
+        "title": "hard links and renames"
+      },
+      {
+        "claims_total": 7,
+        "claims_verified": 1,
+        "id": "b-log-replay",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "B",
+        "title": "log replay and restart records"
+      },
+      {
+        "claims_total": 22,
+        "claims_verified": 16,
+        "id": "b-crash-consistency",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "B",
+        "title": "crash-consistency transitions"
+      },
+      {
+        "claims_total": 8,
+        "claims_verified": 2,
+        "id": "c-log-replay-protocol",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "C",
+        "title": "full log replay protocol"
+      },
+      {
+        "claims_total": 13,
+        "claims_verified": 13,
+        "id": "c-usn-journal",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "C",
+        "title": "USN journal"
+      },
+      {
+        "claims_total": 0,
+        "claims_verified": 0,
+        "id": "c-secure-metadata",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "missing",
+        "tier": "C",
+        "title": "secure metadata"
+      },
+      {
+        "claims_total": 5,
+        "claims_verified": 5,
+        "id": "c-quotas",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "C",
+        "title": "quotas"
+      },
+      {
+        "claims_total": 3,
+        "claims_verified": 3,
+        "id": "c-reparse-points",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "covered",
+        "tier": "C",
+        "title": "reparse points"
+      },
+      {
+        "claims_total": 0,
+        "claims_verified": 0,
+        "id": "c-txf",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "missing",
+        "tier": "C",
+        "title": "transactional file system records"
+      },
+      {
+        "claims_total": 0,
+        "claims_verified": 0,
+        "id": "c-efs-boundary",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "missing",
+        "tier": "C",
+        "title": "encrypted file system metadata boundary"
+      },
+      {
+        "claims_total": 0,
+        "claims_verified": 0,
+        "id": "c-integrity-streams",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "missing",
+        "tier": "C",
+        "title": "integrity streams"
+      },
+      {
+        "claims_total": 0,
+        "claims_verified": 0,
+        "id": "c-dedup",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "missing",
+        "tier": "C",
+        "title": "deduplication chunk records"
+      },
+      {
+        "claims_total": 9,
+        "claims_verified": 0,
+        "id": "c-version-matrix",
+        "missing_structs": [],
+        "missing_transitions": [],
+        "status": "partial",
+        "tier": "C",
+        "title": "version/build matrix"
+      }
+    ],
+    "items_total": 28,
+    "tiers": {
+      "A": {
+        "covered": 8,
+        "missing": 0,
+        "partial": 3,
+        "total": 11
+      },
+      "B": {
+        "covered": 5,
+        "missing": 0,
+        "partial": 2,
+        "total": 7
+      },
+      "C": {
+        "covered": 3,
+        "missing": 5,
+        "partial": 2,
+        "total": 10
+      }
+    }
+  },
   "schema": {
     "declared_bytes": 1212,
     "known_bytes": 1212,

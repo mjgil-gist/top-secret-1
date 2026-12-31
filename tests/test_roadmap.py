@@ -47,11 +47,23 @@ class RoadmapMatrix(unittest.TestCase):
         self.assertEqual(set(roadmap["tiers"]), {"A", "B", "C"})
         self.assertEqual(roadmap["items_total"], len(roadmap["items"]))
 
-    def test_tier_a_items_are_covered(self) -> None:
+    def test_tier_a_items_have_no_missing_structs_or_transitions(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
         tier_a = [i for i in roadmap["items"] if i["tier"] == "A"]
         self.assertTrue(tier_a)
-        self.assertTrue(all(i["status"] == "covered" for i in tier_a), tier_a)
+        for item in tier_a:
+            self.assertEqual(item["missing_structs"], [], item["id"])
+            self.assertEqual(item["missing_transitions"], [], item["id"])
+            self.assertIn(item["status"], ("covered", "partial"), item["id"])
+            self.assertGreater(item["claims_total"], 0, item["id"])
+
+    def test_roadmap_status_is_partial_while_claims_unverified(self) -> None:
+        roadmap = dashboard.compute(ROOT)["roadmap"]
+        partial = [i["id"] for i in roadmap["items"] if i["status"] == "partial"]
+        self.assertTrue(partial)
+        for item in roadmap["items"]:
+            if item["status"] == "covered":
+                self.assertEqual(item["claims_verified"], item["claims_total"], item["id"])
 
     def test_missing_tier_c_features_are_reported_as_missing(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]

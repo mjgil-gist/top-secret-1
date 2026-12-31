@@ -218,6 +218,55 @@ def _claims(root: Path) -> dict:
     return report
 
 
+def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> dict:
+    """Coverage matrix over the roadmap surface declared in schema/roadmap.json."""
+    path = root / "schema" / "roadmap.json"
+    if not path.exists():
+        return {"items_total": 0, "items": [], "tiers": {}}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    claims = {r["claim_id"]: r for r in claims_mod.load_claims(root)}
+    items: list[dict] = []
+    for item in data.get("items", []):
+        covers = item.get("covers", {})
+        structs = covers.get("structs", [])
+        transitions = covers.get("transitions", [])
+        missing_structs = [s for s in structs if s not in struct_names]
+        missing_transitions = [t for t in transitions if t not in transition_ids]
+        claim_ids = [cid for cid in claims
+                     if cid.startswith("F-" + "") and any(
+                         cid.startswith("F-" + s + ".") for s in structs)]
+        claim_ids += [c for c in ("T-" + t for t in transitions) if c in claims]
+        verified = sum(1 for c in claim_ids if claims[c].get("status") == "verified")
+        if missing_structs or missing_transitions:
+            status = "missing" if not structs and not transitions else "partial"
+        elif claim_ids and verified < len(claim_ids):
+            status = "partial"
+        elif not claim_ids:
+            status = "missing"
+        else:
+            status = "covered"
+        items.append({
+            "id": item.get("id", ""),
+            "tier": item.get("tier", ""),
+            "title": item.get("title", ""),
+            "status": status,
+            "missing_structs": missing_structs,
+            "missing_transitions": missing_transitions,
+            "claims_verified": verified,
+            "claims_total": len(claim_ids),
+        })
+    tiers: dict[str, dict] = {}
+    for tier in ("A", "B", "C"):
+        members = [i for i in items if i["tier"] == tier]
+        tiers[tier] = {
+            "total": len(members),
+            "covered": sum(1 for i in members if i["status"] == "covered"),
+            "partial": sum(1 for i in members if i["status"] == "partial"),
+            "missing": sum(1 for i in members if i["status"] == "missing"),
+        }
+    return {"items_total": len(items), "items": items, "tiers": tiers}
+
+
 def compute(root: Path) -> dict:
     structs: list[idl.Struct] = []
     if (root / "schema").exists():
@@ -226,12 +275,19 @@ def compute(root: Path) -> dict:
         unknown_ids = sorted(r.get("id", "") for r in idl.load_unknowns(root))
     except idl.SchemaError:
         unknown_ids = []
+    transition_ids = set()
+    tpath = root / "schema" / "transitions.json"
+    if tpath.exists():
+        transition_ids = {t.get("id", "") for t in
+                          json.loads(tpath.read_text(encoding="utf-8")).get("transitions", [])}
+    struct_names = {s.name for s in structs}
     return {
         "schema": _schema_bytes(root, structs),
         "value_sets": _value_sets(root),
         "invariants": _invariants(root),
         "transitions": _transitions(root),
         "claims": _claims(root),
+        "roadmap": _roadmap(root, struct_names, transition_ids),
         "unknowns": {"count": len(unknown_ids), "ids": unknown_ids},
     }
 
