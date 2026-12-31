@@ -30,6 +30,16 @@
       "id": "T-007",
       "area": "SYS",
       "statement": "a system information record declares a non-zero unit count and a versioned signature"
+    },
+    {
+      "id": "T-008",
+      "area": "VOL",
+      "statement": "allocation marks the lowest free clusters used; deallocation frees them for reallocation"
+    },
+    {
+      "id": "T-009",
+      "area": "MFT",
+      "statement": "adding a link increments the record hard link count on an in-use record; removing the last link reports the record free"
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "note": "abstract Tier B transition fixture: bitmap allocation/deallocation and hard link add/remove; exercised by tests/test_tier_b_ops.py",
+  "transitions": [
+    "T-008",
+    "T-009"
+  ],
+  "tests": [
+    "test_tier_b_ops.BitmapTransitions",
+    "test_tier_b_ops.HardLinkTransitions"
+  ]
+}

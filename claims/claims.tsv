@@ -338,3 +338,5 @@ T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty paylo
 T-T-005	transition	T-005	T-005: an in-use mirror-table entry points at an attribute list inside the record envelope	unverified		
 T-T-006	transition	T-006	T-006: a log frame declares a non-empty payload within the frame capacity	unverified		
 T-T-007	transition	T-007	T-007: a system information record declares a non-zero unit count and a versioned signature	unverified		
+T-T-008	transition	T-008	T-008: allocation marks the lowest free clusters used; deallocation frees them for reallocation	unverified		
+T-T-009	transition	T-009	T-009: adding a link increments the record hard link count on an in-use record; removing the last link reports the record free	unverified		
