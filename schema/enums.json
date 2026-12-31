@@ -799,6 +799,20 @@
           "meaning": "SHA-1"
         }
       ]
+    },
+    {
+      "field": "LOG_RECORD_PAYLOAD.op_kind",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "write payload bytes at the target offset"
+        },
+        {
+          "raw": 1,
+          "meaning": "zero the target range"
+        }
+      ]
     }
   ]
 }

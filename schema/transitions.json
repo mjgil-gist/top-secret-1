@@ -115,6 +115,21 @@
       "id": "T-024",
       "area": "USN",
       "statement": "a USN journal accepts strictly increasing sequence numbers, filters by file reference and reason, and truncates below a retention USN"
+    },
+    {
+      "id": "T-025",
+      "area": "LOG",
+      "statement": "a redo payload record writes its payload or zeroes its target range when the crc and bounds check"
+    },
+    {
+      "id": "T-026",
+      "area": "INT",
+      "statement": "an integrity mismatch rejects the payload and a clean verify accepts it"
+    },
+    {
+      "id": "T-027",
+      "area": "EFS",
+      "statement": "an EFS record walk returns exactly the encrypted span after the header"
     }
   ]
 }

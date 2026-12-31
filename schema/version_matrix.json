@@ -71,7 +71,8 @@
         "TXF_TRANSACTION",
         "EFS_HEADER",
         "INTEGRITY_STREAM",
-        "DEDUP_CHUNK_RECORD"
+        "DEDUP_CHUNK_RECORD",
+        "LOG_RECORD_PAYLOAD"
       ]
     },
     {
@@ -128,8 +129,26 @@
         "TXF_TRANSACTION",
         "EFS_HEADER",
         "INTEGRITY_STREAM",
-        "DEDUP_CHUNK_RECORD"
+        "DEDUP_CHUNK_RECORD",
+        "LOG_RECORD_PAYLOAD"
       ]
+    }
+  ],
+  "builds": [
+    {
+      "build": 1000,
+      "major": 2,
+      "minor": 0
+    },
+    {
+      "build": 1001,
+      "major": 2,
+      "minor": 0
+    },
+    {
+      "build": 1002,
+      "major": 2,
+      "minor": 1
     }
   ]
 }

@@ -197,6 +197,13 @@ F-DEDUP_CHUNK_RECORD.chunk_offset	field	DEDUP_CHUNK_RECORD.chunk_offset	DEDUP_CH
 F-DEDUP_CHUNK_RECORD.chunk_length	field	DEDUP_CHUNK_RECORD.chunk_length	DEDUP_CHUNK_RECORD.chunk_length declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 F-DEDUP_CHUNK_RECORD.hash_algorithm	field	DEDUP_CHUNK_RECORD.hash_algorithm	DEDUP_CHUNK_RECORD.hash_algorithm declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 F-DEDUP_CHUNK_RECORD.hash_prefix	field	DEDUP_CHUNK_RECORD.hash_prefix	DEDUP_CHUNK_RECORD.hash_prefix declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+F-LOG_RECORD_PAYLOAD.op_kind	field	LOG_RECORD_PAYLOAD.op_kind	LOG_RECORD_PAYLOAD.op_kind declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.payload_length	field	LOG_RECORD_PAYLOAD.payload_length	LOG_RECORD_PAYLOAD.payload_length declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.target_offset	field	LOG_RECORD_PAYLOAD.target_offset	LOG_RECORD_PAYLOAD.target_offset declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.target_range_length	field	LOG_RECORD_PAYLOAD.target_range_length	LOG_RECORD_PAYLOAD.target_range_length declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.transaction_id	field	LOG_RECORD_PAYLOAD.transaction_id	LOG_RECORD_PAYLOAD.transaction_id declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.crc	field	LOG_RECORD_PAYLOAD.crc	LOG_RECORD_PAYLOAD.crc declared with provenance DOC	unverified		
+F-LOG_RECORD_PAYLOAD.reserved	field	LOG_RECORD_PAYLOAD.reserved	LOG_RECORD_PAYLOAD.reserved declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255	https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146
@@ -341,6 +348,8 @@ V-INTEGRITY_STREAM.checksum_type=1	enum	INTEGRITY_STREAM.checksum_type=1	INTEGRI
 V-INTEGRITY_STREAM.checksum_type=2	enum	INTEGRITY_STREAM.checksum_type=2	INTEGRITY_STREAM.checksum_type=2 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 V-DEDUP_CHUNK_RECORD.hash_algorithm=0	enum	DEDUP_CHUNK_RECORD.hash_algorithm=0	DEDUP_CHUNK_RECORD.hash_algorithm=0 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 V-DEDUP_CHUNK_RECORD.hash_algorithm=1	enum	DEDUP_CHUNK_RECORD.hash_algorithm=1	DEDUP_CHUNK_RECORD.hash_algorithm=1 means SHA-1	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
+V-LOG_RECORD_PAYLOAD.op_kind=0	enum	LOG_RECORD_PAYLOAD.op_kind=0	LOG_RECORD_PAYLOAD.op_kind=0 means write payload bytes at the target offset	unverified		
+V-LOG_RECORD_PAYLOAD.op_kind=1	enum	LOG_RECORD_PAYLOAD.op_kind=1	LOG_RECORD_PAYLOAD.op_kind=1 means zero the target range	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
@@ -459,3 +468,6 @@ T-T-021	transition	T-021	T-021: the encrypted metadata boundary spans the aligne
 T-T-022	transition	T-022	T-022: a chain record resolves from its header through the data attribute and runlist to a trailing index entry referencing the same record identity	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52934929253	https://github.com/mjgil-gist/top-secret-1/actions/runs/52939642698
 T-T-023	transition	T-023	T-023: replay applies committed transactions in LSN order and skips rolled-back or active ones	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52941657957	https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627
 T-T-024	transition	T-024	T-024: a USN journal accepts strictly increasing sequence numbers, filters by file reference and reason, and truncates below a retention USN	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52941657957	https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627
+T-T-025	transition	T-025	T-025: a redo payload record writes its payload or zeroes its target range when the crc and bounds check	unverified		
+T-T-026	transition	T-026	T-026: an integrity mismatch rejects the payload and a clean verify accepts it	unverified		
+T-T-027	transition	T-027	T-027: an EFS record walk returns exactly the encrypted span after the header	unverified		

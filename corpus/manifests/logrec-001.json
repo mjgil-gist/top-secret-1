@@ -1,0 +1,31 @@
+{
+  "fixture_id": "logrec-001",
+  "description": "abstract log redo payload fixture: write of 4 bytes at target offset 4, transaction 7, session seed 1",
+  "structure": "LOG_RECORD_PAYLOAD",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "LOG_RECORD_PAYLOAD"
+  },
+  "seed": 1,
+  "parameters": {
+    "op_kind": 0,
+    "payload_length": 4,
+    "target_offset": 4,
+    "target_range_length": 4,
+    "transaction_id": 7,
+    "crc": 0
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 32,
+      "sha256": "7d01aca2e77dbb1c5e37952c0edd3dedd5199acb0b5bc2c402fd3e76bb5b3a46",
+      "published": false
+    }
+  ]
+}

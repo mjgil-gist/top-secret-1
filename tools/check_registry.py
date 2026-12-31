@@ -38,6 +38,7 @@ STRUCT_AREA = {
     "VOLUME_INFO": "VOL",
     "MFT_ENTRY": "MFT",
     "LOG_FRAME": "LOG",
+    "LOG_RECORD_PAYLOAD": "LOG",
     "SYS_INFO": "SYS",
     "MFT_RECORD_HEADER": "MFT",
     "ATTRIBUTE_HEADER": "ATT",

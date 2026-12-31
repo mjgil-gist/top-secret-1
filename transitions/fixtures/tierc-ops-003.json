@@ -1,0 +1,13 @@
+{
+  "note": "abstract Tier C transition fixture: log redo payload application, integrity failure policy and EFS boundary walk; exercised by tests/test_tier_c_ops3.py",
+  "transitions": [
+    "T-025",
+    "T-026",
+    "T-027"
+  ],
+  "tests": [
+    "test_tier_c_ops3.LogRedoApplication",
+    "test_tier_c_ops3.IntegrityFailurePolicy",
+    "test_tier_c_ops3.EfsBoundaryWalk"
+  ]
+}

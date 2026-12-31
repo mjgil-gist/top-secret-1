@@ -283,3 +283,13 @@ struct DEDUP_CHUNK_RECORD @0x00 size 24 {
   0x0C   u32        hash_algorithm ; DOC  enumerated unsigned value set
   0x10   [u8; 8]    hash_prefix    ; DOC
 }
+
+struct LOG_RECORD_PAYLOAD @0x00 size 32 {
+  0x00   u16        op_kind              ; DOC  enumerated unsigned value set
+  0x02   u16        payload_length       ; DOC
+  0x04   u64        target_offset        ; DOC
+  0x0C   u64        target_range_length  ; DOC
+  0x14   u32        transaction_id       ; DOC
+  0x18   u32        crc                  ; DOC  folded sum over record and payload bytes
+  0x1C   u32        reserved             ; DOC  reserved region, zero-filled
+}

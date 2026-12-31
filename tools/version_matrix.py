@@ -59,6 +59,22 @@ def struct_supported(root: Path, major: int, minor: int, struct_name: str) -> bo
     return False
 
 
+def builds(root: Path) -> list[dict]:
+    """Return the build table declared by the version matrix."""
+    path = root / MATRIX_REL
+    if not path.exists():
+        raise VersionError(f"{MATRIX_REL} is missing")
+    return json.loads(path.read_text(encoding="utf-8")).get("builds", [])
+
+
+def build_version(root: Path, build: int) -> tuple[int, int] | None:
+    """Return (major, minor) for a build number, or None when unknown."""
+    for entry in builds(root):
+        if entry.get("build") == build:
+            return int(entry["major"]), int(entry["minor"])
+    return None
+
+
 def requires(root: Path, major: int, minor: int, feature: str) -> None:
     """Raise VersionError when the feature is not known or not supported."""
     if feature not in _known_features(root):

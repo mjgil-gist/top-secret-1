@@ -17,6 +17,16 @@ class EfsError(ValueError):
     """Raised when an EFS boundary header is not valid."""
 
 
+def walk(record: bytes) -> bytes:
+    """Return the encrypted span bytes of a record that starts with the header."""
+    start, end = span(record)
+    if end > len(record):
+        raise EfsError(
+            f"record of {len(record)} bytes is shorter than the encrypted span end {end}"
+        )
+    return record[start:end]
+
+
 def span(header: bytes) -> tuple[int, int]:
     """Return (start, end) of the encrypted span described by the header."""
     if len(header) < HEADER_SIZE:

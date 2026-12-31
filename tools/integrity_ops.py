@@ -62,6 +62,12 @@ def seal(header: bytes, payload: bytes) -> bytes:
     return bytes(out)
 
 
+def policy(header: bytes, payload: bytes, checksums: bytes) -> dict:
+    """Return the acceptance verdict for a payload against its checksums."""
+    findings = verify(header, payload, checksums)
+    return {"status": "reject" if findings else "accept", "findings": findings}
+
+
 def verify(header: bytes, payload: bytes, checksums: bytes) -> list[str]:
     """Return findings for length or per-chunk checksum mismatches."""
     checksum_type, checksum_size, chunk_size, stream_size = _fields(header)
