@@ -470,6 +470,39 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-B-OPS-004",
+      "statement": "Tier B transitions: rename replaces the UTF-16LE file name and updates name_length; replay stops before the first frame with a mismatched checksum and drops later frames",
+      "test_file": "tests/test_tier_b_ops4.py",
+      "tests": [
+        "test_tier_b_ops4.RenameTransitions.test_rename_replaces_the_name_and_updates_the_length",
+        "test_tier_b_ops4.RenameTransitions.test_rename_rejects_an_empty_name",
+        "test_tier_b_ops4.RenameTransitions.test_rename_rejects_a_name_longer_than_255_characters",
+        "test_tier_b_ops4.RenameTransitions.test_name_reads_the_declared_utf16_slice",
+        "test_tier_b_ops4.RenameTransitions.test_rename_keeps_the_header_fields_other_than_the_length",
+        "test_tier_b_ops4.CrashConsistencyReplay.test_verify_frame_accepts_a_frame_with_a_matching_checksum",
+        "test_tier_b_ops4.CrashConsistencyReplay.test_verify_frame_rejects_a_frame_with_a_bad_checksum",
+        "test_tier_b_ops4.CrashConsistencyReplay.test_replay_until_torn_stops_before_the_first_bad_frame",
+        "test_tier_b_ops4.CrashConsistencyReplay.test_replay_until_torn_applies_everything_when_all_frames_are_valid"
+      ],
+      "claims": [
+        "T-T-015",
+        "T-T-016"
+      ],
+      "red": {
+        "sha": "5abe10c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52889213984",
+        "outcome": "failure",
+        "failed_tests": 9
+      },
+      "green": {
+        "sha": "10c1a99",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52890502141",
+        "outcome": "success"
+      }
     }
   ]
 }
