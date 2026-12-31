@@ -1,0 +1,9 @@
+{
+  "note": "abstract cross-structure transition fixture: record -> attribute -> runlist -> index entry chain; exercised by tests/test_chain.py and tools/chain_check.py",
+  "transitions": [
+    "T-022"
+  ],
+  "tests": [
+    "test_chain.ChainFixture"
+  ]
+}

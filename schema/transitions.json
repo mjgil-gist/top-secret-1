@@ -100,6 +100,11 @@
       "id": "T-021",
       "area": "EFS",
       "statement": "the encrypted metadata boundary spans the aligned data length after the EFS header"
+    },
+    {
+      "id": "T-022",
+      "area": "MFT",
+      "statement": "a chain record resolves from its header through the data attribute and runlist to a trailing index entry referencing the same record identity"
     }
   ]
 }

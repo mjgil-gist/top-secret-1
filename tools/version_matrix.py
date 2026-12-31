@@ -51,6 +51,14 @@ def supports(root: Path, major: int, minor: int, feature: str) -> bool:
     return False
 
 
+def struct_supported(root: Path, major: int, minor: int, struct_name: str) -> bool:
+    """Return True when the declared version lists the struct."""
+    for entry in _load(root):
+        if entry.get("major") == major and entry.get("minor") == minor:
+            return struct_name in set(entry.get("structs", []))
+    return False
+
+
 def requires(root: Path, major: int, minor: int, feature: str) -> None:
     """Raise VersionError when the feature is not known or not supported."""
     if feature not in _known_features(root):

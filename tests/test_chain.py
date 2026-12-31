@@ -68,8 +68,9 @@ class ChainFixture(unittest.TestCase):
     def test_chain_check_reports_a_broken_index_reference(self) -> None:
         self.assertIsNotNone(chain_check)
         data = bytearray(reproduce_chain())
-        # the trailing INDEX_ENTRY starts at used_size - 16
-        used = int.from_bytes(data[0x26:0x28], "big")
+        # the trailing INDEX_ENTRY starts at used_size - 16; used_size sits at
+        # MFT_RECORD_HEADER.used_size = 0x18..0x1C
+        used = int.from_bytes(data[0x18:0x1C], "big")
         entry = used - 16
         data[entry] ^= 0xFF
         findings = chain_check.check_bytes(ROOT, bytes(data))
@@ -78,11 +79,11 @@ class ChainFixture(unittest.TestCase):
     def test_chain_check_reports_a_broken_runlist(self) -> None:
         self.assertIsNotNone(chain_check)
         data = bytearray(reproduce_chain())
-        # corrupt the runlist terminator (last byte of the runlist entry)
+        # corrupt the run header so the runlist decoder sees a truncated entry
         pos = chain_check.runlist_offset(ROOT, bytes(data))
-        data[pos] = 0x21
+        data[pos] = 0x00
         findings = chain_check.check_bytes(ROOT, bytes(data))
-        self.assertTrue(findings)
+        self.assertTrue(any("runlist" in f for f in findings), findings)
 
 
 class VersionMatrixStructs(unittest.TestCase):

@@ -1,0 +1,32 @@
+{
+  "fixture_id": "chain-001",
+  "description": "abstract cross-structure chain fixture: record header, fixup, data attribute with runlist and trailing index entry, session seed 1",
+  "structure": "MFT_RECORD_HEADER",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_chain.py",
+    "sha256": "d8b203b9e3d8b8250e418da015f7e53a609e7e8e5db40a59a89863dcef196e5c"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "MFT_RECORD_HEADER"
+  },
+  "seed": 1,
+  "parameters": {
+    "lsn": 1000,
+    "sequence_number": 1,
+    "record_index": 0,
+    "run_lengths": "8",
+    "first_lcn": 64,
+    "cluster_size": 1024,
+    "update_sequence": 4660
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 1024,
+      "sha256": "374069f01608cbf8ea35704764f51e24eb127c9df5aa3d7cd035d4aea901fbaf",
+      "published": false
+    }
+  ]
+}
