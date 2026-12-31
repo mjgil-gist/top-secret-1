@@ -150,6 +150,27 @@ F-INDEX_ROOT.collation_rule	field	INDEX_ROOT.collation_rule	INDEX_ROOT.collation
 F-INDEX_ROOT.index_entry_size	field	INDEX_ROOT.index_entry_size	INDEX_ROOT.index_entry_size declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 F-INDEX_ROOT.clusters_per_index_record	field	INDEX_ROOT.clusters_per_index_record	INDEX_ROOT.clusters_per_index_record declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 F-INDEX_ROOT.reserved	field	INDEX_ROOT.reserved	INDEX_ROOT.reserved declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+F-USN_RECORD.record_length	field	USN_RECORD.record_length	USN_RECORD.record_length declared with provenance DOC	unverified		
+F-USN_RECORD.major_version	field	USN_RECORD.major_version	USN_RECORD.major_version declared with provenance DOC	unverified		
+F-USN_RECORD.minor_version	field	USN_RECORD.minor_version	USN_RECORD.minor_version declared with provenance DOC	unverified		
+F-USN_RECORD.file_reference	field	USN_RECORD.file_reference	USN_RECORD.file_reference declared with provenance DOC	unverified		
+F-USN_RECORD.parent_reference	field	USN_RECORD.parent_reference	USN_RECORD.parent_reference declared with provenance DOC	unverified		
+F-USN_RECORD.usn	field	USN_RECORD.usn	USN_RECORD.usn declared with provenance DOC	unverified		
+F-USN_RECORD.timestamp	field	USN_RECORD.timestamp	USN_RECORD.timestamp declared with provenance DOC	unverified		
+F-USN_RECORD.reason	field	USN_RECORD.reason	USN_RECORD.reason declared with provenance DOC	unverified		
+F-USN_RECORD.source_info	field	USN_RECORD.source_info	USN_RECORD.source_info declared with provenance DOC	unverified		
+F-USN_RECORD.security_id	field	USN_RECORD.security_id	USN_RECORD.security_id declared with provenance DOC	unverified		
+F-USN_RECORD.file_attributes	field	USN_RECORD.file_attributes	USN_RECORD.file_attributes declared with provenance DOC	unverified		
+F-USN_RECORD.file_name_length	field	USN_RECORD.file_name_length	USN_RECORD.file_name_length declared with provenance DOC	unverified		
+F-USN_RECORD.file_name_offset	field	USN_RECORD.file_name_offset	USN_RECORD.file_name_offset declared with provenance DOC	unverified		
+F-REPARSE_POINT.reparse_tag	field	REPARSE_POINT.reparse_tag	REPARSE_POINT.reparse_tag declared with provenance DOC	unverified		
+F-REPARSE_POINT.reparse_data_length	field	REPARSE_POINT.reparse_data_length	REPARSE_POINT.reparse_data_length declared with provenance DOC	unverified		
+F-REPARSE_POINT.reserved	field	REPARSE_POINT.reserved	REPARSE_POINT.reserved declared with provenance DOC	unverified		
+F-QUOTA_RECORD.owner_security_id	field	QUOTA_RECORD.owner_security_id	QUOTA_RECORD.owner_security_id declared with provenance DOC	unverified		
+F-QUOTA_RECORD.quota_limit	field	QUOTA_RECORD.quota_limit	QUOTA_RECORD.quota_limit declared with provenance DOC	unverified		
+F-QUOTA_RECORD.quota_used	field	QUOTA_RECORD.quota_used	QUOTA_RECORD.quota_used declared with provenance DOC	unverified		
+F-QUOTA_RECORD.flags	field	QUOTA_RECORD.flags	QUOTA_RECORD.flags declared with provenance DOC	unverified		
+F-QUOTA_RECORD.reserved	field	QUOTA_RECORD.reserved	QUOTA_RECORD.reserved declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -267,6 +288,18 @@ V-MFT_META_LAYOUT.flags=2	enum	MFT_META_LAYOUT.flags=2	MFT_META_LAYOUT.flags=2 m
 V-INDEX_ROOT.collation_rule=1	enum	INDEX_ROOT.collation_rule=1	INDEX_ROOT.collation_rule=1 means binary collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 V-INDEX_ROOT.collation_rule=2	enum	INDEX_ROOT.collation_rule=2	INDEX_ROOT.collation_rule=2 means file name collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 V-INDEX_ROOT.collation_rule=3	enum	INDEX_ROOT.collation_rule=3	INDEX_ROOT.collation_rule=3 means unicode string collation	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+V-USN_RECORD.reason=1	enum	USN_RECORD.reason=1	USN_RECORD.reason=1 means data overwrite	unverified		
+V-USN_RECORD.reason=2	enum	USN_RECORD.reason=2	USN_RECORD.reason=2 means data extend	unverified		
+V-USN_RECORD.reason=256	enum	USN_RECORD.reason=256	USN_RECORD.reason=256 means file create	unverified		
+V-USN_RECORD.reason=512	enum	USN_RECORD.reason=512	USN_RECORD.reason=512 means file delete	unverified		
+V-USN_RECORD.reason=4096	enum	USN_RECORD.reason=4096	USN_RECORD.reason=4096 means rename old name	unverified		
+V-USN_RECORD.reason=8192	enum	USN_RECORD.reason=8192	USN_RECORD.reason=8192 means rename new name	unverified		
+V-REPARSE_POINT.reparse_tag=2684354563	enum	REPARSE_POINT.reparse_tag=2684354563	REPARSE_POINT.reparse_tag=2684354563 means mount point	unverified		
+V-REPARSE_POINT.reparse_tag=2684354572	enum	REPARSE_POINT.reparse_tag=2684354572	REPARSE_POINT.reparse_tag=2684354572 means symbolic link	unverified		
+V-REPARSE_POINT.reparse_tag=2147483659	enum	REPARSE_POINT.reparse_tag=2147483659	REPARSE_POINT.reparse_tag=2147483659 means other reparse point	unverified		
+V-QUOTA_RECORD.flags=0	enum	QUOTA_RECORD.flags=0	QUOTA_RECORD.flags=0 means no flags set	unverified		
+V-QUOTA_RECORD.flags=1	enum	QUOTA_RECORD.flags=1	QUOTA_RECORD.flags=1 means quota window enabled	unverified		
+V-QUOTA_RECORD.flags=2	enum	QUOTA_RECORD.flags=2	QUOTA_RECORD.flags=2 means quota limit exceeded	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -344,6 +377,13 @@ I-INV-IDX-010	invariant	INV-IDX-010	INV-IDX-010: index root attr_type belongs to
 I-INV-IDX-011	invariant	INV-IDX-011	INV-IDX-011: index entry size is a power of two of at least the index entry width	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 I-INV-IDX-012	invariant	INV-IDX-012	INV-IDX-012: collation rule belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
 I-INV-IDX-013	invariant	INV-IDX-013	INV-IDX-013: clusters per index record is non-zero and reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947	https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650
+I-INV-USN-001	invariant	INV-USN-001	INV-USN-001: USN record reason belongs to the enumerated value set	unverified		
+I-INV-USN-002	invariant	INV-USN-002	INV-USN-002: USN record declares major version 2 and minor version 0	unverified		
+I-INV-USN-003	invariant	INV-USN-003	INV-USN-003: USN record name length is non-zero and the name starts after the record	unverified		
+I-INV-RPR-001	invariant	INV-RPR-001	INV-RPR-001: reparse tag belongs to the enumerated value set	unverified		
+I-INV-RPR-002	invariant	INV-RPR-002	INV-RPR-002: reparse data length is non-zero and reserved is zero-filled	unverified		
+I-INV-QTA-001	invariant	INV-QTA-001	INV-QTA-001: quota flags belong to the enumerated value set	unverified		
+I-INV-QTA-002	invariant	INV-QTA-002	INV-QTA-002: quota used does not exceed quota limit and reserved is zero-filled	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

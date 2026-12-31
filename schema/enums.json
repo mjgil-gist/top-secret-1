@@ -637,6 +637,72 @@
           "meaning": "unicode string collation"
         }
       ]
+    },
+    {
+      "field": "USN_RECORD.reason",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 1,
+          "meaning": "data overwrite"
+        },
+        {
+          "raw": 2,
+          "meaning": "data extend"
+        },
+        {
+          "raw": 256,
+          "meaning": "file create"
+        },
+        {
+          "raw": 512,
+          "meaning": "file delete"
+        },
+        {
+          "raw": 4096,
+          "meaning": "rename old name"
+        },
+        {
+          "raw": 8192,
+          "meaning": "rename new name"
+        }
+      ]
+    },
+    {
+      "field": "REPARSE_POINT.reparse_tag",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 2684354563,
+          "meaning": "mount point"
+        },
+        {
+          "raw": 2684354572,
+          "meaning": "symbolic link"
+        },
+        {
+          "raw": 2147483659,
+          "meaning": "other reparse point"
+        }
+      ]
+    },
+    {
+      "field": "QUOTA_RECORD.flags",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "quota window enabled"
+        },
+        {
+          "raw": 2,
+          "meaning": "quota limit exceeded"
+        }
+      ]
     }
   ]
 }

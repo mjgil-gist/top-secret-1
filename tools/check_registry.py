@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import idl  # noqa: E402
 
 INV_RE = re.compile(r"^INV-([A-Z]{3})-(\d{3})$")
-AREAS = {"HDR", "IDX", "REC", "MFT", "RUN", "LOG", "VOL", "SYS", "ATT"}
+AREAS = {"HDR", "IDX", "REC", "MFT", "RUN", "LOG", "VOL", "SYS", "ATT", "USN", "RPR", "QTA"}
 TIERS = {"A", "B", "C"}
 
 # Declared structures and the invariant area they belong to.
@@ -48,6 +48,9 @@ STRUCT_AREA = {
     "INDEX_ENTRY": "IDX",
     "INDEX_ALLOCATION_HEADER": "IDX",
     "INDEX_ROOT": "IDX",
+    "USN_RECORD": "USN",
+    "REPARSE_POINT": "RPR",
+    "QUOTA_RECORD": "QTA",
     "BITMAP": "VOL",
     "MFT_META_LAYOUT": "MFT",
 }

@@ -76,3 +76,10 @@ INV-IDX-010	IDX	A	index root attr_type belongs to the attribute type value set	t
 INV-IDX-011	IDX	A	index entry size is a power of two of at least the index entry width	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
 INV-IDX-012	IDX	A	collation rule belongs to the enumerated value set	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
 INV-IDX-013	IDX	B	clusters per index record is non-zero and reserved bytes are zero-filled	tools/check_index_root_invariants.py	corpus/manifests/iroot-001.json	DOC
+INV-USN-001	USN	A	USN record reason belongs to the enumerated value set	tools/check_tierc_invariants.py	corpus/manifests/usn-001.json	DOC
+INV-USN-002	USN	A	USN record declares major version 2 and minor version 0	tools/check_tierc_invariants.py	corpus/manifests/usn-001.json	DOC
+INV-USN-003	USN	B	USN record name length is non-zero and the name starts after the record	tools/check_tierc_invariants.py	corpus/manifests/usn-001.json	DOC
+INV-RPR-001	RPR	A	reparse tag belongs to the enumerated value set	tools/check_tierc_invariants.py	corpus/manifests/rpr-001.json	DOC
+INV-RPR-002	RPR	A	reparse data length is non-zero and reserved is zero-filled	tools/check_tierc_invariants.py	corpus/manifests/rpr-001.json	DOC
+INV-QTA-001	QTA	A	quota flags belong to the enumerated value set	tools/check_tierc_invariants.py	corpus/manifests/qta-001.json	DOC
+INV-QTA-002	QTA	A	quota used does not exceed quota limit and reserved is zero-filled	tools/check_tierc_invariants.py	corpus/manifests/qta-001.json	DOC

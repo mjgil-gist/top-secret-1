@@ -176,11 +176,16 @@ def check_manifest(path: Path, root: Path, structs: list[idl.Struct]) -> list[st
             "--seed",
             str(manifest["seed"]),
         ]
+        if gen_path.name == "generate_generic.py":
+            cmd += ["--struct", str(manifest.get("structure", ""))]
         for key, value in sorted(params.items()):
             flag = PARAM_FLAGS.get(key)
             if flag is None:
-                findings.append(f"{rel}: unknown generator parameter {key!r}")
-                continue
+                if gen_path.name == "generate_generic.py":
+                    flag = "--" + key.replace("_", "-")
+                else:
+                    findings.append(f"{rel}: unknown generator parameter {key!r}")
+                    continue
             cmd += [flag, str(value)]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         if proc.returncode != 0:

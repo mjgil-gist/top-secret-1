@@ -212,3 +212,33 @@ struct INDEX_ROOT @0x00 size 16 {
   0x0C   u8         clusters_per_index_record ; DOC
   0x0D   [u8; 3]    reserved                 ; DOC  reserved region, zero-filled
 }
+
+struct USN_RECORD @0x00 size 60 {
+  0x00   u32        record_length    ; DOC
+  0x04   u16        major_version    ; DOC
+  0x06   u16        minor_version    ; DOC
+  0x08   u64        file_reference   ; DOC
+  0x10   u64        parent_reference ; DOC
+  0x18   u64        usn              ; DOC
+  0x20   u64        timestamp        ; DOC
+  0x28   u32        reason           ; DOC  enumerated unsigned value set
+  0x2C   u32        source_info      ; DOC
+  0x30   u32        security_id      ; DOC
+  0x34   u32        file_attributes  ; DOC
+  0x38   u16        file_name_length ; DOC
+  0x3A   u16        file_name_offset ; DOC
+}
+
+struct REPARSE_POINT @0x00 size 8 {
+  0x00   u32        reparse_tag         ; DOC  enumerated unsigned value set
+  0x04   u16        reparse_data_length ; DOC
+  0x06   u16        reserved            ; DOC  reserved region, zero-filled
+}
+
+struct QUOTA_RECORD @0x00 size 28 {
+  0x00   u32        owner_security_id ; DOC
+  0x04   u64        quota_limit       ; DOC
+  0x0C   u64        quota_used        ; DOC
+  0x14   u32        flags             ; DOC  enumerated unsigned value set
+  0x18   u32        reserved          ; DOC  reserved region, zero-filled
+}

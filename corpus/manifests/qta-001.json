@@ -1,0 +1,29 @@
+{
+  "fixture_id": "qta-001",
+  "description": "abstract quota record fixture: enabled quota, limit 1 MiB, used 4 KiB, session seed 1",
+  "structure": "QUOTA_RECORD",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "QUOTA_RECORD"
+  },
+  "seed": 1,
+  "parameters": {
+    "owner_security_id": 256,
+    "quota_limit": 1048576,
+    "quota_used": 4096,
+    "flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 28,
+      "sha256": "023d8b7c3ed0cadc8fc5dad06d6e4f9d8cb944c522f415c38ecffdf5bd7a974e",
+      "published": false
+    }
+  ]
+}

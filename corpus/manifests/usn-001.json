@@ -1,0 +1,38 @@
+{
+  "fixture_id": "usn-001",
+  "description": "abstract USN record fixture: file create reason, 60-byte record, session seed 1",
+  "structure": "USN_RECORD",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "USN_RECORD"
+  },
+  "seed": 1,
+  "parameters": {
+    "record_length": 60,
+    "major_version": 2,
+    "minor_version": 0,
+    "file_reference": 5,
+    "parent_reference": 4,
+    "usn": 1000,
+    "timestamp": 500,
+    "reason": 256,
+    "source_info": 0,
+    "security_id": 256,
+    "file_attributes": 32,
+    "file_name_length": 10,
+    "file_name_offset": 60
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 60,
+      "sha256": "714bd27ce08eb2be81442016a67e14b2a1a97a4c87fd81e2562cede4cc990659",
+      "published": false
+    }
+  ]
+}

@@ -54,8 +54,11 @@ def reproduce(root: Path, manifest_path: Path, param_flags: dict[str, str]) -> b
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / "fixture.bin"
         cmd = [sys.executable, str(gen), "--out", str(out), "--seed", str(manifest["seed"])]
+        generic = gen.name == "generate_generic.py"
+        if generic:
+            cmd += ["--struct", str(manifest.get("structure", ""))]
         for key, value in sorted(manifest["parameters"].items()):
-            flag = param_flags.get(key)
+            flag = param_flags.get(key) or ("--" + key.replace("_", "-") if generic else None)
             if flag is not None:
                 cmd += [flag, str(value)]
         proc = subprocess.run(cmd, capture_output=True, text=True)

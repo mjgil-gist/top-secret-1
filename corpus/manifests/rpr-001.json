@@ -1,0 +1,27 @@
+{
+  "fixture_id": "rpr-001",
+  "description": "abstract reparse point fixture: symbolic link tag, 12 data bytes, session seed 1",
+  "structure": "REPARSE_POINT",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "REPARSE_POINT"
+  },
+  "seed": 1,
+  "parameters": {
+    "reparse_tag": 2684354572,
+    "reparse_data_length": 12
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 8,
+      "sha256": "a2435a1b4235d25b519908cc75b3f601d5806143f6dd34ca6839dd9272492c0f",
+      "published": false
+    }
+  ]
+}
