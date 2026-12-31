@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 29
+Entries: 30
 
 ## ATTRIBUTE-BODY-001
 
@@ -518,3 +518,30 @@ Entries: 29
   - `test_tier_c_ops6.IntegrityPropagation.test_walk_rejects_a_record_shorter_than_the_declared_checksums`
   - `test_tier_c_ops6.StrictDocumentCheck.test_strict_reports_a_stale_tdd_document`
   - `test_tier_c_ops6.StrictDocumentCheck.test_strict_is_clean_on_the_repository`
+
+## TIER-C-OPS-007
+
+- statement: Tier C depth 3: security descriptor validation (offsets in record, enumerated control, non-zero SDS id, SDS table lookup), TxF state machine (state/outcome consistency, active-only transitions), reparse resolve (symlink target, mount point none, trailing bytes rejected), version matrix resolve by version/build
+- test file: `tests/test_tier_c_ops7.py`
+- tests: 18
+- red: 763babe `https://github.com/mjgil-gist/top-secret-1/actions/runs/53009290667` (failure)
+- green: 5f06fea `https://github.com/mjgil-gist/top-secret-1/actions/runs/53014275544` (success)
+- claims: 4
+  - `test_tier_c_ops7.SecureMetadataOps.test_validate_accepts_a_well_formed_descriptor`
+  - `test_tier_c_ops7.SecureMetadataOps.test_validate_rejects_an_offset_past_the_record`
+  - `test_tier_c_ops7.SecureMetadataOps.test_validate_rejects_an_owner_that_overlaps_the_header`
+  - `test_tier_c_ops7.SecureMetadataOps.test_validate_rejects_an_unknown_control_value`
+  - `test_tier_c_ops7.SecureMetadataOps.test_validate_rejects_a_zero_sds_id`
+  - `test_tier_c_ops7.SecureMetadataOps.test_sds_table_lookup_returns_the_descriptor_by_id`
+  - `test_tier_c_ops7.TxfStateMachine.test_a_committed_outcome_matches_the_committed_state`
+  - `test_tier_c_ops7.TxfStateMachine.test_a_state_outcome_mismatch_is_reported`
+  - `test_tier_c_ops7.TxfStateMachine.test_active_state_with_active_outcome_is_consistent`
+  - `test_tier_c_ops7.TxfStateMachine.test_rolled_back_state_requires_the_rolled_back_outcome`
+  - `test_tier_c_ops7.TxfStateMachine.test_a_zero_isolation_level_is_serializable_and_accepted`
+  - `test_tier_c_ops7.TxfStateMachine.test_transition_matrix_allows_only_active_to_committed_or_rolled_back`
+  - `test_tier_c_ops7.ReparseResolve.test_resolve_returns_the_target_of_a_symlink`
+  - `test_tier_c_ops7.ReparseResolve.test_resolve_returns_none_for_a_mount_point`
+  - `test_tier_c_ops7.ReparseResolve.test_resolve_rejects_a_trailing_byte_record`
+  - `test_tier_c_ops7.VersionResolution.test_resolve_returns_the_features_of_a_declared_version`
+  - `test_tier_c_ops7.VersionResolution.test_resolve_returns_an_empty_tuple_for_an_undeclared_version`
+  - `test_tier_c_ops7.VersionResolution.test_resolve_by_build_uses_the_build_table`
