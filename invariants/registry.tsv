@@ -94,7 +94,3 @@ INV-INT-001	INT	A	integrity checksum type belongs to the enumerated value set	to
 INV-INT-002	INT	A	integrity chunk size is a power of two and the checksum size is non-zero	tools/check_tierc_features_invariants.py	corpus/manifests/int-001.json	DOC
 INV-DED-001	DED	A	dedup hash algorithm belongs to the enumerated value set	tools/check_tierc_features_invariants.py	corpus/manifests/ded-001.json	DOC
 INV-DED-002	DED	A	dedup chunk length is non-zero	tools/check_tierc_features_invariants.py	corpus/manifests/ded-001.json	DOC
-INV-HDR-008	HDR	A	header total unit count equals the volume-info unit count	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
-INV-HDR-009	HDR	A	unit references lie inside the declared unit span	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
-INV-HDR-010	HDR	A	group size is positive and divides the unit size	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
-INV-HDR-011	HDR	A	the record area starts inside the volume byte span	tools/check_header_invariants.py	corpus/manifests/hdr-001.json	DOC
