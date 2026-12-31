@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 31
+Entries: 32
 
 ## ATTRIBUTE-BODY-001
 
@@ -225,6 +225,19 @@ Entries: 31
   - `test_mft_header.MftRecordHeaderGrammar.test_fixture_signature_and_bounds`
   - `test_mft_header.MftRecordHeaderGrammar.test_flags_are_enumerated`
   - `test_mft_header.MftRecordHeaderGrammar.test_header_invariant_tool_passes`
+
+## ROADMAP-GAP-REPORT-001
+
+- statement: roadmap items declare gaps naming semantics they still lack beyond their covered fixture flow; the dashboard reports per-item and per-tier gap counts plus gaps_total, and strict surfaces the gap total as an incompleteness finding
+- test file: `tests/test_gap_report.py`
+- tests: 5
+- red: f42ab96 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53023990394` (failure)
+- green: bd0256b `https://github.com/mjgil-gist/top-secret-1/actions/runs/53030196965` (success)
+  - `test_gap_report.GapReport.test_every_roadmap_item_declares_a_gap_list`
+  - `test_gap_report.GapReport.test_tier_c_items_declare_their_unimplemented_semantics`
+  - `test_gap_report.GapReport.test_dashboard_reports_gap_counts_and_items`
+  - `test_gap_report.GapReport.test_gaps_do_not_change_covered_status`
+  - `test_gap_report.GapReport.test_strict_surfaces_declared_gaps`
 
 ## ROADMAP-GATE-AND-TDD-INDEX-001
 

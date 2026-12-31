@@ -1526,6 +1526,32 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53020007632",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "ROADMAP-GAP-REPORT-001",
+      "statement": "roadmap items declare gaps naming semantics they still lack beyond their covered fixture flow; the dashboard reports per-item and per-tier gap counts plus gaps_total, and strict surfaces the gap total as an incompleteness finding",
+      "test_file": "tests/test_gap_report.py",
+      "tests": [
+        "test_gap_report.GapReport.test_every_roadmap_item_declares_a_gap_list",
+        "test_gap_report.GapReport.test_tier_c_items_declare_their_unimplemented_semantics",
+        "test_gap_report.GapReport.test_dashboard_reports_gap_counts_and_items",
+        "test_gap_report.GapReport.test_gaps_do_not_change_covered_status",
+        "test_gap_report.GapReport.test_strict_surfaces_declared_gaps"
+      ],
+      "claims": [],
+      "red": {
+        "sha": "f42ab96",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53023990394",
+        "outcome": "failure",
+        "failed_tests": 5
+      },
+      "green": {
+        "sha": "bd0256b",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53030196965",
+        "outcome": "success"
+      }
     }
   ]
 }
