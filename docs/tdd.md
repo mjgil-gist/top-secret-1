@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 26
+Entries: 27
 
 ## ATTRIBUTE-BODY-001
 
@@ -225,6 +225,21 @@ Entries: 26
   - `test_mft_header.MftRecordHeaderGrammar.test_fixture_signature_and_bounds`
   - `test_mft_header.MftRecordHeaderGrammar.test_flags_are_enumerated`
   - `test_mft_header.MftRecordHeaderGrammar.test_header_invariant_tool_passes`
+
+## ROADMAP-GATE-AND-TDD-INDEX-001
+
+- statement: roadmap covered status requires a fixture-level flow for every struct the item names, and docs/tdd.md is a deterministic index rendered from reports/tdd-evidence.json with a staleness check
+- test file: `tests/test_roadmap_gate_and_tdd_index.py`
+- tests: 7
+- red: d848db2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52987327902` (failure)
+- green: 557a246 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52990897905` (success)
+  - `test_roadmap_gate_and_tdd_index.FixtureGateInStatus.test_every_covered_item_is_covered_by_fixture`
+  - `test_roadmap_gate_and_tdd_index.FixtureGateInStatus.test_tiers_report_zero_fixture_missing`
+  - `test_roadmap_gate_and_tdd_index.FixtureGateInStatus.test_a_struct_without_a_flow_is_not_reported_covered`
+  - `test_roadmap_gate_and_tdd_index.TddIndexDocument.test_tdd_document_exists_and_lists_every_entry`
+  - `test_roadmap_gate_and_tdd_index.TddIndexDocument.test_render_is_deterministic`
+  - `test_roadmap_gate_and_tdd_index.TddIndexDocument.test_check_detects_a_stale_document`
+  - `test_roadmap_gate_and_tdd_index.TddIndexDocument.test_check_passes_on_the_repository`
 
 ## ROADMAP-MATRIX-001
 
