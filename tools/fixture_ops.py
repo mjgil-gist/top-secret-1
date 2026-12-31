@@ -403,6 +403,41 @@ def dedup_flow(root: Path) -> dict:
     }
 
 
+def geometry_flow(root: Path) -> dict:
+    """Check the pinned header geometry against the pinned volume-info geometry."""
+    import geometry_ops
+
+    import check_header_invariants
+    import check_volume_invariants
+
+    header = check_header_invariants._reproduce(
+        root, root / "corpus" / "manifests" / "hdr-001.json")
+    volume = check_volume_invariants._reproduce(
+        root, root / "corpus" / "manifests" / "vol-001.json")
+    from layout import View
+
+    header_struct = _struct_named(root, "HEADER")
+    volume_struct = _struct_named(root, "VOLUME_INFO")
+    header_view = View(header_struct, header, root=root)
+    volume_view = View(volume_struct, volume, root=root)
+    summary = geometry_ops.geometry(header_view, volume_view)
+    return {
+        "total_units": summary["total_units"],
+        "unit_count": summary["unit_count"],
+        "logical_unit": summary["logical_unit"],
+        "findings": len(geometry_ops.check(header_view, volume_view)),
+    }
+
+
+def _struct_named(root: Path, name: str):
+    import idl
+
+    structs, errors = idl.load_schema(root)
+    if errors:
+        raise ValueError("; ".join(errors))
+    return next(s for s in structs if s.name == name)
+
+
 def sys_version_flow(root: Path) -> dict:
     return {
         "major": _field(root, FIXTURES["sys_version"], "version_major"),

@@ -100,6 +100,69 @@ def check_inv_hdr_007(view: View) -> list[str]:
     return []
 
 
+def _volume_view(view: View):
+    """Reproduce the pinned volume-info fixture beside the header view."""
+    import check_volume_invariants
+
+    data = check_volume_invariants._reproduce(
+        view.root, view.root / "corpus" / "manifests" / "vol-001.json")
+    override = getattr(view, "volume_override", None)
+    if override is not None:
+        data = override
+    return View(_volume_struct(view), data, root=view.root)
+
+
+def _volume_struct(view: View):
+    import idl
+
+    structs, errors = idl.load_schema(view.root)
+    if errors:
+        raise ValueError("; ".join(errors))
+    return next(s for s in structs if s.name == "VOLUME_INFO")
+
+
+def _geometry_findings(view: View) -> list[str]:
+    import geometry_ops
+
+    return geometry_ops.check(view, _volume_view(view))
+
+
+def check_inv_hdr_008(view: View) -> list[str]:
+    """header total unit count equals the volume-info unit count."""
+    findings: list[str] = []
+    for item in _geometry_findings(view):
+        if "total_units" in item:
+            findings.append(f"INV-HDR-008: {item}")
+    return findings
+
+
+def check_inv_hdr_009(view: View) -> list[str]:
+    """unit references lie inside the declared unit span."""
+    findings: list[str] = []
+    for item in _geometry_findings(view):
+        if "lies outside the declared unit span" in item:
+            findings.append(f"INV-HDR-009: {item}")
+    return findings
+
+
+def check_inv_hdr_010(view: View) -> list[str]:
+    """group size is positive and divides the unit size."""
+    findings: list[str] = []
+    for item in _geometry_findings(view):
+        if "group_size" in item:
+            findings.append(f"INV-HDR-010: {item}")
+    return findings
+
+
+def check_inv_hdr_011(view: View) -> list[str]:
+    """the record area starts inside the volume byte span."""
+    findings: list[str] = []
+    for item in _geometry_findings(view):
+        if "record_offset" in item:
+            findings.append(f"INV-HDR-011: {item}")
+    return findings
+
+
 CHECKS = {
     "INV-HDR-001": check_inv_hdr_001,
     "INV-HDR-002": check_inv_hdr_002,
@@ -108,6 +171,10 @@ CHECKS = {
     "INV-HDR-005": check_inv_hdr_005,
     "INV-HDR-006": check_inv_hdr_006,
     "INV-HDR-007": check_inv_hdr_007,
+    "INV-HDR-008": check_inv_hdr_008,
+    "INV-HDR-009": check_inv_hdr_009,
+    "INV-HDR-010": check_inv_hdr_010,
+    "INV-HDR-011": check_inv_hdr_011,
 }
 
 from invariant_runner import enumerated, reproduce  # noqa: E402
