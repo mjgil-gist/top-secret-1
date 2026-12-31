@@ -1,0 +1,461 @@
+# TDD evidence index
+
+Generated from `reports/tdd-evidence.json` by `tools/tdd_index.py`. Each entry
+records the Windows GitHub Actions run where the new tests failed before the
+implementation (red) and the run where the suite passed after it (green).
+Do not edit by hand; regenerate with the tool.
+
+Entries: 26
+
+## ATTRIBUTE-BODY-001
+
+- statement: resident (8-byte) and non-resident (64-byte) attribute body grammar with bounds/enumeration invariants and runlist decoding
+- test file: `tests/test_attribute_body.py`
+- tests: 9
+- red: 9fdf78e `https://github.com/mjgil-gist/top-secret-1/actions/runs/52857695213` (failure)
+- green: 62f0528 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52860265987` (success)
+- claims: 22
+  - `test_attribute_body.AttributeBodyGrammar.test_resident_body_declared`
+  - `test_attribute_body.AttributeBodyGrammar.test_non_resident_body_declared`
+  - `test_attribute_body.AttributeBodyGrammar.test_resident_fixture_bounds`
+  - `test_attribute_body.AttributeBodyGrammar.test_non_resident_fixture_bounds`
+  - `test_attribute_body.AttributeBodyGrammar.test_runlist_decodes_dense_and_sparse_entries`
+  - `test_attribute_body.AttributeBodyGrammar.test_runlist_rejects_missing_terminator`
+  - `test_attribute_body.AttributeBodyGrammar.test_runlist_rejects_truncated_entry`
+  - `test_attribute_body.AttributeBodyGrammar.test_runlist_tracks_negative_delta`
+  - `test_attribute_body.AttributeBodyGrammar.test_invariant_tools_pass`
+
+## ATTRIBUTE-HEADER-001
+
+- statement: attribute header grammar: 16-byte ATTRIBUTE_HEADER, enumerated attr_type and flags, resident flag rule, name offset rule
+- test file: `tests/test_attribute_header.py`
+- tests: 5
+- red: 60e7f45 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52852777403` (failure)
+- green: 8be4ae4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52855587786` (success)
+- claims: 33
+  - `test_attribute_header.AttributeHeaderGrammar.test_struct_declared_with_expected_fields`
+  - `test_attribute_header.AttributeHeaderGrammar.test_fixture_bounds_and_types`
+  - `test_attribute_header.AttributeHeaderGrammar.test_enumerated_type_and_flags`
+  - `test_attribute_header.AttributeHeaderGrammar.test_name_offset_rule`
+  - `test_attribute_header.AttributeHeaderGrammar.test_invariant_tool_passes`
+
+## BITMAP-META-001
+
+- statement: BITMAP (8 bytes) and MFT_META_LAYOUT (16 bytes) grammar with enumerated metafile index, flags and power-of-two size invariants
+- test file: `tests/test_bitmap_meta.py`
+- tests: 7
+- red: 66acff1 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52874665493` (failure)
+- green: 7448d93 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867` (success)
+- claims: 32
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_struct_declared`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_meta_layout_struct_declared`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_fixture_bounds`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_bitmap_flag_enumerated`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_meta_fixture_bounds`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_meta_enums`
+  - `test_bitmap_meta.BitmapAndMetaGrammar.test_invariant_tool_passes`
+
+## CHAIN-AND-VERSION-MATRIX-001
+
+- statement: cross-structure chain fixture (record header, fixup, data attribute with runlist, trailing index entry referencing the record) verified by chain_check, and per-structure version support in the version matrix
+- test file: `tests/test_chain.py`
+- tests: 8
+- red: d749e6d `https://github.com/mjgil-gist/top-secret-1/actions/runs/52934929253` (failure)
+- green: c9fb1e4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52939642698` (success)
+- claims: 1
+  - `test_chain.ChainFixture.test_manifest_and_generator_exist`
+  - `test_chain.ChainFixture.test_chain_length_and_manifest_hash`
+  - `test_chain.ChainFixture.test_chain_check_passes_on_the_fixture`
+  - `test_chain.ChainFixture.test_chain_check_reports_a_broken_index_reference`
+  - `test_chain.ChainFixture.test_chain_check_reports_a_broken_runlist`
+  - `test_chain.VersionMatrixStructs.test_every_schema_struct_is_declared_by_version_2_0`
+  - `test_chain.VersionMatrixStructs.test_unknown_struct_is_not_supported`
+  - `test_chain.VersionMatrixStructs.test_version_1_0_declares_only_the_foundation_structs`
+
+## FILE-NAME-ATTR-LIST-001
+
+- statement: FILE_NAME_ATTRIBUTE (66 bytes) and ATTRIBUTE_LIST_ENTRY (26 bytes) grammar with enumerated flags/namespaces and bounds invariants
+- test file: `tests/test_file_name_attr_list.py`
+- tests: 7
+- red: 73bfd16 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278` (failure)
+- green: f7a9da7 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556` (success)
+- claims: 34
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_struct_declared`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_struct_declared`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_fixture_bounds`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_file_name_enumerated_fields`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_fixture_bounds`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_attribute_list_type_matches_attribute_header_enum`
+  - `test_file_name_attr_list.FileNameAndAttrListGrammar.test_invariant_tool_passes`
+
+## FIX-FIXUP-001
+
+- statement: update-sequence (fixup) rules: verify accepts a well-formed array and rejects corrupted tails, wrong counts and overrunning arrays; apply restores the saved sector tails
+- test file: `tests/test_fixup.py`
+- tests: 6
+- red: 0e740bd `https://github.com/mjgil-gist/top-secret-1/actions/runs/52839353567` (failure)
+- green: ff5f51c `https://github.com/mjgil-gist/top-secret-1/actions/runs/52841165486` (success)
+  - `test_fixup.FixupRules.test_verify_accepts_a_well_formed_update_sequence_array`
+  - `test_fixup.FixupRules.test_verify_rejects_a_corrupted_sector_tail`
+  - `test_fixup.FixupRules.test_verify_rejects_a_count_that_does_not_match_the_sector_count`
+  - `test_fixup.FixupRules.test_verify_rejects_an_array_that_does_not_fit_the_record`
+  - `test_fixup.FixupRules.test_apply_restores_the_saved_sector_tails`
+  - `test_fixup.FixupRules.test_apply_restores_four_sector_record`
+
+## FIXTURE-OPS-001
+
+- statement: fixture-level operations over the pinned manifests: bitmap allocate/free of the whole volume, USN record append and lookup, log frame verification/replay report and quota charge-to-limit refusal
+- test file: `tests/test_fixture_ops.py`
+- tests: 6
+- red: a563e4b `https://github.com/mjgil-gist/top-secret-1/actions/runs/52962543535` (failure)
+- green: 5b4d79c `https://github.com/mjgil-gist/top-secret-1/actions/runs/52965075270` (success)
+- claims: 4
+  - `test_fixture_ops.FixtureOperations.test_generate_reproduces_the_pinned_fixture_bytes`
+  - `test_fixture_ops.FixtureOperations.test_bitmap_flow_allocates_and_frees_the_whole_volume`
+  - `test_fixture_ops.FixtureOperations.test_usn_flow_appends_the_pinned_record_and_queries_it`
+  - `test_fixture_ops.FixtureOperations.test_log_flow_reports_the_pinned_frame_checksum_state`
+  - `test_fixture_ops.FixtureOperations.test_quota_flow_charges_up_to_the_limit_and_refuses_past_it`
+  - `test_fixture_ops.FixtureOperations.test_flows_are_declared_for_every_pinned_fixture_family`
+
+## FIXTURE-ROADMAP-001
+
+- statement: fixture-level flows for the remaining roadmap items (header geometry, attribute list, index root + allocation block fixup, metafile layout, security descriptor, reparse point, transaction outcome, EFS span, integrity verdict, dedup match, system version fields) and the dashboard fixture_missing per-tier gate
+- test file: `tests/test_fixture_ops_roadmap.py`
+- tests: 14
+- red: 1184e89 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182` (failure)
+- green: 0ffc218 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017` (success)
+- claims: 11
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_header_flow_reads_the_pinned_geometry`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_attribute_list_flow_reads_the_pinned_entry`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_index_root_flow_reads_the_pinned_root_and_block`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_metafile_flow_reads_the_pinned_layout`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_secure_flow_reads_the_pinned_descriptor`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_reparse_flow_reads_the_pinned_point`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_txf_flow_returns_the_active_outcome`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_efs_flow_returns_the_encrypted_span`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_integrity_flow_verifies_a_payload_with_the_pinned_header`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_dedup_flow_checks_the_pinned_record_against_its_chunk`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_sys_version_flow_maps_the_pinned_version`
+  - `test_fixture_ops_roadmap.RemainingFixtureFlows.test_new_flows_are_named`
+  - `test_fixture_ops_roadmap.FixtureCoverageGate.test_dashboard_reports_fixture_missing_per_tier`
+  - `test_fixture_ops_roadmap.FixtureCoverageGate.test_no_roadmap_item_is_missing_a_fixture_flow`
+
+## FIXTURE-TIERB-001
+
+- statement: fixture-level Tier B flows over pinned manifests: index insert/split, resident attribute append, two-sector fixup verify, runlist decode of the pinned geometry, rename + hard link, and dashboard fixture coverage per roadmap item
+- test file: `tests/test_fixture_ops_tierb.py`
+- tests: 7
+- red: 4c0cfaa `https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416` (failure)
+- green: 8380b83 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866` (success)
+- claims: 5
+  - `test_fixture_ops_tierb.FixtureLevelTierB.test_index_flow_inserts_a_clone_and_splits_the_node`
+  - `test_fixture_ops_tierb.FixtureLevelTierB.test_attribute_flow_appends_the_declared_value_length`
+  - `test_fixture_ops_tierb.FixtureLevelTierB.test_fixup_flow_verifies_the_header_fixture_sectors`
+  - `test_fixture_ops_tierb.FixtureLevelTierB.test_runlist_flow_decodes_the_idx_entry_geometry`
+  - `test_fixture_ops_tierb.FixtureLevelTierB.test_tier_b_flows_are_named`
+  - `test_fixture_ops_tierb.RoadmapDerivation.test_dashboard_reports_fixture_coverage_per_roadmap_item`
+  - `test_fixture_ops_tierb.RoadmapDerivation.test_tier_b_items_have_fixture_level_flows`
+
+## INDEX-GRAMMAR-001
+
+- statement: INDEX_ENTRY (16 bytes) and INDEX_ALLOCATION_HEADER (24 bytes) grammar with enumerated flags, block signature and fixup verification
+- test file: `tests/test_index_grammar.py`
+- tests: 6
+- red: 36cd35f `https://github.com/mjgil-gist/top-secret-1/actions/runs/52867364419` (failure)
+- green: 39ed4d5 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52870444115` (success)
+- claims: 18
+  - `test_index_grammar.IndexGrammar.test_index_entry_struct_declared`
+  - `test_index_grammar.IndexGrammar.test_index_block_struct_declared`
+  - `test_index_grammar.IndexGrammar.test_index_entry_fixture_bounds`
+  - `test_index_grammar.IndexGrammar.test_index_entry_flags_enumerated`
+  - `test_index_grammar.IndexGrammar.test_index_block_fixture_signature_and_fixup`
+  - `test_index_grammar.IndexGrammar.test_invariant_tool_passes`
+
+## INDEX-ROOT-ATTR-INSERT-001
+
+- statement: INDEX_ROOT (16-byte) grammar with enumerated collation rule and invariant checks; attribute record insertion eight-byte aligned inside the MFT attribute area
+- test file: `tests/test_tier_b_ops5.py`
+- tests: 8
+- red: 0323737 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52893131947` (failure)
+- green: a5cae32 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650` (success)
+- claims: 13
+  - `test_tier_b_ops5.IndexRootGrammar.test_index_root_struct_declared`
+  - `test_tier_b_ops5.IndexRootGrammar.test_index_root_enumerated_fields`
+  - `test_tier_b_ops5.IndexRootGrammar.test_index_root_fixture_passes_invariant_tool`
+  - `test_tier_b_ops5.AttributeInsertion.test_insert_appends_the_attribute_at_the_used_size_offset`
+  - `test_tier_b_ops5.AttributeInsertion.test_insert_aligns_the_new_attribute_to_eight_bytes`
+  - `test_tier_b_ops5.AttributeInsertion.test_insert_rejects_a_record_that_is_not_eight_byte_aligned`
+  - `test_tier_b_ops5.AttributeInsertion.test_insert_rejects_a_record_that_would_overrun_the_allocation`
+  - `test_tier_b_ops5.AttributeInsertion.test_insert_rejects_a_record_length_below_the_attribute_header`
+
+## INVARIANT-API-001
+
+- statement: unified invariant API: every registry invariant id maps to an executable check that passes on its pinned fixture and reports a finding on a mutated input
+- test file: `tests/test_invariant_api.py`
+- tests: 4
+- red: 3e12fe2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895` (failure)
+- green: fb01c04 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689` (success)
+- claims: 95
+  - `test_invariant_api.InvariantApi.test_every_registry_invariant_is_mapped`
+  - `test_invariant_api.InvariantApi.test_every_mapped_invariant_passes_on_its_pinned_fixture`
+  - `test_invariant_api.InvariantApi.test_unknown_id_is_rejected`
+  - `test_invariant_api.InvariantApi.test_negative_case_is_reported`
+
+## LOG-FIXTURE-CRC-001
+
+- statement: the LOG_FRAME crc is computed over the final frame bytes (reserved zero-filled first) so the pinned log-001 fixture verifies and replays under the replay checksum rule
+- test file: `tests/test_log_fixture_crc.py`
+- tests: 3
+- red: 932b53c `https://github.com/mjgil-gist/top-secret-1/actions/runs/52967417937` (failure)
+- green: df48594 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52969644906` (success)
+  - `test_log_fixture_crc.LogFixtureChecksum.test_pinned_log_frame_passes_checksum_verification`
+  - `test_log_fixture_crc.LogFixtureChecksum.test_pinned_log_frame_replays_completely`
+  - `test_log_fixture_crc.LogFixtureChecksum.test_fixture_flow_reports_a_valid_frame`
+
+## MFT-RECORD-HEADER-001
+
+- statement: MFT record header grammar: 48-byte struct MFT_RECORD_HEADER, enumerated flags, fixup-verified two-sector record fixture
+- test file: `tests/test_mft_header.py`
+- tests: 5
+- red: 9eb9298 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790` (failure)
+- green: 061a801 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910` (success)
+- claims: 24
+  - `test_mft_header.MftRecordHeaderGrammar.test_struct_declared_with_expected_fields`
+  - `test_mft_header.MftRecordHeaderGrammar.test_fixture_is_a_fixup_verified_record`
+  - `test_mft_header.MftRecordHeaderGrammar.test_fixture_signature_and_bounds`
+  - `test_mft_header.MftRecordHeaderGrammar.test_flags_are_enumerated`
+  - `test_mft_header.MftRecordHeaderGrammar.test_header_invariant_tool_passes`
+
+## ROADMAP-MATRIX-001
+
+- statement: roadmap coverage matrix: schema/roadmap.json declares Tier A/B/C roadmap items with the structs and transitions each expects; the dashboard derives covered/partial/missing status and verified-claim ratios
+- test file: `tests/test_roadmap.py`
+- tests: 7
+- red: 6658b31 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52902697893` (failure)
+- green: 8a865ed `https://github.com/mjgil-gist/top-secret-1/actions/runs/52906624331` (success)
+  - `test_roadmap.RoadmapMatrix.test_roadmap_file_declares_all_three_tiers`
+  - `test_roadmap.RoadmapMatrix.test_roadmap_items_are_well_formed`
+  - `test_roadmap.RoadmapMatrix.test_dashboard_reports_roadmap_section`
+  - `test_roadmap.RoadmapMatrix.test_tier_a_items_have_no_missing_structs_or_transitions`
+  - `test_roadmap.RoadmapMatrix.test_missing_tier_c_features_are_reported_as_missing`
+  - `test_roadmap.RoadmapMatrix.test_unverified_claims_count_against_coverage`
+  - `test_roadmap.RoadmapMatrix.test_roadmap_status_is_partial_while_claims_unverified`
+
+## SCAFFOLD-CLAIM-VERIFY-001
+
+- statement: verification of the remaining scaffold claims: every open field offset/size/type/provenance, enumerated meaning and operational transition compared against claims/expected_surface.json, with mutation-detection tests
+- test file: `tests/test_claim_checks.py`
+- tests: 5
+- red: d1a3f78 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52922369255` (failure)
+- green: 859a8f4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146` (success)
+- claims: 135
+  - `test_claim_checks.ClaimVerification.test_expected_surface_snapshot_exists`
+  - `test_claim_checks.ClaimVerification.test_all_scaffold_claims_verify`
+  - `test_claim_checks.ClaimVerification.test_verify_reports_a_mutated_field_offset`
+  - `test_claim_checks.ClaimVerification.test_verify_reports_a_mutated_enum_meaning`
+  - `test_claim_checks.ClaimVerification.test_verified_claim_ids_cover_every_open_claim`
+
+## TIER-B-OPS-001
+
+- statement: Tier B transitions: bitmap allocation/deallocation (first-free search, no-space and invalid-index errors) and MFT record hard link add/remove
+- test file: `tests/test_tier_b_ops.py`
+- tests: 13
+- red: 5a74749 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504` (failure)
+- green: a0a724a `https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653` (success)
+- claims: 2
+  - `test_tier_b_ops.BitmapTransitions.test_allocate_returns_first_free_clusters_and_marks_them`
+  - `test_tier_b_ops.BitmapTransitions.test_deallocate_frees_the_clusters_for_reallocation`
+  - `test_tier_b_ops.BitmapTransitions.test_allocate_raises_when_the_bitmap_is_full`
+  - `test_tier_b_ops.BitmapTransitions.test_deallocate_rejects_a_cluster_that_is_already_free`
+  - `test_tier_b_ops.BitmapTransitions.test_deallocate_rejects_an_out_of_range_cluster`
+  - `test_tier_b_ops.BitmapTransitions.test_allocate_rejects_a_cluster_count_that_does_not_fit_the_data`
+  - `test_tier_b_ops.BitmapTransitions.test_free_clusters_ignores_trailing_padding_bits`
+  - `test_tier_b_ops.HardLinkTransitions.test_add_link_increments_the_hard_link_count`
+  - `test_tier_b_ops.HardLinkTransitions.test_remove_link_decrements_and_reports_the_last_link`
+  - `test_tier_b_ops.HardLinkTransitions.test_remove_link_on_a_multi_link_record_is_not_last`
+  - `test_tier_b_ops.HardLinkTransitions.test_remove_link_rejects_a_record_without_links`
+  - `test_tier_b_ops.HardLinkTransitions.test_add_link_rejects_a_record_that_is_not_an_in_use_record`
+  - `test_tier_b_ops.HardLinkTransitions.test_link_count_round_trips_through_the_header_offset`
+
+## TIER-B-OPS-002
+
+- statement: Tier B transitions: index node insertion in file-reference order, duplicate/full rejection, median split; resident attribute value extension inside the record envelope
+- test file: `tests/test_tier_b_ops2.py`
+- tests: 11
+- red: dae1d15 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52882437400` (failure)
+- green: 0c9eae4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52884703620` (success)
+- claims: 2
+  - `test_tier_b_ops2.IndexTransitions.test_insert_keeps_entries_sorted_by_file_reference`
+  - `test_tier_b_ops2.IndexTransitions.test_insert_rejects_a_duplicate_file_reference`
+  - `test_tier_b_ops2.IndexTransitions.test_insert_raises_when_the_node_is_full`
+  - `test_tier_b_ops2.IndexTransitions.test_split_returns_two_halves_and_the_median_separator`
+  - `test_tier_b_ops2.IndexTransitions.test_split_keeps_the_last_entry_of_the_left_half_flagged`
+  - `test_tier_b_ops2.IndexTransitions.test_insert_then_split_round_trips_all_keys`
+  - `test_tier_b_ops2.AttributeExtensionTransitions.test_append_grows_the_value_length_and_writes_the_bytes`
+  - `test_tier_b_ops2.AttributeExtensionTransitions.test_append_past_the_record_length_is_rejected`
+  - `test_tier_b_ops2.AttributeExtensionTransitions.test_append_to_a_non_resident_attribute_is_rejected`
+  - `test_tier_b_ops2.AttributeExtensionTransitions.test_value_reads_the_declared_slice`
+  - `test_tier_b_ops2.AttributeExtensionTransitions.test_append_keeps_the_record_length_unchanged`
+
+## TIER-B-OPS-003
+
+- statement: Tier B transitions: compression unit alignment rules and unit mapping, log replay ordering with duplicate rejection and restart point, torn-sector fixup rejection
+- test file: `tests/test_tier_b_ops3.py`
+- tests: 13
+- red: b773586 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52886377194` (failure)
+- green: 63f9238 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52887473098` (success)
+- claims: 3
+  - `test_tier_b_ops3.CompressionUnitRules.test_unit_size_is_cluster_size_shifted_by_the_compression_unit`
+  - `test_tier_b_ops3.CompressionUnitRules.test_validate_accepts_runs_aligned_to_the_compression_unit`
+  - `test_tier_b_ops3.CompressionUnitRules.test_validate_rejects_a_dense_run_not_aligned_to_the_unit`
+  - `test_tier_b_ops3.CompressionUnitRules.test_validate_rejects_a_sparse_run_not_aligned_to_the_unit`
+  - `test_tier_b_ops3.CompressionUnitRules.test_map_units_expands_runs_to_unit_granularity`
+  - `test_tier_b_ops3.CompressionUnitRules.test_map_units_rejects_an_unaligned_run`
+  - `test_tier_b_ops3.LogReplayRules.test_replay_orders_frames_by_log_sequence_number`
+  - `test_tier_b_ops3.LogReplayRules.test_replay_rejects_a_duplicate_log_sequence_number`
+  - `test_tier_b_ops3.LogReplayRules.test_restart_point_is_the_last_checkpoint_marker`
+  - `test_tier_b_ops3.LogReplayRules.test_restart_point_is_zero_without_a_checkpoint_marker`
+  - `test_tier_b_ops3.LogReplayRules.test_frames_since_a_checkpoint_returns_later_frames_only`
+  - `test_tier_b_ops3.LogReplayRules.test_a_frame_shorter_than_the_header_is_rejected`
+  - `test_tier_b_ops3.TornSectorRejection.test_torn_sector_tail_is_rejected_by_fixup`
+
+## TIER-B-OPS-004
+
+- statement: Tier B transitions: rename replaces the UTF-16LE file name and updates name_length; replay stops before the first frame with a mismatched checksum and drops later frames
+- test file: `tests/test_tier_b_ops4.py`
+- tests: 9
+- red: 5abe10c `https://github.com/mjgil-gist/top-secret-1/actions/runs/52889213984` (failure)
+- green: 10c1a99 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52890502141` (success)
+- claims: 2
+  - `test_tier_b_ops4.RenameTransitions.test_rename_replaces_the_name_and_updates_the_length`
+  - `test_tier_b_ops4.RenameTransitions.test_rename_rejects_an_empty_name`
+  - `test_tier_b_ops4.RenameTransitions.test_rename_rejects_a_name_longer_than_255_characters`
+  - `test_tier_b_ops4.RenameTransitions.test_name_reads_the_declared_utf16_slice`
+  - `test_tier_b_ops4.RenameTransitions.test_rename_keeps_the_header_fields_other_than_the_length`
+  - `test_tier_b_ops4.CrashConsistencyReplay.test_verify_frame_accepts_a_frame_with_a_matching_checksum`
+  - `test_tier_b_ops4.CrashConsistencyReplay.test_verify_frame_rejects_a_frame_with_a_bad_checksum`
+  - `test_tier_b_ops4.CrashConsistencyReplay.test_replay_until_torn_stops_before_the_first_bad_frame`
+  - `test_tier_b_ops4.CrashConsistencyReplay.test_replay_until_torn_applies_everything_when_all_frames_are_valid`
+
+## TIER-C-DESCRIPTORS-001
+
+- statement: Tier C descriptors: USN_RECORD (60 bytes), REPARSE_POINT (8 bytes), QUOTA_RECORD (28 bytes) with enumerated reasons/tags/flags and invariant checks
+- test file: `tests/test_tier_c_descriptors.py`
+- tests: 5
+- red: e98bb5a `https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211` (failure)
+- green: cab36bf `https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241` (success)
+- claims: 40
+  - `test_tier_c_descriptors.TierCDescriptors.test_usn_record_declared`
+  - `test_tier_c_descriptors.TierCDescriptors.test_reparse_point_declared`
+  - `test_tier_c_descriptors.TierCDescriptors.test_quota_record_declared`
+  - `test_tier_c_descriptors.TierCDescriptors.test_enumerations_declared`
+  - `test_tier_c_descriptors.TierCDescriptors.test_fixtures_pass_invariant_tool`
+
+## TIER-C-FEATURES-001
+
+- statement: Tier C feature descriptors: SECURITY_DESCRIPTOR (16), TXF_TRANSACTION (24), EFS_HEADER (16), INTEGRITY_STREAM (16), DEDUP_CHUNK_RECORD (24) with enumerated fields and invariant checks
+- test file: `tests/test_tier_c_features2.py`
+- tests: 4
+- red: 82329b8 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921` (failure)
+- green: 4e328f2 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374` (success)
+- claims: 52
+  - `test_tier_c_features2.TierCFeatureDescriptors.test_structs_declared_with_expected_fields`
+  - `test_tier_c_features2.TierCFeatureDescriptors.test_enums_declared`
+  - `test_tier_c_features2.TierCFeatureDescriptors.test_fixtures_pass_invariant_tool`
+  - `test_tier_c_features2.TierCFeatureDescriptors.test_roadmap_items_are_no_longer_missing`
+
+## TIER-C-OPS-001
+
+- statement: Tier C operational semantics: transaction outcome from replayed log frames, integrity-stream chunk checksums (CRC-32C / SHA-256), dedup chunk digest prefix matching, EFS boundary span and the version/build feature matrix
+- test file: `tests/test_tier_c_ops.py`
+- tests: 20
+- red: 1f254ce `https://github.com/mjgil-gist/top-secret-1/actions/runs/52928315828` (failure)
+- green: c8e5a00 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52932427832` (success)
+- claims: 4
+  - `test_tier_c_ops.TransactionReplay.test_committed_transaction_outcome`
+  - `test_tier_c_ops.TransactionReplay.test_rolled_back_transaction_outcome`
+  - `test_tier_c_ops.TransactionReplay.test_active_transaction_has_no_closing_frame`
+  - `test_tier_c_ops.TransactionReplay.test_outcome_ignores_frames_before_the_transaction_lsn`
+  - `test_tier_c_ops.TransactionReplay.test_a_torn_frame_stops_the_replay_before_the_closing_frame`
+  - `test_tier_c_ops.IntegrityStreams.test_crc32c_of_known_vector`
+  - `test_tier_c_ops.IntegrityStreams.test_verify_chunks_accepts_matching_sha256_chunks`
+  - `test_tier_c_ops.IntegrityStreams.test_verify_chunks_reports_a_mutated_payload`
+  - `test_tier_c_ops.IntegrityStreams.test_verify_rejects_a_payload_length_mismatch`
+  - `test_tier_c_ops.IntegrityStreams.test_checksum_type_none_produces_no_chunks_and_no_findings`
+  - `test_tier_c_ops.DedupChunks.test_sha256_chunk_hash_matches_the_digest_prefix`
+  - `test_tier_c_ops.DedupChunks.test_a_different_chunk_does_not_match`
+  - `test_tier_c_ops.DedupChunks.test_sha1_algorithm_is_honoured`
+  - `test_tier_c_ops.DedupChunks.test_unknown_hash_algorithm_is_reported`
+  - `test_tier_c_ops.EfsBoundary.test_boundary_span_starts_after_the_header`
+  - `test_tier_c_ops.EfsBoundary.test_span_rejects_an_unaligned_data_length`
+  - `test_tier_c_ops.EfsBoundary.test_span_rejects_a_wrong_marker`
+  - `test_tier_c_ops.VersionMatrix.test_matrix_declares_tiers_for_supported_versions`
+  - `test_tier_c_ops.VersionMatrix.test_supports_lookup`
+  - `test_tier_c_ops.VersionMatrix.test_requires_rejects_an_unsupported_feature`
+
+## TIER-C-OPS-002
+
+- statement: Tier C operational depth: replay applies committed transactions in LSN order (skipping rolled-back/active, stopping at torn frames, rejecting duplicate ids) and the USN journal enforces increasing sequence numbers with file-reference/reason filtering and retention truncation
+- test file: `tests/test_tier_c_ops2.py`
+- tests: 11
+- red: a8ae972 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52941657957` (failure)
+- green: 5cea4c7 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52944370627` (success)
+- claims: 2
+  - `test_tier_c_ops2.ReplayApplication.test_committed_transactions_are_applied_in_lsn_order`
+  - `test_tier_c_ops2.ReplayApplication.test_rolled_back_transactions_are_skipped`
+  - `test_tier_c_ops2.ReplayApplication.test_active_transactions_are_not_applied`
+  - `test_tier_c_ops2.ReplayApplication.test_a_torn_frame_prevents_later_transactions_from_applying`
+  - `test_tier_c_ops2.ReplayApplication.test_duplicate_transaction_ids_are_rejected`
+  - `test_tier_c_ops2.UsnJournalOps.test_append_requires_a_strictly_increasing_usn`
+  - `test_tier_c_ops2.UsnJournalOps.test_by_file_reference_returns_only_matching_records`
+  - `test_tier_c_ops2.UsnJournalOps.test_reason_filter_selects_file_create_records`
+  - `test_tier_c_ops2.UsnJournalOps.test_truncate_drops_records_below_the_retention_usn`
+  - `test_tier_c_ops2.UsnJournalOps.test_a_record_with_a_bad_length_is_rejected`
+  - `test_tier_c_ops2.StructConstants.test_usn_record_offsets_match_the_schema`
+
+## TIER-C-OPS-003
+
+- statement: Tier C: LOG_RECORD_PAYLOAD redo record grammar and application (write payload / zero range with crc and bounds checks), integrity failure policy verdict, EFS boundary walk and build->version table
+- test file: `tests/test_tier_c_ops3.py`
+- tests: 15
+- red: 9ecfffb `https://github.com/mjgil-gist/top-secret-1/actions/runs/52947191219` (failure)
+- green: 7d73ec8 `https://github.com/mjgil-gist/top-secret-1/actions/runs/52951853325` (success)
+- claims: 15
+  - `test_tier_c_ops3.LogRecordPayloadGrammar.test_struct_declared_with_expected_fields`
+  - `test_tier_c_ops3.LogRecordPayloadGrammar.test_op_kind_is_enumerated`
+  - `test_tier_c_ops3.LogRecordPayloadGrammar.test_fixture_passes_invariant_tool`
+  - `test_tier_c_ops3.LogRedoApplication.test_write_payload_overwrites_the_target_range`
+  - `test_tier_c_ops3.LogRedoApplication.test_zero_payload_zeroes_the_target_range`
+  - `test_tier_c_ops3.LogRedoApplication.test_payload_length_mismatch_is_rejected`
+  - `test_tier_c_ops3.LogRedoApplication.test_out_of_bounds_range_is_rejected`
+  - `test_tier_c_ops3.LogRedoApplication.test_bad_crc_is_rejected`
+  - `test_tier_c_ops3.LogRedoApplication.test_apply_sequence_applies_records_in_transaction_order`
+  - `test_tier_c_ops3.IntegrityFailurePolicy.test_policy_reports_reject_on_a_checksum_mismatch`
+  - `test_tier_c_ops3.EfsBoundaryWalk.test_walk_returns_the_encrypted_span_bytes`
+  - `test_tier_c_ops3.EfsBoundaryWalk.test_walk_rejects_a_record_shorter_than_the_span`
+  - `test_tier_c_ops3.BuildTable.test_build_status_map_resolves_a_build_to_its_version`
+  - `test_tier_c_ops3.BuildTable.test_unknown_build_is_not_resolved`
+  - `test_tier_c_ops3.BuildTable.test_every_build_entry_declares_a_version_in_the_matrix`
+
+## TIER-C-OPS-004
+
+- statement: Tier C operations: quota charge/credit/enforce and usage ratio on QUOTA_RECORD, reparse point target and symlink check on REPARSE_POINT, USN journal serialization round-trip and atomic redo application
+- test file: `tests/test_tier_c_ops4.py`
+- tests: 14
+- red: b818e8a `https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887` (failure)
+- green: 6ce4ece `https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032` (success)
+- claims: 4
+  - `test_tier_c_ops4.QuotaEnforcement.test_charge_within_limit_updates_quota_used`
+  - `test_tier_c_ops4.QuotaEnforcement.test_charge_over_limit_is_denied_and_leaves_the_record_unchanged`
+  - `test_tier_c_ops4.QuotaEnforcement.test_credit_releases_usage_never_below_zero`
+  - `test_tier_c_ops4.QuotaEnforcement.test_exceeded_flag_is_set_when_a_charge_crosses_the_limit`
+  - `test_tier_c_ops4.QuotaEnforcement.test_usage_ratio_and_limit_checks`
+  - `test_tier_c_ops4.ReparsePointTargets.test_target_returns_the_declared_reparse_data`
+  - `test_tier_c_ops4.ReparsePointTargets.test_target_rejects_a_short_record`
+  - `test_tier_c_ops4.ReparsePointTargets.test_is_symlink_matches_the_symbolic_link_tag`
+  - `test_tier_c_ops4.ReparsePointTargets.test_reserved_bytes_must_be_zero`
+  - `test_tier_c_ops4.UsnJournalPersistence.test_journal_round_trips_through_bytes`
+  - `test_tier_c_ops4.UsnJournalPersistence.test_journal_loader_rejects_a_truncated_buffer`
+  - `test_tier_c_ops4.UsnJournalPersistence.test_restored_journal_still_enforces_increasing_usn`
+  - `test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_returns_the_result_of_every_record`
+  - `test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_leaves_the_target_unchanged_on_failure`

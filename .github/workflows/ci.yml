@@ -36,6 +36,8 @@ jobs:
         run: python3 tools/check_claims.py
       - name: TDD evidence gate
         run: python3 tools/check_evidence.py
+      - name: TDD index document gate
+        run: python3 tools/tdd_index.py --check
       - name: Header invariant checks
         run: python3 tools/check_header_invariants.py
       - name: Index invariant checks

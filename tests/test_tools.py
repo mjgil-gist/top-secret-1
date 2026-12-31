@@ -34,7 +34,8 @@ import check_log_invariants  # noqa: E402
 import check_sys_invariants  # noqa: E402
 import acceptance  # noqa: E402
 
-COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions", "claims", "tests")
+COPY_DIRS = ("schema", "invariants", "corpus", "tools", "reports", "transitions", "claims",
+             "tests", "docs")
 
 
 class Workspace:

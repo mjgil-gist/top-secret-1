@@ -66,7 +66,7 @@ def iter_files(root: Path) -> list[Path]:
     return out
 
 
-EXEMPT_FILES = {"LICENSE", "reports/tdd-evidence.json", "claims/claims.tsv"}
+EXEMPT_FILES = {"LICENSE", "reports/tdd-evidence.json", "claims/claims.tsv", "docs/tdd.md"}
 
 
 def check_file(path: Path, root: Path) -> list[str]:

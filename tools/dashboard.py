@@ -218,6 +218,11 @@ def _claims(root: Path) -> dict:
     return report
 
 
+# An item counts as covered only when a fixture-level flow exercises every
+# struct it names.
+COVERED_REQUIRES_FIXTURE = True
+
+
 def _fixture_flows(root: Path) -> dict[str, str]:
     """Struct name -> fixture-level flow name, when tools/fixture_ops.py declares one."""
     try:
@@ -258,6 +263,8 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             status = "covered"
         flows = sorted({struct_flows[s] for s in structs if s in struct_flows})
         covered_by_fixture = bool(structs) and all(s in struct_flows for s in structs)
+        if COVERED_REQUIRES_FIXTURE and status == "covered" and not covered_by_fixture:
+            status = "partial"
         items.append({
             "id": item.get("id", ""),
             "tier": item.get("tier", ""),
