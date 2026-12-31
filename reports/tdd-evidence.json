@@ -546,6 +546,73 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52895434650",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-DESCRIPTORS-001",
+      "statement": "Tier C descriptors: USN_RECORD (60 bytes), REPARSE_POINT (8 bytes), QUOTA_RECORD (28 bytes) with enumerated reasons/tags/flags and invariant checks",
+      "test_file": "tests/test_tier_c_descriptors.py",
+      "tests": [
+        "test_tier_c_descriptors.TierCDescriptors.test_usn_record_declared",
+        "test_tier_c_descriptors.TierCDescriptors.test_reparse_point_declared",
+        "test_tier_c_descriptors.TierCDescriptors.test_quota_record_declared",
+        "test_tier_c_descriptors.TierCDescriptors.test_enumerations_declared",
+        "test_tier_c_descriptors.TierCDescriptors.test_fixtures_pass_invariant_tool"
+      ],
+      "claims": [
+        "F-USN_RECORD.record_length",
+        "F-USN_RECORD.major_version",
+        "F-USN_RECORD.minor_version",
+        "F-USN_RECORD.file_reference",
+        "F-USN_RECORD.parent_reference",
+        "F-USN_RECORD.usn",
+        "F-USN_RECORD.timestamp",
+        "F-USN_RECORD.reason",
+        "F-USN_RECORD.source_info",
+        "F-USN_RECORD.security_id",
+        "F-USN_RECORD.file_attributes",
+        "F-USN_RECORD.file_name_length",
+        "F-USN_RECORD.file_name_offset",
+        "F-REPARSE_POINT.reparse_tag",
+        "F-REPARSE_POINT.reparse_data_length",
+        "F-REPARSE_POINT.reserved",
+        "F-QUOTA_RECORD.owner_security_id",
+        "F-QUOTA_RECORD.quota_limit",
+        "F-QUOTA_RECORD.quota_used",
+        "F-QUOTA_RECORD.flags",
+        "F-QUOTA_RECORD.reserved",
+        "V-USN_RECORD.reason=1",
+        "V-USN_RECORD.reason=2",
+        "V-USN_RECORD.reason=256",
+        "V-USN_RECORD.reason=512",
+        "V-USN_RECORD.reason=4096",
+        "V-USN_RECORD.reason=8192",
+        "V-REPARSE_POINT.reparse_tag=2684354563",
+        "V-REPARSE_POINT.reparse_tag=2684354572",
+        "V-REPARSE_POINT.reparse_tag=2147483659",
+        "V-QUOTA_RECORD.flags=0",
+        "V-QUOTA_RECORD.flags=1",
+        "V-QUOTA_RECORD.flags=2",
+        "I-INV-USN-001",
+        "I-INV-USN-002",
+        "I-INV-USN-003",
+        "I-INV-RPR-001",
+        "I-INV-RPR-002",
+        "I-INV-QTA-001",
+        "I-INV-QTA-002"
+      ],
+      "red": {
+        "sha": "e98bb5a",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52896952211",
+        "outcome": "failure",
+        "failed_tests": 5
+      },
+      "green": {
+        "sha": "cab36bf",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52900957241",
+        "outcome": "success"
+      }
     }
   ]
 }
