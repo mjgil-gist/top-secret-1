@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 30
+Entries: 31
 
 ## ATTRIBUTE-BODY-001
 
@@ -545,3 +545,21 @@ Entries: 30
   - `test_tier_c_ops7.VersionResolution.test_resolve_returns_the_features_of_a_declared_version`
   - `test_tier_c_ops7.VersionResolution.test_resolve_returns_an_empty_tuple_for_an_undeclared_version`
   - `test_tier_c_ops7.VersionResolution.test_resolve_by_build_uses_the_build_table`
+
+## TIER-C-OPS-008
+
+- statement: Tier C depth 4: end-to-end logged transaction application (committed redo records applied, torn tail rolls the target back, record counts reported), USN journal restart continuing strictly after persisted records, and the security descriptor validation gate
+- test file: `tests/test_tier_c_ops8.py`
+- tests: 9
+- red: 527b36f `https://github.com/mjgil-gist/top-secret-1/actions/runs/53017333508` (failure)
+- green: f738a7a `https://github.com/mjgil-gist/top-secret-1/actions/runs/53020007632` (success)
+- claims: 3
+  - `test_tier_c_ops8.EndToEndTransaction.test_committed_transaction_rewrites_the_target`
+  - `test_tier_c_ops8.EndToEndTransaction.test_rolled_back_transaction_keeps_the_original_target`
+  - `test_tier_c_ops8.EndToEndTransaction.test_a_torn_final_frame_rolls_back_the_partial_apply`
+  - `test_tier_c_ops8.EndToEndTransaction.test_result_carries_the_applied_record_count`
+  - `test_tier_c_ops8.JournalRestart.test_a_restarted_journal_continues_after_the_persisted_records`
+  - `test_tier_c_ops8.JournalRestart.test_restart_rejects_a_record_below_the_last_persisted_usn`
+  - `test_tier_c_ops8.JournalRestart.test_restart_keeps_the_journal_serializable_again`
+  - `test_tier_c_ops8.DescriptorGate.test_validate_reports_nothing_for_a_valid_descriptor`
+  - `test_tier_c_ops8.DescriptorGate.test_validate_flags_an_offset_pointing_past_the_record`
