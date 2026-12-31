@@ -278,6 +278,7 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             "covered": sum(1 for i in members if i["status"] == "covered"),
             "partial": sum(1 for i in members if i["status"] == "partial"),
             "missing": sum(1 for i in members if i["status"] == "missing"),
+            "fixture_missing": sum(1 for i in members if not i.get("covered_by_fixture")),
         }
     return {"items_total": len(items), "items": items, "tiers": tiers}
 

@@ -1,0 +1,19 @@
+{
+  "note": "abstract fixture-level transition fixture: header, attribute list, index root/block, metafile, secure, reparse, txf, efs, integrity, dedup and system version flows over pinned manifests; exercised by tests/test_fixture_ops_roadmap.py",
+  "transitions": [
+    "T-041",
+    "T-042",
+    "T-043",
+    "T-044",
+    "T-045",
+    "T-046",
+    "T-047",
+    "T-048",
+    "T-049",
+    "T-050",
+    "T-051"
+  ],
+  "tests": [
+    "test_fixture_ops_roadmap.RemainingFixtureFlows"
+  ]
+}

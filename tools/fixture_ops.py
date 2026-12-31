@@ -31,7 +31,9 @@ import quota_ops  # noqa: E402
 import usn_journal  # noqa: E402
 import verify_corpus  # noqa: E402
 
-FLOWS = ("bitmap", "usn", "log", "quota", "index", "attribute", "fixup", "runlist", "naming")
+FLOWS = ("bitmap", "usn", "log", "quota", "index", "attribute", "fixup", "runlist", "naming",
+         "header", "attribute_list", "index_root", "metafile", "secure", "reparse",
+         "txf", "efs", "integrity", "dedup", "sys_version")
 FIXTURES = {
     "bitmap": "bitmap-001",
     "usn": "usn-001",
@@ -42,10 +44,32 @@ FIXTURES = {
     "fixup": "hdr-001",
     "runlist": "idx-001",
     "naming": "fname-001",
+    "header": "hdr-001",
+    "attribute_list": "attrlist-001",
+    "index_root": "iroot-001",
+    "metafile": "metas-001",
+    "secure": "sec-001",
+    "reparse": "rpr-001",
+    "txf": "txf-001",
+    "efs": "efs-001",
+    "integrity": "int-001",
+    "dedup": "ded-001",
+    "sys_version": "sys-001",
 }
 
 # Roadmap struct -> the fixture-level flows that exercise it.
 STRUCT_FLOWS = {
+    "ATTRIBUTE_LIST_ENTRY": "attribute_list",
+    "MFT_META_LAYOUT": "metafile",
+    "MFT_ENTRY": "metafile",
+    "INDEX_ALLOCATION_HEADER": "index_root",
+    "SECURITY_DESCRIPTOR": "secure",
+    "REPARSE_POINT": "reparse",
+    "TXF_TRANSACTION": "txf",
+    "EFS_HEADER": "efs",
+    "INTEGRITY_STREAM": "integrity",
+    "DEDUP_CHUNK_RECORD": "dedup",
+    "SYS_INFO": "sys_version",
     "BITMAP": "bitmap",
     "USN_RECORD": "usn",
     "LOG_FRAME": "log",
@@ -54,7 +78,8 @@ STRUCT_FLOWS = {
     "INDEX_ROOT": "index",
     "RESIDENT_ATTRIBUTE": "attribute",
     "ATTRIBUTE_HEADER": "attribute",
-    "HEADER": "fixup",
+    "HEADER": "header",
+    "VOLUME_INFO": "header",
     "MFT_RECORD_HEADER": "fixup",
     "IDX_ENTRY": "runlist",
     "RUN_ENTRY": "runlist",
@@ -255,4 +280,131 @@ def naming_flow(root: Path) -> dict:
         "name_length": int(params["name_length"]),
         "renamed_length": len(name_ops.name(renamed)),
         "link_count": count,
+    }
+
+
+def _field(root: Path, fixture: str, name: str) -> int:
+    import idl
+    from layout import View
+
+    structs, _ = idl.load_schema(root)
+    entry = manifest(root, fixture)
+    struct = next(s for s in structs if s.name == entry["structure"])
+    data = generate(root, fixture)
+    view = View(struct, data, root=root)
+    return view.integer(name)
+
+
+def header_flow(root: Path) -> dict:
+    """Read the pinned header geometry through the declared schema offsets."""
+    return {
+        "unit_size": _field(root, FIXTURES["header"], "unit_size"),
+        "total_units": _field(root, FIXTURES["header"], "total_units"),
+        "identity": _field(root, FIXTURES["header"], "identity"),
+    }
+
+
+def attribute_list_flow(root: Path) -> dict:
+    return {
+        "attr_type": _field(root, FIXTURES["attribute_list"], "attr_type"),
+        "record_length": _field(root, FIXTURES["attribute_list"], "record_length"),
+        "base_record_ref": _field(root, FIXTURES["attribute_list"], "base_record_ref"),
+    }
+
+
+def index_root_flow(root: Path) -> dict:
+    """Read the pinned index root and verify the pinned allocation block fixup."""
+    import fixup as fixup_mod
+
+    entry_size = _field(root, FIXTURES["index_root"], "index_entry_size")
+    block = generate(root, "iblock-001")
+    block_entry = manifest(root, "iblock-001")
+    usa_offset = int(block_entry["parameters"]["usa_offset"])
+    usa_count = int(block_entry["parameters"]["usa_count"])
+    ok = True
+    try:
+        fixup_mod.verify(block, usa_offset, usa_count)
+    except fixup_mod.FixupError:
+        ok = False
+    return {"index_entry_size": entry_size, "usa_count": usa_count, "fixup_ok": ok}
+
+
+def metafile_flow(root: Path) -> dict:
+    return {
+        "meta_index": _field(root, FIXTURES["metafile"], "meta_index"),
+        "record_size": _field(root, FIXTURES["metafile"], "record_size"),
+        "cluster_size": _field(root, FIXTURES["metafile"], "cluster_size"),
+    }
+
+
+def secure_flow(root: Path) -> dict:
+    return {
+        "revision": _field(root, FIXTURES["secure"], "revision"),
+        "control": _field(root, FIXTURES["secure"], "control"),
+    }
+
+
+def reparse_flow(root: Path) -> dict:
+    import reparse_ops
+
+    record = generate(root, FIXTURES["reparse"])
+    params = manifest(root, FIXTURES["reparse"])["parameters"]
+    data = b"\x00" * int(params["reparse_data_length"])
+    full = record + data
+    target = reparse_ops.target(full)
+    return {
+        "tag": reparse_ops.tag(record),
+        "data_length": len(target),
+        "is_symlink": reparse_ops.is_symlink(record),
+    }
+
+
+def txf_flow(root: Path) -> dict:
+    import txn_replay
+
+    tx = generate(root, FIXTURES["txf"])
+    frames: list[bytes] = []
+    outcome = txn_replay.outcome(frames, tx)
+    return {
+        "tx_id": int.from_bytes(tx[4:12], "big"),
+        "outcome": outcome,
+    }
+
+
+def efs_flow(root: Path) -> dict:
+    import efs_ops
+
+    record = generate(root, FIXTURES["efs"])
+    start, end = efs_ops.span(record)
+    return {"span_length": end - start}
+
+
+def integrity_flow(root: Path) -> dict:
+    import integrity_ops
+
+    header = generate(root, FIXTURES["integrity"])
+    payload = b"\x5A" * int(manifest(root, FIXTURES["integrity"])["parameters"]["stream_size"])
+    sums = integrity_ops.seal(header, payload)
+    verdict = integrity_ops.policy(header, payload, sums)
+    return {"status": verdict["status"]}
+
+
+def dedup_flow(root: Path) -> dict:
+    import hashlib
+
+    import dedup_ops
+
+    record = bytearray(generate(root, FIXTURES["dedup"]))
+    chunk = b"\x00" * int(manifest(root, FIXTURES["dedup"])["parameters"]["chunk_length"])
+    record[16:24] = hashlib.sha256(chunk).digest()[:8]
+    return {
+        "algorithm": int.from_bytes(record[12:16], "big"),
+        "matches": dedup_ops.matches(bytes(record), chunk),
+    }
+
+
+def sys_version_flow(root: Path) -> dict:
+    return {
+        "major": _field(root, FIXTURES["sys_version"], "version_major"),
+        "minor": _field(root, FIXTURES["sys_version"], "version_minor"),
     }

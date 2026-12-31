@@ -1,10 +1,10 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 485,
-    "unverified": 0,
+    "total": 496,
+    "unverified": 11,
     "verified": 485,
-    "verified_ratio": 1.0
+    "verified_ratio": 0.9778
   },
   "invariants": {
     "implemented": 95,
@@ -17,9 +17,9 @@
       {
         "claims_total": 27,
         "claims_verified": 27,
-        "covered_by_fixture": false,
+        "covered_by_fixture": true,
         "fixture_flows": [
-          "fixup"
+          "header"
         ],
         "id": "a-boot-header",
         "missing_structs": [],
@@ -102,8 +102,10 @@
       {
         "claims_total": 7,
         "claims_verified": 7,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "attribute_list"
+        ],
         "id": "a-attribute-list",
         "missing_structs": [],
         "missing_transitions": [],
@@ -128,9 +130,10 @@
       {
         "claims_total": 15,
         "claims_verified": 15,
-        "covered_by_fixture": false,
+        "covered_by_fixture": true,
         "fixture_flows": [
-          "index"
+          "index",
+          "index_root"
         ],
         "id": "a-index",
         "missing_structs": [],
@@ -156,8 +159,9 @@
       {
         "claims_total": 14,
         "claims_verified": 14,
-        "covered_by_fixture": false,
+        "covered_by_fixture": true,
         "fixture_flows": [
+          "metafile",
           "naming"
         ],
         "id": "a-metafile",
@@ -298,8 +302,10 @@
       {
         "claims_total": 8,
         "claims_verified": 8,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "secure"
+        ],
         "id": "c-secure-metadata",
         "missing_structs": [],
         "missing_transitions": [],
@@ -324,8 +330,10 @@
       {
         "claims_total": 3,
         "claims_verified": 3,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "reparse"
+        ],
         "id": "c-reparse-points",
         "missing_structs": [],
         "missing_transitions": [],
@@ -336,8 +344,10 @@
       {
         "claims_total": 5,
         "claims_verified": 5,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "txf"
+        ],
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
@@ -348,8 +358,10 @@
       {
         "claims_total": 5,
         "claims_verified": 5,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "efs"
+        ],
         "id": "c-efs-boundary",
         "missing_structs": [],
         "missing_transitions": [],
@@ -360,8 +372,10 @@
       {
         "claims_total": 4,
         "claims_verified": 4,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "integrity"
+        ],
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
@@ -372,8 +386,10 @@
       {
         "claims_total": 4,
         "claims_verified": 4,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "dedup"
+        ],
         "id": "c-dedup",
         "missing_structs": [],
         "missing_transitions": [],
@@ -384,8 +400,10 @@
       {
         "claims_total": 9,
         "claims_verified": 9,
-        "covered_by_fixture": false,
-        "fixture_flows": [],
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "sys_version"
+        ],
         "id": "c-version-matrix",
         "missing_structs": [],
         "missing_transitions": [],
@@ -398,18 +416,21 @@
     "tiers": {
       "A": {
         "covered": 11,
+        "fixture_missing": 0,
         "missing": 0,
         "partial": 0,
         "total": 11
       },
       "B": {
         "covered": 7,
+        "fixture_missing": 0,
         "missing": 0,
         "partial": 0,
         "total": 7
       },
       "C": {
         "covered": 10,
+        "fixture_missing": 0,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -423,9 +444,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 39,
+    "covered": 50,
     "covered_ratio": 1.0,
-    "expected": 39,
+    "expected": 50,
     "uncovered": 0
   },
   "unknowns": {

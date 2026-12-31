@@ -195,6 +195,61 @@
       "id": "T-040",
       "area": "ATT",
       "statement": "a fixture-driven naming flow renames the pinned file name and increments the hard link count"
+    },
+    {
+      "id": "T-041",
+      "area": "HDR",
+      "statement": "a fixture-driven header flow reads the pinned geometry through schema offsets"
+    },
+    {
+      "id": "T-042",
+      "area": "ATT",
+      "statement": "a fixture-driven attribute list flow reads the pinned entry"
+    },
+    {
+      "id": "T-043",
+      "area": "IDX",
+      "statement": "a fixture-driven index root flow reads the pinned root and verifies the pinned allocation block fixup"
+    },
+    {
+      "id": "T-044",
+      "area": "MFT",
+      "statement": "a fixture-driven metafile flow reads the pinned metafile layout"
+    },
+    {
+      "id": "T-045",
+      "area": "SEC",
+      "statement": "a fixture-driven security flow reads the pinned descriptor"
+    },
+    {
+      "id": "T-046",
+      "area": "RPR",
+      "statement": "a fixture-driven reparse flow reads the pinned tag and target length"
+    },
+    {
+      "id": "T-047",
+      "area": "TXF",
+      "statement": "a fixture-driven transaction flow reports the active outcome for the pinned record"
+    },
+    {
+      "id": "T-048",
+      "area": "EFS",
+      "statement": "a fixture-driven EFS flow returns the pinned encrypted span length"
+    },
+    {
+      "id": "T-049",
+      "area": "INT",
+      "statement": "a fixture-driven integrity flow accepts a payload sealed with the pinned header"
+    },
+    {
+      "id": "T-050",
+      "area": "DED",
+      "statement": "a fixture-driven dedup flow matches the pinned chunk record against its digest"
+    },
+    {
+      "id": "T-051",
+      "area": "SYS",
+      "statement": "a fixture-driven system flow maps the pinned version fields"
     }
   ]
 }
