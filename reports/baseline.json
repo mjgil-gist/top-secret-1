@@ -1,16 +1,16 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 401,
-    "unverified": 176,
+    "total": 453,
+    "unverified": 228,
     "verified": 225,
-    "verified_ratio": 0.5611
+    "verified_ratio": 0.4967
   },
   "invariants": {
-    "implemented": 84,
+    "implemented": 95,
     "implemented_ratio": 1.0,
     "pending": 0,
-    "total": 84
+    "total": 95
   },
   "roadmap": {
     "items": [
@@ -215,12 +215,12 @@
         "title": "USN journal"
       },
       {
-        "claims_total": 0,
+        "claims_total": 8,
         "claims_verified": 0,
         "id": "c-secure-metadata",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "missing",
+        "status": "partial",
         "tier": "C",
         "title": "secure metadata"
       },
@@ -245,42 +245,42 @@
         "title": "reparse points"
       },
       {
-        "claims_total": 0,
+        "claims_total": 5,
         "claims_verified": 0,
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "missing",
+        "status": "partial",
         "tier": "C",
         "title": "transactional file system records"
       },
       {
-        "claims_total": 0,
+        "claims_total": 5,
         "claims_verified": 0,
         "id": "c-efs-boundary",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "missing",
+        "status": "partial",
         "tier": "C",
         "title": "encrypted file system metadata boundary"
       },
       {
-        "claims_total": 0,
+        "claims_total": 4,
         "claims_verified": 0,
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "missing",
+        "status": "partial",
         "tier": "C",
         "title": "integrity streams"
       },
       {
-        "claims_total": 0,
+        "claims_total": 4,
         "claims_verified": 0,
         "id": "c-dedup",
         "missing_structs": [],
         "missing_transitions": [],
-        "status": "missing",
+        "status": "partial",
         "tier": "C",
         "title": "deduplication chunk records"
       },
@@ -311,15 +311,15 @@
       },
       "C": {
         "covered": 3,
-        "missing": 5,
-        "partial": 2,
+        "missing": 0,
+        "partial": 7,
         "total": 10
       }
     }
   },
   "schema": {
-    "declared_bytes": 1212,
-    "known_bytes": 1212,
+    "declared_bytes": 1308,
+    "known_bytes": 1308,
     "known_ratio": 1.0,
     "unknown_bytes": 0
   },
@@ -335,8 +335,8 @@
   },
   "value_sets": {
     "known_ratio": 1.0,
-    "meaning_known": 129,
+    "meaning_known": 144,
     "meaning_unknown": 0,
-    "total_values": 129
+    "total_values": 144
   }
 }

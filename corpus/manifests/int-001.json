@@ -1,0 +1,29 @@
+{
+  "fixture_id": "int-001",
+  "description": "abstract integrity stream fixture: CRC-32C checksums over 4 KiB chunks, session seed 1",
+  "structure": "INTEGRITY_STREAM",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "INTEGRITY_STREAM"
+  },
+  "seed": 1,
+  "parameters": {
+    "checksum_type": 1,
+    "checksum_size": 4,
+    "chunk_size": 4096,
+    "stream_size": 65536
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "21813a2d9378db2345bd32cb6d99c6b6c10be3aa07fe85b5ec698f0efa7680cb",
+      "published": false
+    }
+  ]
+}

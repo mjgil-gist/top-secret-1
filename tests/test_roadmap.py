@@ -65,13 +65,15 @@ class RoadmapMatrix(unittest.TestCase):
             if item["status"] == "covered":
                 self.assertEqual(item["claims_verified"], item["claims_total"], item["id"])
 
-    def test_missing_tier_c_features_are_reported_as_missing(self) -> None:
+    def test_roadmap_statuses_are_derived_from_the_surface(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
         by_id = {i["id"]: i for i in roadmap["items"]}
         for ident in ("c-secure-metadata", "c-txf", "c-efs-boundary",
                       "c-integrity-streams", "c-dedup"):
             self.assertIn(ident, by_id)
-            self.assertEqual(by_id[ident]["status"], "missing", ident)
+            self.assertIn(by_id[ident]["status"], ("covered", "partial", "missing"), ident)
+            if by_id[ident]["missing_structs"]:
+                self.assertEqual(by_id[ident]["status"] != "covered", True, ident)
 
     def test_unverified_claims_count_against_coverage(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]

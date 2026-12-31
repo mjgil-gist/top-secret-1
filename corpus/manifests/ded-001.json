@@ -1,0 +1,29 @@
+{
+  "fixture_id": "ded-001",
+  "description": "abstract dedup chunk record fixture: SHA-256 chunk record, session seed 1",
+  "structure": "DEDUP_CHUNK_RECORD",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "DEDUP_CHUNK_RECORD"
+  },
+  "seed": 1,
+  "parameters": {
+    "chunk_offset": 0,
+    "chunk_length": 4096,
+    "hash_algorithm": 0,
+    "hash_prefix": 0
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 24,
+      "sha256": "2d7c8d1ffb93cd90de81c911af9bd1748013a3d6057580a3ad60241fe3b3c911",
+      "published": false
+    }
+  ]
+}

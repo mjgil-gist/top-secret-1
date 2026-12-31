@@ -242,3 +242,44 @@ struct QUOTA_RECORD @0x00 size 28 {
   0x14   u32        flags             ; DOC  enumerated unsigned value set
   0x18   u32        reserved          ; DOC  reserved region, zero-filled
 }
+
+struct SECURITY_DESCRIPTOR @0x00 size 16 {
+  0x00   u8         revision      ; DOC
+  0x01   u8         control       ; DOC  enumerated unsigned value set
+  0x02   u16        owner_offset  ; DOC
+  0x04   u16        group_offset  ; DOC
+  0x06   u16        sacl_offset   ; DOC
+  0x08   u16        dacl_offset   ; DOC
+  0x0A   [u8; 2]    reserved      ; DOC  reserved region, zero-filled
+  0x0C   u32        sds_id        ; DOC
+}
+
+struct TXF_TRANSACTION @0x00 size 24 {
+  0x00   u16        version         ; DOC
+  0x02   u16        tx_state        ; DOC  enumerated unsigned value set
+  0x04   u64        tx_id           ; DOC
+  0x0C   u32        isolation_level ; DOC  enumerated unsigned value set
+  0x10   u64        log_frame_lsn   ; DOC
+}
+
+struct EFS_HEADER @0x00 size 16 {
+  0x00   [u8; 4]    efs_marker    ; DOC  fixed metadata boundary marker
+  0x04   u16        version       ; DOC
+  0x06   u16        key_size_bits ; DOC
+  0x08   u32        cipher_suite  ; DOC  enumerated unsigned value set
+  0x0C   u32        data_length   ; DOC
+}
+
+struct INTEGRITY_STREAM @0x00 size 16 {
+  0x00   u16        checksum_type ; DOC  enumerated unsigned value set
+  0x02   u16        checksum_size ; DOC
+  0x04   u32        chunk_size    ; DOC
+  0x08   u64        stream_size   ; DOC
+}
+
+struct DEDUP_CHUNK_RECORD @0x00 size 24 {
+  0x00   u64        chunk_offset   ; DOC
+  0x08   u32        chunk_length   ; DOC
+  0x0C   u32        hash_algorithm ; DOC  enumerated unsigned value set
+  0x10   [u8; 8]    hash_prefix    ; DOC
+}

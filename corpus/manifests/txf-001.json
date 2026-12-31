@@ -1,0 +1,30 @@
+{
+  "fixture_id": "txf-001",
+  "description": "abstract transaction record fixture: active serializable transaction, session seed 1",
+  "structure": "TXF_TRANSACTION",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "TXF_TRANSACTION"
+  },
+  "seed": 1,
+  "parameters": {
+    "version": 1,
+    "tx_state": 0,
+    "tx_id": 4660,
+    "isolation_level": 0,
+    "log_frame_lsn": 1000
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 24,
+      "sha256": "5b41c418ed200aa358aa04edd351af7c79185b3368214eb1806233108d1e4fb4",
+      "published": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "fixture_id": "efs-001",
+  "description": "abstract encrypted-file metadata boundary fixture: AES-256 header, session seed 1",
+  "structure": "EFS_HEADER",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "EFS_HEADER"
+  },
+  "seed": 1,
+  "parameters": {
+    "efs_marker": 1163280433,
+    "version": 1,
+    "key_size_bits": 256,
+    "cipher_suite": 0,
+    "data_length": 64
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "f8da02ea193a986d913d70025921e1b044c6fcb291bedb084dafb12a53faf103",
+      "published": false
+    }
+  ]
+}

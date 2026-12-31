@@ -703,6 +703,102 @@
           "meaning": "quota limit exceeded"
         }
       ]
+    },
+    {
+      "field": "SECURITY_DESCRIPTOR.control",
+      "type": "u8",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no control flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "self-relative descriptor"
+        },
+        {
+          "raw": 2,
+          "meaning": "default owner assigned"
+        }
+      ]
+    },
+    {
+      "field": "TXF_TRANSACTION.tx_state",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "active"
+        },
+        {
+          "raw": 1,
+          "meaning": "committed"
+        },
+        {
+          "raw": 2,
+          "meaning": "rolled back"
+        }
+      ]
+    },
+    {
+      "field": "TXF_TRANSACTION.isolation_level",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "serializable"
+        },
+        {
+          "raw": 1,
+          "meaning": "read committed"
+        }
+      ]
+    },
+    {
+      "field": "EFS_HEADER.cipher_suite",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "AES-256"
+        },
+        {
+          "raw": 1,
+          "meaning": "AES-128"
+        }
+      ]
+    },
+    {
+      "field": "INTEGRITY_STREAM.checksum_type",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no checksum"
+        },
+        {
+          "raw": 1,
+          "meaning": "CRC-32C"
+        },
+        {
+          "raw": 2,
+          "meaning": "SHA-256"
+        }
+      ]
+    },
+    {
+      "field": "DEDUP_CHUNK_RECORD.hash_algorithm",
+      "type": "u32",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "SHA-256"
+        },
+        {
+          "raw": 1,
+          "meaning": "SHA-1"
+        }
+      ]
     }
   ]
 }

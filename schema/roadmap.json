@@ -256,7 +256,9 @@
       "tier": "C",
       "title": "secure metadata",
       "covers": {
-        "structs": [],
+        "structs": [
+          "SECURITY_DESCRIPTOR"
+        ],
         "transitions": []
       }
     },
@@ -287,7 +289,9 @@
       "tier": "C",
       "title": "transactional file system records",
       "covers": {
-        "structs": [],
+        "structs": [
+          "TXF_TRANSACTION"
+        ],
         "transitions": []
       }
     },
@@ -296,7 +300,9 @@
       "tier": "C",
       "title": "encrypted file system metadata boundary",
       "covers": {
-        "structs": [],
+        "structs": [
+          "EFS_HEADER"
+        ],
         "transitions": []
       }
     },
@@ -305,7 +311,9 @@
       "tier": "C",
       "title": "integrity streams",
       "covers": {
-        "structs": [],
+        "structs": [
+          "INTEGRITY_STREAM"
+        ],
         "transitions": []
       }
     },
@@ -314,7 +322,9 @@
       "tier": "C",
       "title": "deduplication chunk records",
       "covers": {
-        "structs": [],
+        "structs": [
+          "DEDUP_CHUNK_RECORD"
+        ],
         "transitions": []
       }
     },

@@ -83,3 +83,14 @@ INV-RPR-001	RPR	A	reparse tag belongs to the enumerated value set	tools/check_ti
 INV-RPR-002	RPR	A	reparse data length is non-zero and reserved is zero-filled	tools/check_tierc_invariants.py	corpus/manifests/rpr-001.json	DOC
 INV-QTA-001	QTA	A	quota flags belong to the enumerated value set	tools/check_tierc_invariants.py	corpus/manifests/qta-001.json	DOC
 INV-QTA-002	QTA	A	quota used does not exceed quota limit and reserved is zero-filled	tools/check_tierc_invariants.py	corpus/manifests/qta-001.json	DOC
+INV-SEC-001	SEC	A	security descriptor revision is 1	tools/check_tierc_features_invariants.py	corpus/manifests/sec-001.json	DOC
+INV-SEC-002	SEC	A	security descriptor control flags belong to the enumerated value set	tools/check_tierc_features_invariants.py	corpus/manifests/sec-001.json	DOC
+INV-SEC-003	SEC	A	security descriptor reserved bytes are zero-filled	tools/check_tierc_features_invariants.py	corpus/manifests/sec-001.json	DOC
+INV-TXF-001	TXF	A	transaction state belongs to the enumerated value set	tools/check_tierc_features_invariants.py	corpus/manifests/txf-001.json	DOC
+INV-TXF-002	TXF	A	transaction id is non-zero and the isolation level is enumerated	tools/check_tierc_features_invariants.py	corpus/manifests/txf-001.json	DOC
+INV-EFS-001	EFS	A	EFS metadata boundary marker matches the fixed signature	tools/check_tierc_features_invariants.py	corpus/manifests/efs-001.json	DOC
+INV-EFS-002	EFS	A	EFS cipher suite is enumerated and the key size is non-zero	tools/check_tierc_features_invariants.py	corpus/manifests/efs-001.json	DOC
+INV-INT-001	INT	A	integrity checksum type belongs to the enumerated value set	tools/check_tierc_features_invariants.py	corpus/manifests/int-001.json	DOC
+INV-INT-002	INT	A	integrity chunk size is a power of two and the checksum size is non-zero	tools/check_tierc_features_invariants.py	corpus/manifests/int-001.json	DOC
+INV-DED-001	DED	A	dedup hash algorithm belongs to the enumerated value set	tools/check_tierc_features_invariants.py	corpus/manifests/ded-001.json	DOC
+INV-DED-002	DED	A	dedup chunk length is non-zero	tools/check_tierc_features_invariants.py	corpus/manifests/ded-001.json	DOC

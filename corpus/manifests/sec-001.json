@@ -1,0 +1,32 @@
+{
+  "fixture_id": "sec-001",
+  "description": "abstract security descriptor fixture: self-relative descriptor with an SDS id, session seed 1",
+  "structure": "SECURITY_DESCRIPTOR",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_generic.py",
+    "sha256": "c9d79f9e325a86159dbc4d8e64d4afcbbb5ddc02f80e5e14e2df821895e2ffe8"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "SECURITY_DESCRIPTOR"
+  },
+  "seed": 1,
+  "parameters": {
+    "revision": 1,
+    "control": 1,
+    "owner_offset": 20,
+    "group_offset": 24,
+    "sacl_offset": 0,
+    "dacl_offset": 28,
+    "sds_id": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "4cd40bc274a0f032bbf4a825c573447f76ba1e1bac19c6c9196d994f9b2d1783",
+      "published": false
+    }
+  ]
+}
