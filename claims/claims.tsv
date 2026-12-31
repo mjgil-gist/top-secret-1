@@ -341,47 +341,47 @@ V-INTEGRITY_STREAM.checksum_type=1	enum	INTEGRITY_STREAM.checksum_type=1	INTEGRI
 V-INTEGRITY_STREAM.checksum_type=2	enum	INTEGRITY_STREAM.checksum_type=2	INTEGRITY_STREAM.checksum_type=2 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 V-DEDUP_CHUNK_RECORD.hash_algorithm=0	enum	DEDUP_CHUNK_RECORD.hash_algorithm=0	DEDUP_CHUNK_RECORD.hash_algorithm=0 means SHA-256	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
 V-DEDUP_CHUNK_RECORD.hash_algorithm=1	enum	DEDUP_CHUNK_RECORD.hash_algorithm=1	DEDUP_CHUNK_RECORD.hash_algorithm=1 means SHA-1	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52908932921	https://github.com/mjgil-gist/top-secret-1/actions/runs/52913157374
-I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
-I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
-I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
-I-INV-IDX-002	invariant	INV-IDX-002	INV-IDX-002: index entry flags belong to the enumerated value set	unverified		
-I-INV-IDX-003	invariant	INV-IDX-003	INV-IDX-003: index entry range does not overflow the unit index space	unverified		
-I-INV-RUN-001	invariant	INV-RUN-001	INV-RUN-001: run kind belongs to the enumerated value set	unverified		
-I-INV-RUN-002	invariant	INV-RUN-002	INV-RUN-002: run length is non-zero	unverified		
-I-INV-RUN-003	invariant	INV-RUN-003	INV-RUN-003: run state belongs to the enumerated value set	unverified		
-I-INV-RUN-004	invariant	INV-RUN-004	INV-RUN-004: cluster count never exceeds the declared run length	unverified		
-I-INV-REC-001	invariant	INV-REC-001	INV-REC-001: record type belongs to the enumerated value set	unverified		
-I-INV-REC-002	invariant	INV-REC-002	INV-REC-002: record payload size is non-zero	unverified		
-I-INV-REC-003	invariant	INV-REC-003	INV-REC-003: record state belongs to the enumerated value set	unverified		
-I-INV-REC-004	invariant	INV-REC-004	INV-REC-004: attribute offset stays inside the declared record capacity	unverified		
-I-INV-VOL-001	invariant	INV-VOL-001	INV-VOL-001: volume signature matches expected marker	unverified		
-I-INV-VOL-002	invariant	INV-VOL-002	INV-VOL-002: sector size is a power of two	unverified		
-I-INV-VOL-003	invariant	INV-VOL-003	INV-VOL-003: logical unit size is a power of two within the declared maximum	unverified		
-I-INV-VOL-004	invariant	INV-VOL-004	INV-VOL-004: volume state belongs to the enumerated value set	unverified		
-I-INV-MFT-001	invariant	INV-MFT-001	INV-MFT-001: entry flags belong to the enumerated value set	unverified		
-I-INV-MFT-002	invariant	INV-MFT-002	INV-MFT-002: entry state belongs to the enumerated value set	unverified		
-I-INV-MFT-003	invariant	INV-MFT-003	INV-MFT-003: attribute list offset is 8-byte aligned and inside the entry envelope	unverified		
-I-INV-MFT-004	invariant	INV-MFT-004	INV-MFT-004: used size does not exceed the entry envelope	unverified		
-I-INV-LOG-001	invariant	INV-LOG-001	INV-LOG-001: frame kind belongs to the enumerated value set	unverified		
-I-INV-LOG-002	invariant	INV-LOG-002	INV-LOG-002: frame flags belong to the enumerated value set	unverified		
-I-INV-LOG-003	invariant	INV-LOG-003	INV-LOG-003: declared payload length is non-zero and fits the frame payload window	unverified		
-I-INV-LOG-004	invariant	INV-LOG-004	INV-LOG-004: log sequence number is non-zero	unverified		
-I-INV-SYS-001	invariant	INV-SYS-001	INV-SYS-001: system information signature matches expected marker	unverified		
-I-INV-SYS-002	invariant	INV-SYS-002	INV-SYS-002: boot mode belongs to the enumerated value set	unverified		
-I-INV-SYS-003	invariant	INV-SYS-003	INV-SYS-003: system state belongs to the enumerated value set	unverified		
-I-INV-SYS-004	invariant	INV-SYS-004	INV-SYS-004: declared unit count is non-zero and the record count does not exceed it	unverified		
-I-INV-HDR-003	invariant	INV-HDR-003	INV-HDR-003: alignment padding bytes are zero	unverified		
-I-INV-HDR-004	invariant	INV-HDR-004	INV-HDR-004: header checksum equals the folded byte sum of the other header bytes	unverified		
-I-INV-HDR-005	invariant	INV-HDR-005	INV-HDR-005: reserved tail region is zero-filled	unverified		
-I-INV-HDR-006	invariant	INV-HDR-006	INV-HDR-006: feature bits and header flags belong to the enumerated value sets	unverified		
-I-INV-HDR-007	invariant	INV-HDR-007	INV-HDR-007: entry bytes begin with the declared entry prefix	unverified		
-I-INV-IDX-004	invariant	INV-IDX-004	INV-IDX-004: reserved bytes are zero-filled	unverified		
-I-INV-RUN-005	invariant	INV-RUN-005	INV-RUN-005: padding bytes are zero-filled	unverified		
-I-INV-REC-005	invariant	INV-REC-005	INV-REC-005: reserved and padding bytes are zero-filled	unverified		
-I-INV-VOL-005	invariant	INV-VOL-005	INV-VOL-005: reserved bytes are zero-filled	unverified		
-I-INV-MFT-005	invariant	INV-MFT-005	INV-MFT-005: reserved bytes are zero-filled	unverified		
-I-INV-LOG-005	invariant	INV-LOG-005	INV-LOG-005: reserved bytes are zero-filled	unverified		
-I-INV-SYS-005	invariant	INV-SYS-005	INV-SYS-005: reserved bytes are zero-filled	unverified		
+I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-IDX-002	invariant	INV-IDX-002	INV-IDX-002: index entry flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-IDX-003	invariant	INV-IDX-003	INV-IDX-003: index entry range does not overflow the unit index space	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-RUN-001	invariant	INV-RUN-001	INV-RUN-001: run kind belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-RUN-002	invariant	INV-RUN-002	INV-RUN-002: run length is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-RUN-003	invariant	INV-RUN-003	INV-RUN-003: run state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-RUN-004	invariant	INV-RUN-004	INV-RUN-004: cluster count never exceeds the declared run length	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-REC-001	invariant	INV-REC-001	INV-REC-001: record type belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-REC-002	invariant	INV-REC-002	INV-REC-002: record payload size is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-REC-003	invariant	INV-REC-003	INV-REC-003: record state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-REC-004	invariant	INV-REC-004	INV-REC-004: attribute offset stays inside the declared record capacity	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-VOL-001	invariant	INV-VOL-001	INV-VOL-001: volume signature matches expected marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-VOL-002	invariant	INV-VOL-002	INV-VOL-002: sector size is a power of two	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-VOL-003	invariant	INV-VOL-003	INV-VOL-003: logical unit size is a power of two within the declared maximum	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-VOL-004	invariant	INV-VOL-004	INV-VOL-004: volume state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-MFT-001	invariant	INV-MFT-001	INV-MFT-001: entry flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-MFT-002	invariant	INV-MFT-002	INV-MFT-002: entry state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-MFT-003	invariant	INV-MFT-003	INV-MFT-003: attribute list offset is 8-byte aligned and inside the entry envelope	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-MFT-004	invariant	INV-MFT-004	INV-MFT-004: used size does not exceed the entry envelope	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-LOG-001	invariant	INV-LOG-001	INV-LOG-001: frame kind belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-LOG-002	invariant	INV-LOG-002	INV-LOG-002: frame flags belong to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-LOG-003	invariant	INV-LOG-003	INV-LOG-003: declared payload length is non-zero and fits the frame payload window	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-LOG-004	invariant	INV-LOG-004	INV-LOG-004: log sequence number is non-zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-SYS-001	invariant	INV-SYS-001	INV-SYS-001: system information signature matches expected marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-SYS-002	invariant	INV-SYS-002	INV-SYS-002: boot mode belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-SYS-003	invariant	INV-SYS-003	INV-SYS-003: system state belongs to the enumerated value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-SYS-004	invariant	INV-SYS-004	INV-SYS-004: declared unit count is non-zero and the record count does not exceed it	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-003	invariant	INV-HDR-003	INV-HDR-003: alignment padding bytes are zero	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-004	invariant	INV-HDR-004	INV-HDR-004: header checksum equals the folded byte sum of the other header bytes	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-005	invariant	INV-HDR-005	INV-HDR-005: reserved tail region is zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-006	invariant	INV-HDR-006	INV-HDR-006: feature bits and header flags belong to the enumerated value sets	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-HDR-007	invariant	INV-HDR-007	INV-HDR-007: entry bytes begin with the declared entry prefix	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-IDX-004	invariant	INV-IDX-004	INV-IDX-004: reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-RUN-005	invariant	INV-RUN-005	INV-RUN-005: padding bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-REC-005	invariant	INV-REC-005	INV-REC-005: reserved and padding bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-VOL-005	invariant	INV-VOL-005	INV-VOL-005: reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-MFT-005	invariant	INV-MFT-005	INV-MFT-005: reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-LOG-005	invariant	INV-LOG-005	INV-LOG-005: reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
+I-INV-SYS-005	invariant	INV-SYS-005	INV-SYS-005: reserved bytes are zero-filled	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52915971895	https://github.com/mjgil-gist/top-secret-1/actions/runs/52918911689
 I-INV-MFT-006	invariant	INV-MFT-006	INV-MFT-006: record signature matches the expected fixed marker	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 I-INV-MFT-007	invariant	INV-MFT-007	INV-MFT-007: update sequence array verifies across every sector of the record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
 I-INV-MFT-008	invariant	INV-MFT-008	INV-MFT-008: used size does not exceed alloc size and alloc size matches the record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52846169790	https://github.com/mjgil-gist/top-secret-1/actions/runs/52850880910
