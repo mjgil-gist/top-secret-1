@@ -1166,6 +1166,46 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52951853325",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-OPS-004",
+      "statement": "Tier C operations: quota charge/credit/enforce and usage ratio on QUOTA_RECORD, reparse point target and symlink check on REPARSE_POINT, USN journal serialization round-trip and atomic redo application",
+      "test_file": "tests/test_tier_c_ops4.py",
+      "tests": [
+        "test_tier_c_ops4.QuotaEnforcement.test_charge_within_limit_updates_quota_used",
+        "test_tier_c_ops4.QuotaEnforcement.test_charge_over_limit_is_denied_and_leaves_the_record_unchanged",
+        "test_tier_c_ops4.QuotaEnforcement.test_credit_releases_usage_never_below_zero",
+        "test_tier_c_ops4.QuotaEnforcement.test_exceeded_flag_is_set_when_a_charge_crosses_the_limit",
+        "test_tier_c_ops4.QuotaEnforcement.test_usage_ratio_and_limit_checks",
+        "test_tier_c_ops4.ReparsePointTargets.test_target_returns_the_declared_reparse_data",
+        "test_tier_c_ops4.ReparsePointTargets.test_target_rejects_a_short_record",
+        "test_tier_c_ops4.ReparsePointTargets.test_is_symlink_matches_the_symbolic_link_tag",
+        "test_tier_c_ops4.ReparsePointTargets.test_reserved_bytes_must_be_zero",
+        "test_tier_c_ops4.UsnJournalPersistence.test_journal_round_trips_through_bytes",
+        "test_tier_c_ops4.UsnJournalPersistence.test_journal_loader_rejects_a_truncated_buffer",
+        "test_tier_c_ops4.UsnJournalPersistence.test_restored_journal_still_enforces_increasing_usn",
+        "test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_returns_the_result_of_every_record",
+        "test_tier_c_ops4.AtomicRedoApplication.test_apply_atomic_leaves_the_target_unchanged_on_failure"
+      ],
+      "claims": [
+        "T-T-028",
+        "T-T-029",
+        "T-T-030",
+        "T-T-031"
+      ],
+      "red": {
+        "sha": "b818e8a",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52956325887",
+        "outcome": "failure",
+        "failed_tests": 14
+      },
+      "green": {
+        "sha": "6ce4ece",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52959475032",
+        "outcome": "success"
+      }
     }
   ]
 }
