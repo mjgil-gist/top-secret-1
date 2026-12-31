@@ -1,0 +1,15 @@
+{
+  "note": "abstract Tier C transition fixture: undo history, quota cycle, EFS enforcement and chunk store; exercised by tests/test_tier_c_ops5.py",
+  "transitions": [
+    "T-052",
+    "T-053",
+    "T-054",
+    "T-055"
+  ],
+  "tests": [
+    "test_tier_c_ops5.UndoHistory",
+    "test_tier_c_ops5.QuotaCycle",
+    "test_tier_c_ops5.EfsEnforcement",
+    "test_tier_c_ops5.ChunkStore"
+  ]
+}
