@@ -1,0 +1,13 @@
+{
+  "note": "abstract fixture-level Tier B transition fixture: index, attribute, fixup, runlist and naming flows over pinned manifests; exercised by tests/test_fixture_ops_tierb.py",
+  "transitions": [
+    "T-036",
+    "T-037",
+    "T-038",
+    "T-039",
+    "T-040"
+  ],
+  "tests": [
+    "test_fixture_ops_tierb.FixtureLevelTierB"
+  ]
+}

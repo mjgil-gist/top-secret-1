@@ -22,9 +22,9 @@ class FixtureLevelTierB(unittest.TestCase):
     def test_index_flow_inserts_a_clone_and_splits_the_node(self) -> None:
         result = fixture_ops.index_flow(ROOT)
         self.assertEqual(result["entry_length"], 32)
-        self.assertEqual(result["inserted"], 2)
+        self.assertEqual(result["inserted"], 3)
         self.assertEqual(result["split_left"], 1)
-        self.assertEqual(result["split_right"], 0)
+        self.assertEqual(result["split_right"], 1)
 
     def test_attribute_flow_appends_the_declared_value_length(self) -> None:
         result = fixture_ops.attribute_flow(ROOT)

@@ -170,6 +170,31 @@
       "id": "T-035",
       "area": "LOG",
       "statement": "a fixture-driven log frame check reports whether the pinned frame checksum is valid and whether it replays"
+    },
+    {
+      "id": "T-036",
+      "area": "IDX",
+      "statement": "a fixture-driven index flow inserts the pinned entry into a sorted node and splits it around the median"
+    },
+    {
+      "id": "T-037",
+      "area": "ATT",
+      "statement": "a fixture-driven attribute flow appends the declared value length inside the resident record envelope"
+    },
+    {
+      "id": "T-038",
+      "area": "MFT",
+      "statement": "a fixture-driven fixup flow verifies a two-sector update sequence array"
+    },
+    {
+      "id": "T-039",
+      "area": "RUN",
+      "statement": "a fixture-driven runlist flow decodes the pinned geometry into one allocated run"
+    },
+    {
+      "id": "T-040",
+      "area": "ATT",
+      "statement": "a fixture-driven naming flow renames the pinned file name and increments the hard link count"
     }
   ]
 }

@@ -218,6 +218,16 @@ def _claims(root: Path) -> dict:
     return report
 
 
+def _fixture_flows(root: Path) -> dict[str, str]:
+    """Struct name -> fixture-level flow name, when tools/fixture_ops.py declares one."""
+    try:
+        import fixture_ops
+
+        return fixture_ops.fixture_struct_flows()
+    except Exception:
+        return {}
+
+
 def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> dict:
     """Coverage matrix over the roadmap surface declared in schema/roadmap.json."""
     path = root / "schema" / "roadmap.json"
@@ -225,6 +235,7 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
         return {"items_total": 0, "items": [], "tiers": {}}
     data = json.loads(path.read_text(encoding="utf-8"))
     claims = {r["claim_id"]: r for r in claims_mod.load_claims(root)}
+    struct_flows = _fixture_flows(root)
     items: list[dict] = []
     for item in data.get("items", []):
         covers = item.get("covers", {})
@@ -245,6 +256,8 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             status = "missing"
         else:
             status = "covered"
+        flows = sorted({struct_flows[s] for s in structs if s in struct_flows})
+        covered_by_fixture = bool(structs) and all(s in struct_flows for s in structs)
         items.append({
             "id": item.get("id", ""),
             "tier": item.get("tier", ""),
@@ -254,6 +267,8 @@ def _roadmap(root: Path, struct_names: set[str], transition_ids: set[str]) -> di
             "missing_transitions": missing_transitions,
             "claims_verified": verified,
             "claims_total": len(claim_ids),
+            "fixture_flows": flows,
+            "covered_by_fixture": covered_by_fixture,
         })
     tiers: dict[str, dict] = {}
     for tier in ("A", "B", "C"):

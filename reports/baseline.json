@@ -1,10 +1,10 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 480,
-    "unverified": 0,
+    "total": 485,
+    "unverified": 5,
     "verified": 480,
-    "verified_ratio": 1.0
+    "verified_ratio": 0.9897
   },
   "invariants": {
     "implemented": 95,
@@ -17,6 +17,10 @@
       {
         "claims_total": 27,
         "claims_verified": 27,
+        "covered_by_fixture": false,
+        "fixture_flows": [
+          "fixup"
+        ],
         "id": "a-boot-header",
         "missing_structs": [],
         "missing_transitions": [],
@@ -27,6 +31,10 @@
       {
         "claims_total": 14,
         "claims_verified": 14,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "fixup"
+        ],
         "id": "a-mft-record",
         "missing_structs": [],
         "missing_transitions": [],
@@ -37,6 +45,10 @@
       {
         "claims_total": 14,
         "claims_verified": 14,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "fixup"
+        ],
         "id": "a-fixup",
         "missing_structs": [],
         "missing_transitions": [],
@@ -47,6 +59,10 @@
       {
         "claims_total": 7,
         "claims_verified": 7,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "attribute"
+        ],
         "id": "a-attribute-header",
         "missing_structs": [],
         "missing_transitions": [],
@@ -57,6 +73,11 @@
       {
         "claims_total": 14,
         "claims_verified": 14,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "attribute",
+          "runlist"
+        ],
         "id": "a-attribute-bodies",
         "missing_structs": [],
         "missing_transitions": [],
@@ -67,6 +88,10 @@
       {
         "claims_total": 13,
         "claims_verified": 13,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "runlist"
+        ],
         "id": "a-runlist",
         "missing_structs": [],
         "missing_transitions": [],
@@ -77,6 +102,8 @@
       {
         "claims_total": 7,
         "claims_verified": 7,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "a-attribute-list",
         "missing_structs": [],
         "missing_transitions": [],
@@ -87,6 +114,10 @@
       {
         "claims_total": 11,
         "claims_verified": 11,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "naming"
+        ],
         "id": "a-file-name",
         "missing_structs": [],
         "missing_transitions": [],
@@ -97,6 +128,10 @@
       {
         "claims_total": 15,
         "claims_verified": 15,
+        "covered_by_fixture": false,
+        "fixture_flows": [
+          "index"
+        ],
         "id": "a-index",
         "missing_structs": [],
         "missing_transitions": [],
@@ -107,6 +142,10 @@
       {
         "claims_total": 3,
         "claims_verified": 3,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "bitmap"
+        ],
         "id": "a-bitmap",
         "missing_structs": [],
         "missing_transitions": [],
@@ -117,6 +156,10 @@
       {
         "claims_total": 14,
         "claims_verified": 14,
+        "covered_by_fixture": false,
+        "fixture_flows": [
+          "naming"
+        ],
         "id": "a-metafile",
         "missing_structs": [],
         "missing_transitions": [],
@@ -127,6 +170,10 @@
       {
         "claims_total": 4,
         "claims_verified": 4,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "bitmap"
+        ],
         "id": "b-allocation",
         "missing_structs": [],
         "missing_transitions": [],
@@ -137,6 +184,10 @@
       {
         "claims_total": 11,
         "claims_verified": 11,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "index"
+        ],
         "id": "b-btree-index",
         "missing_structs": [],
         "missing_transitions": [],
@@ -147,6 +198,10 @@
       {
         "claims_total": 13,
         "claims_verified": 13,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "attribute"
+        ],
         "id": "b-attribute-insert-extend",
         "missing_structs": [],
         "missing_transitions": [],
@@ -157,6 +212,10 @@
       {
         "claims_total": 11,
         "claims_verified": 11,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "runlist"
+        ],
         "id": "b-compression",
         "missing_structs": [],
         "missing_transitions": [],
@@ -167,6 +226,11 @@
       {
         "claims_total": 27,
         "claims_verified": 27,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "fixup",
+          "naming"
+        ],
         "id": "b-hardlink-rename",
         "missing_structs": [],
         "missing_transitions": [],
@@ -177,6 +241,10 @@
       {
         "claims_total": 7,
         "claims_verified": 7,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "log"
+        ],
         "id": "b-log-replay",
         "missing_structs": [],
         "missing_transitions": [],
@@ -187,6 +255,11 @@
       {
         "claims_total": 22,
         "claims_verified": 22,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "fixup",
+          "log"
+        ],
         "id": "b-crash-consistency",
         "missing_structs": [],
         "missing_transitions": [],
@@ -197,6 +270,10 @@
       {
         "claims_total": 8,
         "claims_verified": 8,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "log"
+        ],
         "id": "c-log-replay-protocol",
         "missing_structs": [],
         "missing_transitions": [],
@@ -207,6 +284,10 @@
       {
         "claims_total": 13,
         "claims_verified": 13,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "usn"
+        ],
         "id": "c-usn-journal",
         "missing_structs": [],
         "missing_transitions": [],
@@ -217,6 +298,8 @@
       {
         "claims_total": 8,
         "claims_verified": 8,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-secure-metadata",
         "missing_structs": [],
         "missing_transitions": [],
@@ -227,6 +310,10 @@
       {
         "claims_total": 5,
         "claims_verified": 5,
+        "covered_by_fixture": true,
+        "fixture_flows": [
+          "quota"
+        ],
         "id": "c-quotas",
         "missing_structs": [],
         "missing_transitions": [],
@@ -237,6 +324,8 @@
       {
         "claims_total": 3,
         "claims_verified": 3,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-reparse-points",
         "missing_structs": [],
         "missing_transitions": [],
@@ -247,6 +336,8 @@
       {
         "claims_total": 5,
         "claims_verified": 5,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
@@ -257,6 +348,8 @@
       {
         "claims_total": 5,
         "claims_verified": 5,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-efs-boundary",
         "missing_structs": [],
         "missing_transitions": [],
@@ -267,6 +360,8 @@
       {
         "claims_total": 4,
         "claims_verified": 4,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
@@ -277,6 +372,8 @@
       {
         "claims_total": 4,
         "claims_verified": 4,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-dedup",
         "missing_structs": [],
         "missing_transitions": [],
@@ -287,6 +384,8 @@
       {
         "claims_total": 9,
         "claims_verified": 9,
+        "covered_by_fixture": false,
+        "fixture_flows": [],
         "id": "c-version-matrix",
         "missing_structs": [],
         "missing_transitions": [],
@@ -324,9 +423,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 34,
+    "covered": 39,
     "covered_ratio": 1.0,
-    "expected": 34,
+    "expected": 39,
     "uncovered": 0
   },
   "unknowns": {

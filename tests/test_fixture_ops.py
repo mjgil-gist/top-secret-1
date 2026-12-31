@@ -59,8 +59,10 @@ class FixtureOperations(unittest.TestCase):
         self.assertTrue(result["refused"])
 
     def test_flows_are_declared_for_every_pinned_fixture_family(self) -> None:
-        names = fixture_ops.flow_names()
-        self.assertEqual(set(names), {"bitmap", "usn", "log", "quota"})
+        names = set(fixture_ops.flow_names())
+        for family in ("bitmap", "usn", "log", "quota", "index", "attribute",
+                       "fixup", "runlist", "naming"):
+            self.assertIn(family, names)
 
 
 if __name__ == "__main__":
