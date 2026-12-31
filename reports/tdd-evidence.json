@@ -1002,6 +1002,52 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52923581146",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-C-OPS-001",
+      "statement": "Tier C operational semantics: transaction outcome from replayed log frames, integrity-stream chunk checksums (CRC-32C / SHA-256), dedup chunk digest prefix matching, EFS boundary span and the version/build feature matrix",
+      "test_file": "tests/test_tier_c_ops.py",
+      "tests": [
+        "test_tier_c_ops.TransactionReplay.test_committed_transaction_outcome",
+        "test_tier_c_ops.TransactionReplay.test_rolled_back_transaction_outcome",
+        "test_tier_c_ops.TransactionReplay.test_active_transaction_has_no_closing_frame",
+        "test_tier_c_ops.TransactionReplay.test_outcome_ignores_frames_before_the_transaction_lsn",
+        "test_tier_c_ops.TransactionReplay.test_a_torn_frame_stops_the_replay_before_the_closing_frame",
+        "test_tier_c_ops.IntegrityStreams.test_crc32c_of_known_vector",
+        "test_tier_c_ops.IntegrityStreams.test_verify_chunks_accepts_matching_sha256_chunks",
+        "test_tier_c_ops.IntegrityStreams.test_verify_chunks_reports_a_mutated_payload",
+        "test_tier_c_ops.IntegrityStreams.test_verify_rejects_a_payload_length_mismatch",
+        "test_tier_c_ops.IntegrityStreams.test_checksum_type_none_produces_no_chunks_and_no_findings",
+        "test_tier_c_ops.DedupChunks.test_sha256_chunk_hash_matches_the_digest_prefix",
+        "test_tier_c_ops.DedupChunks.test_a_different_chunk_does_not_match",
+        "test_tier_c_ops.DedupChunks.test_sha1_algorithm_is_honoured",
+        "test_tier_c_ops.DedupChunks.test_unknown_hash_algorithm_is_reported",
+        "test_tier_c_ops.EfsBoundary.test_boundary_span_starts_after_the_header",
+        "test_tier_c_ops.EfsBoundary.test_span_rejects_an_unaligned_data_length",
+        "test_tier_c_ops.EfsBoundary.test_span_rejects_a_wrong_marker",
+        "test_tier_c_ops.VersionMatrix.test_matrix_declares_tiers_for_supported_versions",
+        "test_tier_c_ops.VersionMatrix.test_supports_lookup",
+        "test_tier_c_ops.VersionMatrix.test_requires_rejects_an_unsupported_feature"
+      ],
+      "claims": [
+        "T-T-018",
+        "T-T-019",
+        "T-T-020",
+        "T-T-021"
+      ],
+      "red": {
+        "sha": "1f254ce",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52928315828",
+        "outcome": "failure",
+        "failed_tests": 20
+      },
+      "green": {
+        "sha": "c8e5a00",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52932427832",
+        "outcome": "success"
+      }
     }
   ]
 }
