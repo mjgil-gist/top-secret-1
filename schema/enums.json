@@ -503,6 +503,24 @@
           "meaning": "Win32 and DOS namespace"
         }
       ]
+    },
+    {
+      "field": "INDEX_ENTRY.flags",
+      "type": "u16",
+      "values": [
+        {
+          "raw": 0,
+          "meaning": "no flags set"
+        },
+        {
+          "raw": 1,
+          "meaning": "entry points to a sub-node"
+        },
+        {
+          "raw": 2,
+          "meaning": "last entry in the node"
+        }
+      ]
     }
   ]
 }

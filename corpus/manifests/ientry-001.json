@@ -1,0 +1,27 @@
+{
+  "fixture_id": "ientry-001",
+  "description": "abstract index entry fixture: entry pointing to a sub-node, 16-byte key, session seed 1",
+  "structure": "INDEX_ENTRY",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_index_entry.py",
+    "sha256": "a76ef42564959a700378782e05be2082bb2b990c488d23556af97e9a930164ee"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "INDEX_ENTRY"},
+  "seed": 1,
+  "parameters": {
+    "file_reference": 5,
+    "entry_length": 32,
+    "stream_length": 24,
+    "key_length": 16,
+    "flags": 1
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 16,
+      "sha256": "b1c6a5624dd0b3a88f44467be6b42f4157c2ed881582c96cc6e310a3a7475ebf",
+      "published": false
+    }
+  ]
+}

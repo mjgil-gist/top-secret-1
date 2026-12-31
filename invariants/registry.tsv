@@ -62,3 +62,8 @@ INV-ATT-014	ATT	A	file name length is non-zero and allocated size covers the rea
 INV-ATT-015	ATT	A	attribute list record length covers the fixed entry	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC
 INV-ATT-016	ATT	A	attribute list type belongs to the attribute type value set	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC
 INV-ATT-017	ATT	B	attribute list name offset is zero when absent and after the entry otherwise	tools/check_naming_invariants.py	corpus/manifests/attrlist-001.json	DOC
+INV-IDX-005	IDX	A	index entry flags belong to the enumerated value set	tools/check_index_grammar_invariants.py	corpus/manifests/ientry-001.json	DOC
+INV-IDX-006	IDX	A	index entry length covers the fixed entry and stream length covers the key	tools/check_index_grammar_invariants.py	corpus/manifests/ientry-001.json	DOC
+INV-IDX-007	IDX	A	index allocation block signature matches the fixed index block marker	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC
+INV-IDX-008	IDX	A	index allocation block update sequence array verifies across its sectors	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC
+INV-IDX-009	IDX	B	index allocation array sits after the block header and fits the block	tools/check_index_grammar_invariants.py	corpus/manifests/iblock-001.json	DOC

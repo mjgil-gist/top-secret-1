@@ -128,6 +128,16 @@ F-ATTRIBUTE_LIST_ENTRY.name_offset	field	ATTRIBUTE_LIST_ENTRY.name_offset	ATTRIB
 F-ATTRIBUTE_LIST_ENTRY.start_vcn	field	ATTRIBUTE_LIST_ENTRY.start_vcn	ATTRIBUTE_LIST_ENTRY.start_vcn declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 F-ATTRIBUTE_LIST_ENTRY.base_record_ref	field	ATTRIBUTE_LIST_ENTRY.base_record_ref	ATTRIBUTE_LIST_ENTRY.base_record_ref declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 F-ATTRIBUTE_LIST_ENTRY.attribute_id	field	ATTRIBUTE_LIST_ENTRY.attribute_id	ATTRIBUTE_LIST_ENTRY.attribute_id declared with provenance DOC	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
+F-INDEX_ENTRY.file_reference	field	INDEX_ENTRY.file_reference	INDEX_ENTRY.file_reference declared with provenance DOC	unverified		
+F-INDEX_ENTRY.entry_length	field	INDEX_ENTRY.entry_length	INDEX_ENTRY.entry_length declared with provenance DOC	unverified		
+F-INDEX_ENTRY.stream_length	field	INDEX_ENTRY.stream_length	INDEX_ENTRY.stream_length declared with provenance DOC	unverified		
+F-INDEX_ENTRY.key_length	field	INDEX_ENTRY.key_length	INDEX_ENTRY.key_length declared with provenance DOC	unverified		
+F-INDEX_ENTRY.flags	field	INDEX_ENTRY.flags	INDEX_ENTRY.flags declared with provenance DOC	unverified		
+F-INDEX_ALLOCATION_HEADER.block_signature	field	INDEX_ALLOCATION_HEADER.block_signature	INDEX_ALLOCATION_HEADER.block_signature declared with provenance DOC	unverified		
+F-INDEX_ALLOCATION_HEADER.usa_offset	field	INDEX_ALLOCATION_HEADER.usa_offset	INDEX_ALLOCATION_HEADER.usa_offset declared with provenance DOC	unverified		
+F-INDEX_ALLOCATION_HEADER.usa_count	field	INDEX_ALLOCATION_HEADER.usa_count	INDEX_ALLOCATION_HEADER.usa_count declared with provenance DOC	unverified		
+F-INDEX_ALLOCATION_HEADER.lsn	field	INDEX_ALLOCATION_HEADER.lsn	INDEX_ALLOCATION_HEADER.lsn declared with provenance DOC	unverified		
+F-INDEX_ALLOCATION_HEADER.vcn	field	INDEX_ALLOCATION_HEADER.vcn	INDEX_ALLOCATION_HEADER.vcn declared with provenance DOC	unverified		
 V-MFT_ENTRY.flags=0	enum	MFT_ENTRY.flags=0	MFT_ENTRY.flags=0 means no flags set	unverified		
 V-MFT_ENTRY.flags=1	enum	MFT_ENTRY.flags=1	MFT_ENTRY.flags=1 means entry in use	unverified		
 V-MFT_ENTRY.flags=2	enum	MFT_ENTRY.flags=2	MFT_ENTRY.flags=2 means directory entry	unverified		
@@ -219,6 +229,9 @@ V-FILE_NAME_ATTRIBUTE.name_namespace=0	enum	FILE_NAME_ATTRIBUTE.name_namespace=0
 V-FILE_NAME_ATTRIBUTE.name_namespace=1	enum	FILE_NAME_ATTRIBUTE.name_namespace=1	FILE_NAME_ATTRIBUTE.name_namespace=1 means Win32 namespace	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 V-FILE_NAME_ATTRIBUTE.name_namespace=2	enum	FILE_NAME_ATTRIBUTE.name_namespace=2	FILE_NAME_ATTRIBUTE.name_namespace=2 means DOS namespace	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 V-FILE_NAME_ATTRIBUTE.name_namespace=3	enum	FILE_NAME_ATTRIBUTE.name_namespace=3	FILE_NAME_ATTRIBUTE.name_namespace=3 means Win32 and DOS namespace	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
+V-INDEX_ENTRY.flags=0	enum	INDEX_ENTRY.flags=0	INDEX_ENTRY.flags=0 means no flags set	unverified		
+V-INDEX_ENTRY.flags=1	enum	INDEX_ENTRY.flags=1	INDEX_ENTRY.flags=1 means entry points to a sub-node	unverified		
+V-INDEX_ENTRY.flags=2	enum	INDEX_ENTRY.flags=2	INDEX_ENTRY.flags=2 means last entry in the node	unverified		
 I-INV-HDR-001	invariant	INV-HDR-001	INV-HDR-001: header signature matches expected marker	unverified		
 I-INV-HDR-002	invariant	INV-HDR-002	INV-HDR-002: unit size is a power of two and >= group size	unverified		
 I-INV-IDX-001	invariant	INV-IDX-001	INV-IDX-001: index entry covers at least one unit	unverified		
@@ -282,6 +295,11 @@ I-INV-ATT-014	invariant	INV-ATT-014	INV-ATT-014: file name length is non-zero an
 I-INV-ATT-015	invariant	INV-ATT-015	INV-ATT-015: attribute list record length covers the fixed entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 I-INV-ATT-016	invariant	INV-ATT-016	INV-ATT-016: attribute list type belongs to the attribute type value set	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
 I-INV-ATT-017	invariant	INV-ATT-017	INV-ATT-017: attribute list name offset is zero when absent and after the entry otherwise	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52862301278	https://github.com/mjgil-gist/top-secret-1/actions/runs/52865119556
+I-INV-IDX-005	invariant	INV-IDX-005	INV-IDX-005: index entry flags belong to the enumerated value set	unverified		
+I-INV-IDX-006	invariant	INV-IDX-006	INV-IDX-006: index entry length covers the fixed entry and stream length covers the key	unverified		
+I-INV-IDX-007	invariant	INV-IDX-007	INV-IDX-007: index allocation block signature matches the fixed index block marker	unverified		
+I-INV-IDX-008	invariant	INV-IDX-008	INV-IDX-008: index allocation block update sequence array verifies across its sectors	unverified		
+I-INV-IDX-009	invariant	INV-IDX-009	INV-IDX-009: index allocation array sits after the block header and fits the block	unverified		
 T-T-001	transition	T-001	T-001: an index entry resolves to an in-bounds unit range of the declared header geometry	unverified		
 T-T-002	transition	T-002	T-002: a run entry of allocated kind describes a non-empty run with a data reference	unverified		
 T-T-003	transition	T-003	T-003: an in-use record entry carries a non-empty payload reference	unverified		

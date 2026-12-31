@@ -1,0 +1,27 @@
+{
+  "fixture_id": "iblock-001",
+  "description": "abstract index allocation block fixture: one sector, fixup applied, session seed 1",
+  "structure": "INDEX_ALLOCATION_HEADER",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_index_block.py",
+    "sha256": "56c0dba8bdaa84cc86426ddc995c40a1cef7610fbcf98e4f5b835c024016be4d"
+  },
+  "schema": {"path": "schema/format.idl", "struct": "INDEX_ALLOCATION_HEADER"},
+  "seed": 1,
+  "parameters": {
+    "usa_offset": 24,
+    "usa_count": 2,
+    "lsn": 1000,
+    "vcn": 0,
+    "update_sequence": 4660
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 512,
+      "sha256": "abdafa0841c913b432116e943fbb54644463aaca9ae8770c3a923f4639c9ca02",
+      "published": false
+    }
+  ]
+}
