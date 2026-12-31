@@ -360,6 +360,43 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52877673867",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "TIER-B-OPS-001",
+      "statement": "Tier B transitions: bitmap allocation/deallocation (first-free search, no-space and invalid-index errors) and MFT record hard link add/remove",
+      "test_file": "tests/test_tier_b_ops.py",
+      "tests": [
+        "test_tier_b_ops.BitmapTransitions.test_allocate_returns_first_free_clusters_and_marks_them",
+        "test_tier_b_ops.BitmapTransitions.test_deallocate_frees_the_clusters_for_reallocation",
+        "test_tier_b_ops.BitmapTransitions.test_allocate_raises_when_the_bitmap_is_full",
+        "test_tier_b_ops.BitmapTransitions.test_deallocate_rejects_a_cluster_that_is_already_free",
+        "test_tier_b_ops.BitmapTransitions.test_deallocate_rejects_an_out_of_range_cluster",
+        "test_tier_b_ops.BitmapTransitions.test_allocate_rejects_a_cluster_count_that_does_not_fit_the_data",
+        "test_tier_b_ops.BitmapTransitions.test_free_clusters_ignores_trailing_padding_bits",
+        "test_tier_b_ops.HardLinkTransitions.test_add_link_increments_the_hard_link_count",
+        "test_tier_b_ops.HardLinkTransitions.test_remove_link_decrements_and_reports_the_last_link",
+        "test_tier_b_ops.HardLinkTransitions.test_remove_link_on_a_multi_link_record_is_not_last",
+        "test_tier_b_ops.HardLinkTransitions.test_remove_link_rejects_a_record_without_links",
+        "test_tier_b_ops.HardLinkTransitions.test_add_link_rejects_a_record_that_is_not_an_in_use_record",
+        "test_tier_b_ops.HardLinkTransitions.test_link_count_round_trips_through_the_header_offset"
+      ],
+      "claims": [
+        "T-T-008",
+        "T-T-009"
+      ],
+      "red": {
+        "sha": "5a74749",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52879140504",
+        "outcome": "failure",
+        "failed_tests": 13
+      },
+      "green": {
+        "sha": "a0a724a",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52881020653",
+        "outcome": "success"
+      }
     }
   ]
 }
