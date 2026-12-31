@@ -1296,6 +1296,53 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "FIXTURE-ROADMAP-001",
+      "statement": "fixture-level flows for the remaining roadmap items (header geometry, attribute list, index root + allocation block fixup, metafile layout, security descriptor, reparse point, transaction outcome, EFS span, integrity verdict, dedup match, system version fields) and the dashboard fixture_missing per-tier gate",
+      "test_file": "tests/test_fixture_ops_roadmap.py",
+      "tests": [
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_header_flow_reads_the_pinned_geometry",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_attribute_list_flow_reads_the_pinned_entry",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_index_root_flow_reads_the_pinned_root_and_block",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_metafile_flow_reads_the_pinned_layout",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_secure_flow_reads_the_pinned_descriptor",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_reparse_flow_reads_the_pinned_point",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_txf_flow_returns_the_active_outcome",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_efs_flow_returns_the_encrypted_span",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_integrity_flow_verifies_a_payload_with_the_pinned_header",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_dedup_flow_checks_the_pinned_record_against_its_chunk",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_sys_version_flow_maps_the_pinned_version",
+        "test_fixture_ops_roadmap.RemainingFixtureFlows.test_new_flows_are_named",
+        "test_fixture_ops_roadmap.FixtureCoverageGate.test_dashboard_reports_fixture_missing_per_tier",
+        "test_fixture_ops_roadmap.FixtureCoverageGate.test_no_roadmap_item_is_missing_a_fixture_flow"
+      ],
+      "claims": [
+        "T-T-041",
+        "T-T-042",
+        "T-T-043",
+        "T-T-044",
+        "T-T-045",
+        "T-T-046",
+        "T-T-047",
+        "T-T-048",
+        "T-T-049",
+        "T-T-050",
+        "T-T-051"
+      ],
+      "red": {
+        "sha": "1184e89",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182",
+        "outcome": "failure",
+        "failed_tests": 14
+      },
+      "green": {
+        "sha": "0ffc218",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017",
+        "outcome": "success"
+      }
     }
   ]
 }

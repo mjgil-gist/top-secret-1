@@ -484,14 +484,14 @@ T-T-037	transition	T-037	T-037: a fixture-driven attribute flow appends the decl
 T-T-038	transition	T-038	T-038: a fixture-driven fixup flow verifies a two-sector update sequence array	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416	https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866
 T-T-039	transition	T-039	T-039: a fixture-driven runlist flow decodes the pinned geometry into one allocated run	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416	https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866
 T-T-040	transition	T-040	T-040: a fixture-driven naming flow renames the pinned file name and increments the hard link count	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52973354416	https://github.com/mjgil-gist/top-secret-1/actions/runs/52977427866
-T-T-041	transition	T-041	T-041: a fixture-driven header flow reads the pinned geometry through schema offsets	unverified		
-T-T-042	transition	T-042	T-042: a fixture-driven attribute list flow reads the pinned entry	unverified		
-T-T-043	transition	T-043	T-043: a fixture-driven index root flow reads the pinned root and verifies the pinned allocation block fixup	unverified		
-T-T-044	transition	T-044	T-044: a fixture-driven metafile flow reads the pinned metafile layout	unverified		
-T-T-045	transition	T-045	T-045: a fixture-driven security flow reads the pinned descriptor	unverified		
-T-T-046	transition	T-046	T-046: a fixture-driven reparse flow reads the pinned tag and target length	unverified		
-T-T-047	transition	T-047	T-047: a fixture-driven transaction flow reports the active outcome for the pinned record	unverified		
-T-T-048	transition	T-048	T-048: a fixture-driven EFS flow returns the pinned encrypted span length	unverified		
-T-T-049	transition	T-049	T-049: a fixture-driven integrity flow accepts a payload sealed with the pinned header	unverified		
-T-T-050	transition	T-050	T-050: a fixture-driven dedup flow matches the pinned chunk record against its digest	unverified		
-T-T-051	transition	T-051	T-051: a fixture-driven system flow maps the pinned version fields	unverified		
+T-T-041	transition	T-041	T-041: a fixture-driven header flow reads the pinned geometry through schema offsets	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-042	transition	T-042	T-042: a fixture-driven attribute list flow reads the pinned entry	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-043	transition	T-043	T-043: a fixture-driven index root flow reads the pinned root and verifies the pinned allocation block fixup	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-044	transition	T-044	T-044: a fixture-driven metafile flow reads the pinned metafile layout	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-045	transition	T-045	T-045: a fixture-driven security flow reads the pinned descriptor	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-046	transition	T-046	T-046: a fixture-driven reparse flow reads the pinned tag and target length	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-047	transition	T-047	T-047: a fixture-driven transaction flow reports the active outcome for the pinned record	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-048	transition	T-048	T-048: a fixture-driven EFS flow returns the pinned encrypted span length	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-049	transition	T-049	T-049: a fixture-driven integrity flow accepts a payload sealed with the pinned header	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-050	transition	T-050	T-050: a fixture-driven dedup flow matches the pinned chunk record against its digest	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
+T-T-051	transition	T-051	T-051: a fixture-driven system flow maps the pinned version fields	verified	https://github.com/mjgil-gist/top-secret-1/actions/runs/52981172182	https://github.com/mjgil-gist/top-secret-1/actions/runs/52984902017
