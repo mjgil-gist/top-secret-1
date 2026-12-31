@@ -46,5 +46,7 @@ jobs:
         run: python tools/check_evidence.py
       - name: Invariant checks
         run: python tools/acceptance.py
+      - name: Dashboard strict gate
+        run: python tools/dashboard.py --strict
       - name: Test suite
         run: python -m unittest discover -s tests

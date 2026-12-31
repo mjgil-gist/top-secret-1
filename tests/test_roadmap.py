@@ -57,13 +57,12 @@ class RoadmapMatrix(unittest.TestCase):
             self.assertIn(item["status"], ("covered", "partial"), item["id"])
             self.assertGreater(item["claims_total"], 0, item["id"])
 
-    def test_roadmap_status_is_partial_while_claims_unverified(self) -> None:
+    def test_roadmap_covered_items_have_all_claims_verified(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
-        partial = [i["id"] for i in roadmap["items"] if i["status"] == "partial"]
-        self.assertTrue(partial)
         for item in roadmap["items"]:
             if item["status"] == "covered":
                 self.assertEqual(item["claims_verified"], item["claims_total"], item["id"])
+            self.assertNotEqual(item["status"], "missing", item["id"])
 
     def test_roadmap_statuses_are_derived_from_the_surface(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
