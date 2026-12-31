@@ -110,8 +110,7 @@ class AttributeInsertion(unittest.TestCase):
     def test_insert_rejects_a_record_length_below_the_attribute_header(self) -> None:
         record = self._record()
         with self.assertRaises(attr_insert.AttrInsertError):
-            attr_insert.insert(56, 0, attribute(8)) if False else attr_insert.insert(
-                record, 56, 80, attribute(8))
+            attr_insert.insert(record, 56, 80, attribute(8))
 
 
 if __name__ == "__main__":
