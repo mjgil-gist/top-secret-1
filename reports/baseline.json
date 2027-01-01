@@ -1,19 +1,19 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 514,
+    "total": 519,
     "unverified": 0,
-    "verified": 514,
+    "verified": 519,
     "verified_ratio": 1.0
   },
   "invariants": {
-    "implemented": 95,
+    "implemented": 99,
     "implemented_ratio": 1.0,
     "pending": 0,
-    "total": 95
+    "total": 99
   },
   "roadmap": {
-    "gaps_total": 9,
+    "gaps_total": 8,
     "items": [
       {
         "claims_total": 27,
@@ -22,9 +22,7 @@
         "fixture_flows": [
           "header"
         ],
-        "gaps": [
-          "geometry constraints beyond the declared struct offsets"
-        ],
+        "gaps": [],
         "id": "a-boot-header",
         "missing_structs": [],
         "missing_transitions": [],
@@ -464,7 +462,7 @@
       "A": {
         "covered": 11,
         "fixture_missing": 0,
-        "gaps": 1,
+        "gaps": 0,
         "missing": 0,
         "partial": 0,
         "total": 11
@@ -494,9 +492,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 68,
+    "covered": 69,
     "covered_ratio": 1.0,
-    "expected": 68,
+    "expected": 69,
     "uncovered": 0
   },
   "unknowns": {

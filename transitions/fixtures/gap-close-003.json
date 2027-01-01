@@ -1,0 +1,11 @@
+{
+  "note": "abstract gap-closure transition fixture: header and volume-info geometry agreement; exercised by tests/test_geometry_constraints.py",
+  "transitions": [
+    "T-070"
+  ],
+  "tests": [
+    "test_geometry_constraints.GeometryAgreement",
+    "test_geometry_constraints.GeometryInvariants",
+    "test_geometry_constraints.GeometryFixtureFlow"
+  ]
+}

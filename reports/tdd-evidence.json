@@ -1643,6 +1643,50 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53051465475",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GEOMETRY-CONSTRAINTS-001",
+      "statement": "closes the a-boot-header gap: the boot header geometry agrees with the volume-info geometry (unit count, unit references inside the declared unit span, group size dividing the unit size, and the record area starting inside the volume byte span)",
+      "test_file": "tests/test_geometry_constraints.py",
+      "tests": [
+        "test_geometry_constraints.GeometryAgreement.test_the_pinned_header_and_volume_geometry_agrees",
+        "test_geometry_constraints.GeometryAgreement.test_the_geometry_summary_reports_both_sides",
+        "test_geometry_constraints.GeometryAgreement.test_a_total_units_that_disagrees_with_the_volume_unit_count_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_an_index_reference_past_the_unit_span_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_a_mirror_reference_past_the_unit_span_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_a_journal_reference_past_the_unit_span_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_the_last_unit_reference_is_still_inside_the_span",
+        "test_geometry_constraints.GeometryAgreement.test_a_zero_total_units_geometry_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_a_group_size_that_does_not_divide_the_unit_size_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_a_integer_reference_helper_accepts_only_in_span_units",
+        "test_geometry_constraints.GeometryAgreement.test_a_record_offset_past_the_volume_byte_span_is_reported",
+        "test_geometry_constraints.GeometryAgreement.test_a_record_offset_inside_the_volume_byte_span_is_accepted",
+        "test_geometry_constraints.GeometryInvariants.test_inv_hdr_008_rejects_a_unit_count_disagreement",
+        "test_geometry_constraints.GeometryInvariants.test_inv_hdr_009_rejects_a_reference_past_the_unit_span",
+        "test_geometry_constraints.GeometryInvariants.test_inv_hdr_010_rejects_a_group_size_that_does_not_divide_the_unit",
+        "test_geometry_constraints.GeometryInvariants.test_inv_hdr_011_rejects_a_record_offset_past_the_volume_span",
+        "test_geometry_constraints.GeometryFixtureFlow.test_geometry_flow_reports_the_pinned_agreement"
+      ],
+      "claims": [
+        "I-INV-HDR-008",
+        "I-INV-HDR-009",
+        "I-INV-HDR-010",
+        "I-INV-HDR-011",
+        "T-T-070"
+      ],
+      "red": {
+        "sha": "7e57c86",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53055831366",
+        "outcome": "failure",
+        "failed_tests": 16
+      },
+      "green": {
+        "sha": "3f2ad04",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53060287822",
+        "outcome": "success"
+      }
     }
   ]
 }

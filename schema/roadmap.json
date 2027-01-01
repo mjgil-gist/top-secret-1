@@ -12,9 +12,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "geometry constraints beyond the declared struct offsets"
-      ]
+      "gaps": []
     },
     {
       "id": "a-mft-record",

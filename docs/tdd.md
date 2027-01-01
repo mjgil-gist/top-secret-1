@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 35
+Entries: 36
 
 ## ATTRIBUTE-BODY-001
 
@@ -203,6 +203,32 @@ Entries: 35
   - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_keeps_only_records_at_or_above_the_retention_usn`
   - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_by_policy_is_idempotent_and_continues_ordering`
   - `test_gap_close_002.RetentionPolicyCompaction.test_policy_retention_is_the_tail_minus_a_window`
+
+## GEOMETRY-CONSTRAINTS-001
+
+- statement: closes the a-boot-header gap: the boot header geometry agrees with the volume-info geometry (unit count, unit references inside the declared unit span, group size dividing the unit size, and the record area starting inside the volume byte span)
+- test file: `tests/test_geometry_constraints.py`
+- tests: 17
+- red: 7e57c86 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53055831366` (failure)
+- green: 3f2ad04 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53060287822` (success)
+- claims: 5
+  - `test_geometry_constraints.GeometryAgreement.test_the_pinned_header_and_volume_geometry_agrees`
+  - `test_geometry_constraints.GeometryAgreement.test_the_geometry_summary_reports_both_sides`
+  - `test_geometry_constraints.GeometryAgreement.test_a_total_units_that_disagrees_with_the_volume_unit_count_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_an_index_reference_past_the_unit_span_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_a_mirror_reference_past_the_unit_span_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_a_journal_reference_past_the_unit_span_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_the_last_unit_reference_is_still_inside_the_span`
+  - `test_geometry_constraints.GeometryAgreement.test_a_zero_total_units_geometry_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_a_group_size_that_does_not_divide_the_unit_size_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_a_integer_reference_helper_accepts_only_in_span_units`
+  - `test_geometry_constraints.GeometryAgreement.test_a_record_offset_past_the_volume_byte_span_is_reported`
+  - `test_geometry_constraints.GeometryAgreement.test_a_record_offset_inside_the_volume_byte_span_is_accepted`
+  - `test_geometry_constraints.GeometryInvariants.test_inv_hdr_008_rejects_a_unit_count_disagreement`
+  - `test_geometry_constraints.GeometryInvariants.test_inv_hdr_009_rejects_a_reference_past_the_unit_span`
+  - `test_geometry_constraints.GeometryInvariants.test_inv_hdr_010_rejects_a_group_size_that_does_not_divide_the_unit`
+  - `test_geometry_constraints.GeometryInvariants.test_inv_hdr_011_rejects_a_record_offset_past_the_volume_span`
+  - `test_geometry_constraints.GeometryFixtureFlow.test_geometry_flow_reports_the_pinned_agreement`
 
 ## INDEX-GRAMMAR-001
 
