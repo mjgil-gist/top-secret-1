@@ -1,0 +1,120 @@
+{
+  "all_versions_same": true,
+  "generated_by": "scripts/version_matrix.py",
+  "generated_by_sha256": "6cf6e5525fa3cd7091ad53fb35e7608055b09d429000a2b4cb83aa23093c2ab4",
+  "manifest_agree": true,
+  "mkntfs_manifest": {
+    "binary_sha256": "ade7828f157bac47603766cc0a852a2bf516f052cabd8d337554290033d2ec7d",
+    "name": "mkntfs",
+    "version": "mkntfs v2022.10.3 (libntfs-3g)"
+  },
+  "schema": "ntfs-tool-version-matrix/1",
+  "tool_dir": "tools/ntfs/bin",
+  "tools": {
+    "mkntfs": {
+      "binary_sha256": "ade7828f157bac47603766cc0a852a2bf516f052cabd8d337554290033d2ec7d",
+      "binary_size": 133320,
+      "name": "mkntfs",
+      "version": "2022.10.3",
+      "version_string": "mkntfs v2022.10.3"
+    },
+    "ntfs-3g": {
+      "binary_sha256": "0a5443d1bc694e2eaebc6689e9dfd362c2552a45ec8a5ffe0440c1aaafd465cc",
+      "binary_size": 199472,
+      "name": "ntfs-3g",
+      "version": "2022.10.3",
+      "version_string": "ntfs-3g v2022.10.3"
+    },
+    "ntfscat": {
+      "binary_sha256": "9e52917ad3caf0d4cc61127bcbfe6fd7d392e50e0107ee0a2979ef3e59baf0a6",
+      "binary_size": 67776,
+      "name": "ntfscat",
+      "version": "2022.10.3",
+      "version_string": "ntfscat v2022.10.3"
+    },
+    "ntfsclone": {
+      "binary_sha256": "36eac5f124205eda05d7774707460b974644d80d2d656aceb1f2b72d81b4304b",
+      "binary_size": 67792,
+      "name": "ntfsclone",
+      "version": "2022.10.3",
+      "version_string": "ntfsclone v2022.10.3"
+    },
+    "ntfscluster": {
+      "binary_sha256": "0893001568a66f6cccee10e756a93b325f444409d054b9e93367becceeb53559",
+      "binary_size": 67776,
+      "name": "ntfscluster",
+      "version": "2022.10.3",
+      "version_string": "ntfscluster v2022.10.3"
+    },
+    "ntfscmp": {
+      "binary_sha256": "d0ea1807ea8d384a5c2480fb868b5f0911f629835c676f30a02201045231c456",
+      "binary_size": 67776,
+      "name": "ntfscmp",
+      "version": "2022.10.3",
+      "version_string": "ntfscmp v2022.10.3"
+    },
+    "ntfscp": {
+      "binary_sha256": "43f2d74a5a68f590d911037b68a09450f3f53439cc8b60d39b3fed84eed2409e",
+      "binary_size": 67776,
+      "name": "ntfscp",
+      "version": "2022.10.3",
+      "version_string": "ntfscp v2022.10.3"
+    },
+    "ntfsfallocate": {
+      "binary_sha256": "4212bb782627f0a27414e2ac62e047b19e7cd1cc945637b67acbc3eef77ffc38",
+      "binary_size": 67784,
+      "name": "ntfsfallocate",
+      "version": "2022.10.3",
+      "version_string": "ntfsfallocate v2022.10.3"
+    },
+    "ntfsfix": {
+      "binary_sha256": "1b48b7a6a9f225f9eb9bce38762da6aa43efefb279958a5c45f9050a15c50363",
+      "binary_size": 67880,
+      "name": "ntfsfix",
+      "version": "2022.10.3",
+      "version_string": "ntfsfix v2022.10.3"
+    },
+    "ntfsinfo": {
+      "binary_sha256": "0b6d86a879a90dfc03ec8f4e74a5a53f39c8e8b67222b2208f057c81846ba088",
+      "binary_size": 67792,
+      "name": "ntfsinfo",
+      "version": "2022.10.3",
+      "version_string": "ntfsinfo v2022.10.3"
+    },
+    "ntfslabel": {
+      "binary_sha256": "5dbb81bcbddffad89c6a92eaf495ddf814c3cfaad2b7269d0affed649010abc7",
+      "binary_size": 67776,
+      "name": "ntfslabel",
+      "version": "2022.10.3",
+      "version_string": "ntfslabel v2022.10.3"
+    },
+    "ntfsls": {
+      "binary_sha256": "7f8b1b5fb13c0b462ee660a5ee7500da0b3b1c3f8d7dd95e783d1ae88aafb560",
+      "binary_size": 68856,
+      "name": "ntfsls",
+      "version": "2022.10.3",
+      "version_string": "ntfsls v2022.10.3"
+    },
+    "ntfsrecover": {
+      "binary_sha256": "830661e870e5ba2745a9ad4e99faf61aa0e2cf22fb8bca19c005bd1f3f6015f4",
+      "binary_size": 133408,
+      "name": "ntfsrecover",
+      "version": "2022.10.3",
+      "version_string": "ntfsrecover v2022.10.3"
+    },
+    "ntfsresize": {
+      "binary_sha256": "3053b1eaf417384150a23d42c0714473ad18be65fd88c055f4948b8a4476da13",
+      "binary_size": 133328,
+      "name": "ntfsresize",
+      "version": "2022.10.3",
+      "version_string": "ntfsresize v2022.10.3"
+    },
+    "ntfstruncate": {
+      "binary_sha256": "a7dbe1b29a2acaaa96f9cbf7eec296feda1b68b513d1a2c5ba18ffec1da8ed4e",
+      "binary_size": 67704,
+      "name": "ntfstruncate",
+      "version": "2022.10.3",
+      "version_string": "ntfstruncate v2022.10.3"
+    }
+  }
+}

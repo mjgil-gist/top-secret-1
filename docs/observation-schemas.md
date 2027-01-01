@@ -504,3 +504,50 @@ forces the root `$I30` index into an `$INDEX_ALLOCATION` B-tree whose
 internal node entries (INDEX_ENTRY_NODE) carry `$FILE_NAME` keys; the clean
 parser's root listing must equal `ntfsls -a` (60/60 names). `block_kinds` is
 one of `leaf` / `internal` per INDX block.
+
+## `corpus/observations/secure_index_observations/secure_index.json`
+
+Schema id: `ntfs-secure-index-observations/1`
+
+Top-level: `{schema, generated_by, generated_by_sha256, fixture_count,
+all_agree, fixtures}`; `fixtures` maps `fixture_id` to `{fixture_id,
+ntfsinfo_returncode, sdh{entry_count, ntfsinfo_entry_count, end_entry_last,
+keys[{hash, id}]}, sii{entry_count, ntfsinfo_entry_count, end_entry_last,
+ids[]}, sds{keys_found[{hash, id, found, offset, length, revision}]},
+agree}`. It records MFT record 9 ($Secure): the clean parser's entry count
+for the named `$SDH` and `$SII` `$INDEX_ROOT` attributes compared with the
+`ntfsinfo -i 9` "Index entries total", the (hash, id) / id keys decoded from
+the raw index entry keys, and for each `$SDH` key the matching `$SDS` record
+header found in the security descriptor stream (length field and descriptor
+revision byte).
+
+## `corpus/observations/version_matrix/versions.json`
+
+Schema id: `ntfs-tool-version-matrix/1`
+
+Top-level: `{schema, generated_by, generated_by_sha256, tool_dir, tools,
+all_versions_same, mkntfs_manifest, manifest_agree}`. `tools` maps each
+ntfs-3g tool name (mkntfs, ntfsinfo, ntfsfix, ntfsls, ntfscat, ntfscluster,
+ntfscp, ntfslabel, ntfsfallocate, ntfstruncate, ntfsresize, ntfsclone,
+ntfscmp, ntfsrecover, ntfs-3g) to `{name, version, version_string,
+binary_sha256, binary_size}`: the version token parsed from the tool's
+`--version` output and the binary's sha256/size (hashes only - binaries stay
+in the git-ignored `tools/` prefix and are never exported).
+`mkntfs_manifest` repeats the `tool` block of
+`corpus/observations/mkntfs_matrix/manifest.json`; `manifest_agree` is true when its
+version token and binary sha256 match the `mkntfs` entry.
+
+## `corpus/observations/sds_layout_observations/sds.json`
+
+Schema id: `ntfs-sds-layout-observations/1`
+
+Top-level: `{schema, generated_by, generated_by_sha256, fixture_count,
+all_agree, fixtures}`; `fixtures` maps `fixture_id` to `{fixture_id,
+data_size, allocated_size, last_vcn, record_count, records[{offset, hash, id,
+record_offset, length, revision}], duplicate{prefix_len, offset, equal,
+records_match}, agree}`. It records the `$SDS` data stream of MFT record 9
+($Secure): the two 20-byte record headers at the stream start (hash, id,
+record offset, length; descriptor revision byte at header+20), and that the
+first `prefix_len` (252) stream bytes are repeated byte-for-byte at
+`offset == data_size - prefix_len` with the same record headers
+(`records_match`).

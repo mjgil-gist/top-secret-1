@@ -1,5 +1,5 @@
 {
- "artifact_count": 51,
+ "artifact_count": 54,
  "artifacts": [
   {
    "path": "attrdef_ntfsinfo_crosscheck/crosscheck.json",
@@ -248,10 +248,22 @@
    "size": 1890
   },
   {
+   "path": "sds_layout_observations/sds.json",
+   "schema": "ntfs-sds-layout-observations/1",
+   "sha256": "f864c674a01cf529f323b1e64d544d5b081f9813619d499c435011e2474c4807",
+   "size": 23538
+  },
+  {
    "path": "secure_index_ntfsinfo_crosscheck/crosscheck.json",
    "schema": "ntfs-secure-index-ntfsinfo-crosscheck/1",
    "sha256": "f14038d57785adda3230330c04c5cd66bf6a372d0fb765dbbcb5954a3075820b",
    "size": 16991
+  },
+  {
+   "path": "secure_index_observations/secure_index.json",
+   "schema": "ntfs-secure-index-observations/1",
+   "sha256": "db64be2ade9e13ecd4610c066ce8701b7f650ce0de8df04f9d461c1d5cf1f9b3",
+   "size": 32928
   },
   {
    "path": "specs/crash_timeline.json",
@@ -296,6 +308,12 @@
    "size": 13892
   },
   {
+   "path": "version_matrix/versions.json",
+   "schema": "ntfs-tool-version-matrix/1",
+   "sha256": "fad9d7592f2e7259d1f773ae9882670495f5b1fe04b65aaca0c68b6644b41e45",
+   "size": 4196
+  },
+  {
    "path": "volume_ntfsinfo_crosscheck/crosscheck.json",
    "schema": "ntfs-volume-ntfsinfo-crosscheck/1",
    "sha256": "a51c272f50ac039d76703178235045aa8a9f3bd05a353e9bf518dddf9bda7547",
@@ -308,8 +326,8 @@
    "size": 12798
   }
  ],
- "export_manifest_sha256": "ebf4231d8b2519fa165eb030ef7db454f5cb0d857d6da41c79e380f1778059ce",
+ "export_manifest_sha256": "57dcb61a339eed283879fb10cc05b7d11eb2c695f7db243ef3d2b001b6a8feb3",
  "note": "Sanitized observation records transferred from the private evidence campaign. Hashes are pinned at transfer time; check_observations.py re-verifies every artifact and its recorded agreement state.",
  "schema": "observation-intake/1",
- "upstream_commit": "affe8a1e5b24c2bee96077199c08a28298497d51"
+ "upstream_commit": "375d3138d02230cd77cdd47e97ea10078287ac36"
 }
