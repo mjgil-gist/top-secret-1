@@ -335,9 +335,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "boundary enforcement applied inside the record walk rather than standalone"
-      ]
+      "gaps": []
     },
     {
       "id": "c-integrity-streams",

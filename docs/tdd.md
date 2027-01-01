@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 40
+Entries: 41
 
 ## ATTRIBUTE-BODY-001
 
@@ -190,6 +190,23 @@ Entries: 40
   - `test_gap_close_004.FixtureBackedChunkStore.test_the_manifest_chunk_length_agrees_with_the_store`
   - `test_gap_close_004.FixtureBackedChunkStore.test_a_short_record_is_rejected`
   - `test_gap_close_004.FixtureBackedChunkStore.test_an_unknown_algorithm_record_is_rejected_at_load`
+
+## GAP-CLOSE-EFS-BOUNDARY-001
+
+- statement: closes the c-efs-boundary gap: the EFS boundary rule is enforced inside a record walk, rejecting a marked record with trailing bytes, a truncated span or a bad length, and passing an unmarked record through as plain
+- test file: `tests/test_gap_close_007.py`
+- tests: 8
+- red: bacbbf1 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53077815753` (failure)
+- green: 916336b `https://github.com/mjgil-gist/top-secret-1/actions/runs/53078136677` (success)
+- claims: 1
+  - `test_gap_close_007.RecordWalkBoundary.test_a_plain_record_passes_the_walk_unchanged`
+  - `test_gap_close_007.RecordWalkBoundary.test_an_encrypted_record_is_accepted_with_its_span`
+  - `test_gap_close_007.RecordWalkBoundary.test_a_record_with_trailing_bytes_is_rejected_by_the_walk`
+  - `test_gap_close_007.RecordWalkBoundary.test_a_record_truncated_before_the_span_end_is_rejected`
+  - `test_gap_close_007.RecordWalkBoundary.test_a_record_with_a_bad_length_is_rejected_by_the_walk`
+  - `test_gap_close_007.RecordWalkBoundary.test_the_record_verdict_carries_the_status_of_every_record`
+  - `test_gap_close_007.RecordWalkBoundary.test_a_walk_reject_stops_the_stream_from_accepting`
+  - `test_gap_close_007.RecordWalkBoundary.test_the_pinned_fixture_encrypted_record_round_trips`
 
 ## GAP-CLOSE-INTEGRITY-STREAMS-001
 

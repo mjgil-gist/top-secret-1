@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: EFS boundary enforced inside a record walk; exercised by tests/test_gap_close_007.py",
+  "transitions": [
+    "T-075"
+  ],
+  "tests": [
+    "test_gap_close_007.RecordWalkBoundary"
+  ]
+}

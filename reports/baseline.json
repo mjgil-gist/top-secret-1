@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 523,
+    "total": 524,
     "unverified": 0,
-    "verified": 523,
+    "verified": 524,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 4,
+    "gaps_total": 3,
     "items": [
       {
         "claims_total": 27,
@@ -393,9 +393,7 @@
         "fixture_flows": [
           "efs"
         ],
-        "gaps": [
-          "boundary enforcement applied inside the record walk rather than standalone"
-        ],
+        "gaps": [],
         "id": "c-efs-boundary",
         "missing_structs": [],
         "missing_transitions": [],
@@ -470,7 +468,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 4,
+        "gaps": 3,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -484,9 +482,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 73,
+    "covered": 74,
     "covered_ratio": 1.0,
-    "expected": 73,
+    "expected": 74,
     "uncovered": 0
   },
   "unknowns": {

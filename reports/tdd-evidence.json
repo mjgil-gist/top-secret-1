@@ -1811,6 +1811,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53076582625",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-EFS-BOUNDARY-001",
+      "statement": "closes the c-efs-boundary gap: the EFS boundary rule is enforced inside a record walk, rejecting a marked record with trailing bytes, a truncated span or a bad length, and passing an unmarked record through as plain",
+      "test_file": "tests/test_gap_close_007.py",
+      "tests": [
+        "test_gap_close_007.RecordWalkBoundary.test_a_plain_record_passes_the_walk_unchanged",
+        "test_gap_close_007.RecordWalkBoundary.test_an_encrypted_record_is_accepted_with_its_span",
+        "test_gap_close_007.RecordWalkBoundary.test_a_record_with_trailing_bytes_is_rejected_by_the_walk",
+        "test_gap_close_007.RecordWalkBoundary.test_a_record_truncated_before_the_span_end_is_rejected",
+        "test_gap_close_007.RecordWalkBoundary.test_a_record_with_a_bad_length_is_rejected_by_the_walk",
+        "test_gap_close_007.RecordWalkBoundary.test_the_record_verdict_carries_the_status_of_every_record",
+        "test_gap_close_007.RecordWalkBoundary.test_a_walk_reject_stops_the_stream_from_accepting",
+        "test_gap_close_007.RecordWalkBoundary.test_the_pinned_fixture_encrypted_record_round_trips"
+      ],
+      "claims": [
+        "T-T-075"
+      ],
+      "red": {
+        "sha": "bacbbf1",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53077815753",
+        "outcome": "failure",
+        "failed_tests": 8
+      },
+      "green": {
+        "sha": "916336b",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53078136677",
+        "outcome": "success"
+      }
     }
   ]
 }
