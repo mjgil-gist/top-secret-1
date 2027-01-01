@@ -1,0 +1,27 @@
+{
+  "fixture_id": "rprchain-001",
+  "description": "abstract reparse-chain fixture: five symbolic-link records naming the next record index and one terminal record, session seed 1",
+  "structure": "REPARSE_POINT",
+  "generator_class": "public",
+  "generator": {
+    "path": "corpus/generators/generate_reparse_chain.py",
+    "sha256": "d1252247dc0acc44c9c3c53b83a6af28cca381d54bbb9e1d6ffb7d5d7d4527a0"
+  },
+  "schema": {
+    "path": "schema/format.idl",
+    "struct": "REPARSE_POINT"
+  },
+  "seed": 1,
+  "parameters": {
+    "chain_links": 5,
+    "chain_terminal": "final"
+  },
+  "outputs": [
+    {
+      "role": "input",
+      "size": 512,
+      "sha256": "8b8e676f5bd3415df58d4bba12a62ec87f25ec0cd029adda7c20f39993ce0e6c",
+      "published": false
+    }
+  ]
+}

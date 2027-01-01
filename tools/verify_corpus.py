@@ -126,6 +126,10 @@ PARAM_FLAGS = {
     "real_size": "--real-size",
     "initialized_size": "--initialized-size",
     "compressed_size": "--compressed-size",
+    "reparse_tag": "--reparse-tag",
+    "reparse_data_length": "--reparse-data-length",
+    "chain_links": "--chain-links",
+    "chain_terminal": "--chain-terminal",
 }
 
 
