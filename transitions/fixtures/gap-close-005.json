@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: fixture-backed dedup chunk store; exercised by tests/test_gap_close_004.py",
+  "transitions": [
+    "T-072"
+  ],
+  "tests": [
+    "test_gap_close_004.FixtureBackedChunkStore"
+  ]
+}

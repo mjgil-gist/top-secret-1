@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 37
+Entries: 38
 
 ## ATTRIBUTE-BODY-001
 
@@ -173,6 +173,23 @@ Entries: 37
   - `test_fixture_ops_tierb.FixtureLevelTierB.test_tier_b_flows_are_named`
   - `test_fixture_ops_tierb.RoadmapDerivation.test_dashboard_reports_fixture_coverage_per_roadmap_item`
   - `test_fixture_ops_tierb.RoadmapDerivation.test_tier_b_items_have_fixture_level_flows`
+
+## GAP-CLOSE-DEDUP-001
+
+- statement: closes the c-dedup gap: the chunk store is backed by the pinned dedup record, serving a chunk only when its length and digest prefix match the record and rejecting a short record or an unknown hash algorithm at load
+- test file: `tests/test_gap_close_004.py`
+- tests: 8
+- red: 88a9e9c `https://github.com/mjgil-gist/top-secret-1/actions/runs/53067095241` (failure)
+- green: 95f25fe `https://github.com/mjgil-gist/top-secret-1/actions/runs/53067399370` (success)
+- claims: 1
+  - `test_gap_close_004.FixtureBackedChunkStore.test_the_store_serves_the_pinned_record_fields`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_the_stored_record_is_the_pinned_image`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_matching_the_recorded_prefix_is_served`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_that_does_not_match_the_recorded_prefix_is_not_served`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_of_the_recorded_length_other_than_the_record_length_is_rejected`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_the_manifest_chunk_length_agrees_with_the_store`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_a_short_record_is_rejected`
+  - `test_gap_close_004.FixtureBackedChunkStore.test_an_unknown_algorithm_record_is_rejected_at_load`
 
 ## GAP-CLOSE-LOG-001
 

@@ -1718,6 +1718,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53065221497",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-DEDUP-001",
+      "statement": "closes the c-dedup gap: the chunk store is backed by the pinned dedup record, serving a chunk only when its length and digest prefix match the record and rejecting a short record or an unknown hash algorithm at load",
+      "test_file": "tests/test_gap_close_004.py",
+      "tests": [
+        "test_gap_close_004.FixtureBackedChunkStore.test_the_store_serves_the_pinned_record_fields",
+        "test_gap_close_004.FixtureBackedChunkStore.test_the_stored_record_is_the_pinned_image",
+        "test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_matching_the_recorded_prefix_is_served",
+        "test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_that_does_not_match_the_recorded_prefix_is_not_served",
+        "test_gap_close_004.FixtureBackedChunkStore.test_a_chunk_of_the_recorded_length_other_than_the_record_length_is_rejected",
+        "test_gap_close_004.FixtureBackedChunkStore.test_the_manifest_chunk_length_agrees_with_the_store",
+        "test_gap_close_004.FixtureBackedChunkStore.test_a_short_record_is_rejected",
+        "test_gap_close_004.FixtureBackedChunkStore.test_an_unknown_algorithm_record_is_rejected_at_load"
+      ],
+      "claims": [
+        "T-T-072"
+      ],
+      "red": {
+        "sha": "88a9e9c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53067095241",
+        "outcome": "failure",
+        "failed_tests": 8
+      },
+      "green": {
+        "sha": "95f25fe",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53067399370",
+        "outcome": "success"
+      }
     }
   ]
 }

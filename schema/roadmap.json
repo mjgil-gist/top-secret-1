@@ -363,9 +363,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "chunk store backed by the pinned dedup fixture rather than synthetic records"
-      ]
+      "gaps": []
     },
     {
       "id": "c-version-matrix",

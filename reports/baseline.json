@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 520,
+    "total": 521,
     "unverified": 0,
-    "verified": 520,
+    "verified": 521,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 7,
+    "gaps_total": 6,
     "items": [
       {
         "claims_total": 27,
@@ -427,9 +427,7 @@
         "fixture_flows": [
           "dedup"
         ],
-        "gaps": [
-          "chunk store backed by the pinned dedup fixture rather than synthetic records"
-        ],
+        "gaps": [],
         "id": "c-dedup",
         "missing_structs": [],
         "missing_transitions": [],
@@ -476,7 +474,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 7,
+        "gaps": 6,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -490,9 +488,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 70,
+    "covered": 71,
     "covered_ratio": 1.0,
-    "expected": 70,
+    "expected": 71,
     "uncovered": 0
   },
   "unknowns": {

@@ -350,6 +350,11 @@
       "id": "T-071",
       "area": "SEC",
       "statement": "a security descriptor record stream indexes every valid descriptor by its sds_id, skips and reports an invalid record by index, keeps the later of duplicate ids, and reports a trailing partial record"
+    },
+    {
+      "id": "T-072",
+      "area": "DED",
+      "statement": "a chunk store backed by the pinned dedup record serves a chunk only when its length and digest prefix match the record, rejects a short record and an unknown hash algorithm at load"
     }
   ]
 }
