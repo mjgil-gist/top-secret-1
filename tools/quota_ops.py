@@ -69,3 +69,67 @@ def usage_ratio(record: bytes) -> float:
     if limit == 0:
         return 0.0
     return _u64(record, USED_OFFSET) / limit
+
+
+class Writer:
+    """Record-level write path that enforces the quota of every owner.
+
+    The writer holds one QUOTA_RECORD per owner security id. A write charges
+    the owner's record when the limit allows it; a write that would exceed the
+    limit is refused and marks the owner's record as exceeded; a write for an
+    owner that has no quota record is refused.
+    """
+
+    def __init__(self, records: list[bytes]) -> None:
+        self._records: dict[int, bytes] = {}
+        for record in records:
+            _check(record)
+            self._records[int.from_bytes(record[0:4], "big")] = bytes(record)
+
+    def _owner_of(self, record: bytes) -> int:
+        return int.from_bytes(record[0:4], "big")
+
+    def write(self, owner: int, amount: int) -> dict:
+        if amount < 0:
+            raise ValueError(f"amount {amount} must not be negative")
+        record = self._records.get(owner)
+        if record is None:
+            return {"allowed": False, "owner_security_id": owner,
+                    "findings": [f"owner {owner} has no quota record"]}
+        updated, allowed = charge(record, amount)
+        if allowed:
+            self._records[owner] = updated
+            return {"allowed": True, "owner_security_id": owner, "findings": []}
+        out = bytearray(record)
+        out[FLAGS_OFFSET : FLAGS_OFFSET + 4] = (
+            _u32(record, FLAGS_OFFSET) | FLAG_EXCEEDED).to_bytes(4, "big")
+        self._records[owner] = bytes(out)
+        return {"allowed": False, "owner_security_id": owner,
+                "findings": [f"owner {owner} would exceed the quota limit"]}
+
+    def apply(self, operations: list[tuple[int, int]]) -> list[dict]:
+        return [self.write(owner, amount) for owner, amount in operations]
+
+    def release(self, owner: int, amount: int) -> None:
+        record = self._records.get(owner)
+        if record is None:
+            raise ValueError(f"owner {owner} has no quota record")
+        self._records[owner] = credit(record, amount)
+
+    def used(self, owner: int) -> int:
+        record = self._records.get(owner)
+        if record is None:
+            raise ValueError(f"owner {owner} has no quota record")
+        return _u64(record, USED_OFFSET)
+
+    def exceeded(self, owner: int) -> bool:
+        record = self._records.get(owner)
+        if record is None:
+            raise ValueError(f"owner {owner} has no quota record")
+        return bool(_u32(record, FLAGS_OFFSET) & FLAG_EXCEEDED)
+
+    def record(self, owner: int) -> bytes:
+        record = self._records.get(owner)
+        if record is None:
+            raise ValueError(f"owner {owner} has no quota record")
+        return record
