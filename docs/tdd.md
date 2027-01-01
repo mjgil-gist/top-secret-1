@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 38
+Entries: 39
 
 ## ATTRIBUTE-BODY-001
 
@@ -237,6 +237,23 @@ Entries: 38
   - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_keeps_only_records_at_or_above_the_retention_usn`
   - `test_gap_close_002.RetentionPolicyCompaction.test_compaction_by_policy_is_idempotent_and_continues_ordering`
   - `test_gap_close_002.RetentionPolicyCompaction.test_policy_retention_is_the_tail_minus_a_window`
+
+## GAP-CLOSE-VERSION-MATRIX-001
+
+- statement: closes the c-version-matrix gap: the matrix declares a per-build behaviour trait table, every trait is a declared version feature, a declared build resolves its traits and an undeclared build resolves none
+- test file: `tests/test_gap_close_005.py`
+- tests: 8
+- red: f6833ef `https://github.com/mjgil-gist/top-secret-1/actions/runs/53070162181` (failure)
+- green: f013b66 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53070720622` (success)
+- claims: 1
+  - `test_gap_close_005.BuildBehaviourTable.test_the_matrix_declares_a_trait_list_for_every_build`
+  - `test_gap_close_005.BuildBehaviourTable.test_every_build_trait_is_a_declared_version_feature`
+  - `test_gap_close_005.BuildBehaviourTable.test_a_declared_build_resolves_its_traits`
+  - `test_gap_close_005.BuildBehaviourTable.test_an_undeclared_build_has_no_traits`
+  - `test_gap_close_005.BuildBehaviourTable.test_traits_are_a_subset_of_the_version_features_of_the_build`
+  - `test_gap_close_005.BuildBehaviourTable.test_build_behaviour_answers_per_build`
+  - `test_gap_close_005.BuildBehaviourTable.test_build_behaviour_agrees_with_the_build_trait_table`
+  - `test_gap_close_005.BuildBehaviourTable.test_a_build_trait_is_checked_per_build_not_only_per_version`
 
 ## GEOMETRY-CONSTRAINTS-001
 

@@ -375,9 +375,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "per-build behaviour table with behaviour checked per build"
-      ]
+      "gaps": []
     }
   ]
 }

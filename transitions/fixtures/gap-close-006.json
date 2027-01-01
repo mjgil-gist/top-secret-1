@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: per-build behaviour table in the version matrix; exercised by tests/test_gap_close_005.py",
+  "transitions": [
+    "T-073"
+  ],
+  "tests": [
+    "test_gap_close_005.BuildBehaviourTable"
+  ]
+}

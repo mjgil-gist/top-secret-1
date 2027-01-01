@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 521,
+    "total": 522,
     "unverified": 0,
-    "verified": 521,
+    "verified": 522,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 6,
+    "gaps_total": 5,
     "items": [
       {
         "claims_total": 27,
@@ -442,9 +442,7 @@
         "fixture_flows": [
           "sys_version"
         ],
-        "gaps": [
-          "per-build behaviour table with behaviour checked per build"
-        ],
+        "gaps": [],
         "id": "c-version-matrix",
         "missing_structs": [],
         "missing_transitions": [],
@@ -474,7 +472,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 6,
+        "gaps": 5,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -488,9 +486,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 71,
+    "covered": 72,
     "covered_ratio": 1.0,
-    "expected": 71,
+    "expected": 72,
     "uncovered": 0
   },
   "unknowns": {

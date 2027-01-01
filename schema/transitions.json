@@ -355,6 +355,11 @@
       "id": "T-072",
       "area": "DED",
       "statement": "a chunk store backed by the pinned dedup record serves a chunk only when its length and digest prefix match the record, rejects a short record and an unknown hash algorithm at load"
+    },
+    {
+      "id": "T-073",
+      "area": "SYS",
+      "statement": "the version matrix carries a per-build behaviour trait table: a declared build resolves its traits, an undeclared build resolves nothing, and every trait is a declared version feature"
     }
   ]
 }
