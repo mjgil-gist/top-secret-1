@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 42
+Entries: 43
 
 ## ATTRIBUTE-BODY-001
 
@@ -255,6 +255,24 @@ Entries: 42
   - `test_gap_close_008.RecordWritePath.test_the_writer_exposes_the_updated_record_bytes`
   - `test_gap_close_008.RecordWritePath.test_the_pinned_quota_fixture_round_trips_through_the_writer`
   - `test_gap_close_008.RecordWritePath.test_a_negative_amount_is_rejected`
+
+## GAP-CLOSE-REPARSE-001
+
+- statement: closes the c-reparse-points gap: target resolution walks the generated reparse-chain fixture, following numeric targets to the terminal target, reporting the hops taken, rejecting an out-of-range index, a cycle, a hop-limit overflow and a chain that is not a whole number of records, and ending with no target at a mount point
+- test file: `tests/test_gap_close_005.py`
+- tests: 9
+- red: 5a6f554 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53083995068` (failure)
+- green: 62d1f03 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53084207580` (success)
+- claims: 1
+  - `test_gap_close_005.ReparseChainWalk.test_the_generated_fixture_resolves_to_its_terminal_target`
+  - `test_gap_close_005.ReparseChainWalk.test_a_two_link_chain_resolves_through_every_record`
+  - `test_gap_close_005.ReparseChainWalk.test_the_hops_taken_are_reported`
+  - `test_gap_close_005.ReparseChainWalk.test_an_out_of_range_target_is_rejected`
+  - `test_gap_close_005.ReparseChainWalk.test_a_cycle_is_rejected`
+  - `test_gap_close_005.ReparseChainWalk.test_a_chain_longer_than_the_hop_limit_is_rejected`
+  - `test_gap_close_005.ReparseChainWalk.test_a_mount_point_record_ends_the_walk_with_no_target`
+  - `test_gap_close_005.ReparseChainWalk.test_an_empty_image_is_rejected`
+  - `test_gap_close_005.ReparseChainWalk.test_a_record_whose_header_does_not_use_the_chain_record_width_is_rejected`
 
 ## GAP-CLOSE-SECURE-001
 

@@ -1,9 +1,9 @@
 {
-  "note": "abstract gap-closure transition fixture: per-build behaviour table in the version matrix; exercised by tests/test_gap_close_005.py",
+  "note": "abstract gap-closure transition fixture: reparse chain target resolution over the generated chain fixture; exercised by tests/test_gap_close_005.py",
   "transitions": [
-    "T-073"
+    "T-077"
   ],
   "tests": [
-    "test_gap_close_005.BuildBehaviourTable"
+    "test_gap_close_005.ReparseChainWalk"
   ]
 }

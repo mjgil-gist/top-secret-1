@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 525,
+    "total": 526,
     "unverified": 0,
-    "verified": 525,
+    "verified": 526,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 2,
+    "gaps_total": 1,
     "items": [
       {
         "claims_total": 27,
@@ -357,9 +357,7 @@
         "fixture_flows": [
           "reparse"
         ],
-        "gaps": [
-          "target resolution walking a generated chain fixture"
-        ],
+        "gaps": [],
         "id": "c-reparse-points",
         "missing_structs": [],
         "missing_transitions": [],
@@ -466,7 +464,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 2,
+        "gaps": 1,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -480,9 +478,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 75,
+    "covered": 76,
     "covered_ratio": 1.0,
-    "expected": 75,
+    "expected": 76,
     "uncovered": 0
   },
   "unknowns": {

@@ -305,9 +305,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "target resolution walking a generated chain fixture"
-      ]
+      "gaps": []
     },
     {
       "id": "c-txf",

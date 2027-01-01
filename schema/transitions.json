@@ -375,6 +375,11 @@
       "id": "T-076",
       "area": "QTA",
       "statement": "quota enforcement is wired into a record-level write path: a write within the limit charges the owner record, a write past the limit is refused and marks the record exceeded, an unknown owner is refused, and a credit releases usage"
+    },
+    {
+      "id": "T-077",
+      "area": "RPR",
+      "statement": "a reparse chain generated from the pinned fixture resolves to its terminal target by following numeric targets, reports the hops taken, rejects an out-of-range index, a cycle, a chain past the hop limit and a non-record-width chain, and ends with no target at a mount point record"
     }
   ]
 }
