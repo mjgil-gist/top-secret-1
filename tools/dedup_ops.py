@@ -30,3 +30,38 @@ def matches(record: bytes, chunk: bytes) -> bool:
     digest = hashlib.new(name, chunk).digest()
     prefix = record[HASH_PREFIX_OFFSET : HASH_PREFIX_OFFSET + HASH_PREFIX_SIZE]
     return digest[:HASH_PREFIX_SIZE] == prefix
+
+
+class FixtureChunkStore:
+    """A chunk store backed by a pinned DEDUP_CHUNK_RECORD image.
+
+    The record declares the chunk offset, the chunk length, the hash algorithm
+    and the digest prefix shared by every deduplicated chunk. A chunk is served
+    when its length equals the recorded chunk length and its digest prefix
+    equals the recorded prefix under the recorded algorithm.
+    """
+
+    def __init__(self, record: bytes) -> None:
+        if len(record) < 24:
+            raise DedupError("dedup record is shorter than 24 bytes")
+        algorithm = int.from_bytes(record[12:16], "big")
+        if algorithm not in ALGORITHMS:
+            raise DedupError(f"unknown hash algorithm {algorithm}")
+        self.record = bytes(record)
+        self.chunk_offset = int.from_bytes(record[0:8], "big")
+        self.chunk_length = int.from_bytes(record[8:12], "big")
+        self.hash_algorithm = algorithm
+        self._prefix = record[16:24]
+
+    @property
+    def algorithm_name(self) -> str:
+        return ALGORITHMS[self.hash_algorithm]
+
+    def serves(self, chunk: bytes) -> bool:
+        if len(chunk) != self.chunk_length:
+            return False
+        digest = hashlib.new(self.algorithm_name, chunk).digest()
+        return digest[:HASH_PREFIX_SIZE] == self._prefix
+
+    def lookup(self, chunk: bytes) -> bytes | None:
+        return self.record if self.serves(chunk) else None
