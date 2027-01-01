@@ -1842,6 +1842,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53078136677",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-QUOTAS-001",
+      "statement": "closes the c-quotas gap: quota enforcement is wired into a record-level write path (quota_ops.Writer) that charges within the limit, refuses a write past the limit and marks the owner record exceeded, refuses an owner with no quota record, and releases usage on credit",
+      "test_file": "tests/test_gap_close_008.py",
+      "tests": [
+        "test_gap_close_008.RecordWritePath.test_a_write_within_the_limit_updates_the_owner_record",
+        "test_gap_close_008.RecordWritePath.test_a_write_past_the_limit_is_refused_and_marks_the_record_exceeded",
+        "test_gap_close_008.RecordWritePath.test_a_write_for_an_owner_without_a_quota_record_is_refused",
+        "test_gap_close_008.RecordWritePath.test_a_write_sequence_tracks_every_charge_in_order",
+        "test_gap_close_008.RecordWritePath.test_a_credit_releases_usage_through_the_writer",
+        "test_gap_close_008.RecordWritePath.test_the_writer_exposes_the_updated_record_bytes",
+        "test_gap_close_008.RecordWritePath.test_the_pinned_quota_fixture_round_trips_through_the_writer",
+        "test_gap_close_008.RecordWritePath.test_a_negative_amount_is_rejected"
+      ],
+      "claims": [
+        "T-T-076"
+      ],
+      "red": {
+        "sha": "b5f1a1f",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53079684674",
+        "outcome": "failure",
+        "failed_tests": 8
+      },
+      "green": {
+        "sha": "9cf0702",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53079836564",
+        "outcome": "success"
+      }
     }
   ]
 }

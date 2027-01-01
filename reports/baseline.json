@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 524,
+    "total": 525,
     "unverified": 0,
-    "verified": 524,
+    "verified": 525,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 3,
+    "gaps_total": 2,
     "items": [
       {
         "claims_total": 27,
@@ -342,9 +342,7 @@
         "fixture_flows": [
           "quota"
         ],
-        "gaps": [
-          "quota enforcement wired into a record-level write path"
-        ],
+        "gaps": [],
         "id": "c-quotas",
         "missing_structs": [],
         "missing_transitions": [],
@@ -468,7 +466,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 3,
+        "gaps": 2,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -482,9 +480,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 74,
+    "covered": 75,
     "covered_ratio": 1.0,
-    "expected": 74,
+    "expected": 75,
     "uncovered": 0
   },
   "unknowns": {

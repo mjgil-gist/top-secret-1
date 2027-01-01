@@ -370,6 +370,11 @@
       "id": "T-075",
       "area": "EFS",
       "statement": "the EFS boundary is enforced inside a record walk: a marked record must be exactly header plus encrypted span, a record with trailing bytes or a truncated span is rejected, and an unmarked record passes through as plain"
+    },
+    {
+      "id": "T-076",
+      "area": "QTA",
+      "statement": "quota enforcement is wired into a record-level write path: a write within the limit charges the owner record, a write past the limit is refused and marks the record exceeded, an unknown owner is refused, and a credit releases usage"
     }
   ]
 }

@@ -293,9 +293,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "quota enforcement wired into a record-level write path"
-      ]
+      "gaps": []
     },
     {
       "id": "c-reparse-points",

@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: quota enforcement in a record-level write path; exercised by tests/test_gap_close_008.py",
+  "transitions": [
+    "T-076"
+  ],
+  "tests": [
+    "test_gap_close_008.RecordWritePath"
+  ]
+}

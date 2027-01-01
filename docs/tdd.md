@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 41
+Entries: 42
 
 ## ATTRIBUTE-BODY-001
 
@@ -238,6 +238,23 @@ Entries: 41
   - `test_gap_close_001.PersistedLogChainRestart.test_chain_persists_to_disk_and_restarts_from_the_persisted_tail`
   - `test_gap_close_001.PersistedLogChainRestart.test_appending_a_frame_below_the_persisted_tail_is_rejected`
   - `test_gap_close_001.PersistedLogChainRestart.test_loading_a_chain_with_a_torn_frame_stops_before_it`
+
+## GAP-CLOSE-QUOTAS-001
+
+- statement: closes the c-quotas gap: quota enforcement is wired into a record-level write path (quota_ops.Writer) that charges within the limit, refuses a write past the limit and marks the owner record exceeded, refuses an owner with no quota record, and releases usage on credit
+- test file: `tests/test_gap_close_008.py`
+- tests: 8
+- red: b5f1a1f `https://github.com/mjgil-gist/top-secret-1/actions/runs/53079684674` (failure)
+- green: 9cf0702 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53079836564` (success)
+- claims: 1
+  - `test_gap_close_008.RecordWritePath.test_a_write_within_the_limit_updates_the_owner_record`
+  - `test_gap_close_008.RecordWritePath.test_a_write_past_the_limit_is_refused_and_marks_the_record_exceeded`
+  - `test_gap_close_008.RecordWritePath.test_a_write_for_an_owner_without_a_quota_record_is_refused`
+  - `test_gap_close_008.RecordWritePath.test_a_write_sequence_tracks_every_charge_in_order`
+  - `test_gap_close_008.RecordWritePath.test_a_credit_releases_usage_through_the_writer`
+  - `test_gap_close_008.RecordWritePath.test_the_writer_exposes_the_updated_record_bytes`
+  - `test_gap_close_008.RecordWritePath.test_the_pinned_quota_fixture_round_trips_through_the_writer`
+  - `test_gap_close_008.RecordWritePath.test_a_negative_amount_is_rejected`
 
 ## GAP-CLOSE-SECURE-001
 
