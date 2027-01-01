@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 39
+Entries: 40
 
 ## ATTRIBUTE-BODY-001
 
@@ -190,6 +190,23 @@ Entries: 39
   - `test_gap_close_004.FixtureBackedChunkStore.test_the_manifest_chunk_length_agrees_with_the_store`
   - `test_gap_close_004.FixtureBackedChunkStore.test_a_short_record_is_rejected`
   - `test_gap_close_004.FixtureBackedChunkStore.test_an_unknown_algorithm_record_is_rejected_at_load`
+
+## GAP-CLOSE-INTEGRITY-STREAMS-001
+
+- statement: closes the c-integrity-streams gap: a record-level walk decides each integrity record as accept or reject with its findings, rejects a short record or a missing declared payload, and a stream accepts only when every record accepts
+- test file: `tests/test_gap_close_006.py`
+- tests: 8
+- red: a9e797f `https://github.com/mjgil-gist/top-secret-1/actions/runs/53075806707` (failure)
+- green: a037f68 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53076582625` (success)
+- claims: 1
+  - `test_gap_close_006.RecordWalk.test_a_clean_record_accepts`
+  - `test_gap_close_006.RecordWalk.test_a_corrupted_record_rejects_with_a_checksum_finding`
+  - `test_gap_close_006.RecordWalk.test_a_walked_stream_accepts_every_record_clean_or_not`
+  - `test_gap_close_006.RecordWalk.test_stream_accept_requires_every_record_to_accept`
+  - `test_gap_close_006.RecordWalk.test_an_empty_stream_accepts_with_no_records`
+  - `test_gap_close_006.RecordWalk.test_a_record_shorter_than_its_header_is_rejected`
+  - `test_gap_close_006.RecordWalk.test_a_record_missing_its_declared_payload_is_rejected`
+  - `test_gap_close_006.RecordWalk.test_the_pinned_fixture_round_trips_as_an_accepted_record`
 
 ## GAP-CLOSE-LOG-001
 

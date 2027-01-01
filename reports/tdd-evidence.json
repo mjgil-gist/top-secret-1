@@ -1780,6 +1780,37 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53070720622",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-INTEGRITY-STREAMS-001",
+      "statement": "closes the c-integrity-streams gap: a record-level walk decides each integrity record as accept or reject with its findings, rejects a short record or a missing declared payload, and a stream accepts only when every record accepts",
+      "test_file": "tests/test_gap_close_006.py",
+      "tests": [
+        "test_gap_close_006.RecordWalk.test_a_clean_record_accepts",
+        "test_gap_close_006.RecordWalk.test_a_corrupted_record_rejects_with_a_checksum_finding",
+        "test_gap_close_006.RecordWalk.test_a_walked_stream_accepts_every_record_clean_or_not",
+        "test_gap_close_006.RecordWalk.test_stream_accept_requires_every_record_to_accept",
+        "test_gap_close_006.RecordWalk.test_an_empty_stream_accepts_with_no_records",
+        "test_gap_close_006.RecordWalk.test_a_record_shorter_than_its_header_is_rejected",
+        "test_gap_close_006.RecordWalk.test_a_record_missing_its_declared_payload_is_rejected",
+        "test_gap_close_006.RecordWalk.test_the_pinned_fixture_round_trips_as_an_accepted_record"
+      ],
+      "claims": [
+        "T-T-074"
+      ],
+      "red": {
+        "sha": "a9e797f",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53075806707",
+        "outcome": "failure",
+        "failed_tests": 7
+      },
+      "green": {
+        "sha": "a037f68",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53076582625",
+        "outcome": "success"
+      }
     }
   ]
 }

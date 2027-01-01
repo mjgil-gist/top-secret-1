@@ -349,9 +349,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "failure propagation into a record-level accept/reject path"
-      ]
+      "gaps": []
     },
     {
       "id": "c-dedup",

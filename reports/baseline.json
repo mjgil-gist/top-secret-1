@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 522,
+    "total": 523,
     "unverified": 0,
-    "verified": 522,
+    "verified": 523,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 5,
+    "gaps_total": 4,
     "items": [
       {
         "claims_total": 27,
@@ -410,9 +410,7 @@
         "fixture_flows": [
           "integrity"
         ],
-        "gaps": [
-          "failure propagation into a record-level accept/reject path"
-        ],
+        "gaps": [],
         "id": "c-integrity-streams",
         "missing_structs": [],
         "missing_transitions": [],
@@ -472,7 +470,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 5,
+        "gaps": 4,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -486,9 +484,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 72,
+    "covered": 73,
     "covered_ratio": 1.0,
-    "expected": 72,
+    "expected": 73,
     "uncovered": 0
   },
   "unknowns": {

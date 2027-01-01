@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: record-level integrity walk and stream verdict; exercised by tests/test_gap_close_006.py",
+  "transitions": [
+    "T-074"
+  ],
+  "tests": [
+    "test_gap_close_006.RecordWalk"
+  ]
+}

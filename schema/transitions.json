@@ -360,6 +360,11 @@
       "id": "T-073",
       "area": "SYS",
       "statement": "the version matrix carries a per-build behaviour trait table: a declared build resolves its traits, an undeclared build resolves nothing, and every trait is a declared version feature"
+    },
+    {
+      "id": "T-074",
+      "area": "INT",
+      "statement": "an integrity record-level walk decides each record (header, declared stream bytes, per-chunk checksums) as accept or reject with findings, and a stream accepts only when every record accepts"
     }
   ]
 }
