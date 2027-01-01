@@ -51,3 +51,49 @@ def span(header: bytes) -> tuple[int, int]:
     if data_length <= 0 or data_length % ALIGN != 0:
         raise EfsError(f"data_length {data_length} is not a positive multiple of {ALIGN}")
     return HEADER_SIZE, HEADER_SIZE + data_length
+
+
+def walk_records(records: list[bytes]) -> list[dict]:
+    """Apply the EFS boundary rule to every record of a walk.
+
+    A record that starts with the EFS marker is encrypted: the record must be
+    exactly header plus the declared encrypted span, and the walk yields that
+    span. A record that does not start with the marker is plain and passes
+    through unchanged. A record that starts with the marker but violates the
+    boundary rule is rejected with its findings.
+    """
+    verdicts: list[dict] = []
+    for record in records:
+        if not record.startswith(MARKER):
+            verdicts.append({"status": "plain", "value": record, "findings": []})
+            continue
+        try:
+            start, end = span(record)
+        except EfsError as exc:
+            verdicts.append({"status": "reject", "value": None,
+                             "findings": [str(exc)]})
+            continue
+        if end > len(record):
+            verdicts.append({"status": "reject", "value": None,
+                             "findings": [f"record of {len(record)} bytes is shorter"
+                                          f" than the encrypted span end {end}"]})
+            continue
+        if end < len(record):
+            verdicts.append({"status": "reject", "value": None,
+                             "findings": [f"record has {len(record) - end} trailing"
+                                          f" bytes after the encrypted span"]})
+            continue
+        verdicts.append({"status": "encrypted", "value": record[start:end],
+                         "findings": []})
+    return verdicts
+
+
+def walk_record_list(records: list[bytes]) -> list[dict]:
+    """Return the status, value and findings of every record in the walk."""
+    return [{"status": v["status"], "value": v["value"], "findings": v["findings"]}
+            for v in walk_records(records)]
+
+
+def walk_accepts(records: list[bytes]) -> bool:
+    """True when no record of the walk is rejected by the boundary rule."""
+    return not any(v["status"] == "reject" for v in walk_records(records))
