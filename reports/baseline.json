@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 519,
+    "total": 520,
     "unverified": 0,
-    "verified": 519,
+    "verified": 520,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 8,
+    "gaps_total": 7,
     "items": [
       {
         "claims_total": 27,
@@ -327,9 +327,7 @@
         "fixture_flows": [
           "secure"
         ],
-        "gaps": [
-          "SDS table built from the record stream rather than synthetic descriptors"
-        ],
+        "gaps": [],
         "id": "c-secure-metadata",
         "missing_structs": [],
         "missing_transitions": [],
@@ -478,7 +476,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 8,
+        "gaps": 7,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -492,9 +490,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 69,
+    "covered": 70,
     "covered_ratio": 1.0,
-    "expected": 69,
+    "expected": 70,
     "uncovered": 0
   },
   "unknowns": {

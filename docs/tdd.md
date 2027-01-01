@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 36
+Entries: 37
 
 ## ATTRIBUTE-BODY-001
 
@@ -187,6 +187,23 @@ Entries: 36
   - `test_gap_close_001.PersistedLogChainRestart.test_chain_persists_to_disk_and_restarts_from_the_persisted_tail`
   - `test_gap_close_001.PersistedLogChainRestart.test_appending_a_frame_below_the_persisted_tail_is_rejected`
   - `test_gap_close_001.PersistedLogChainRestart.test_loading_a_chain_with_a_torn_frame_stops_before_it`
+
+## GAP-CLOSE-SECURE-001
+
+- statement: closes the c-secure-metadata gap: the SDS table is built from a record stream, validating each record's descriptor, indexing the valid ones by sds_id, keeping the later of duplicate ids and reporting rejected records and a trailing partial record
+- test file: `tests/test_gap_close_003.py`
+- tests: 8
+- red: 48a287c `https://github.com/mjgil-gist/top-secret-1/actions/runs/53064837168` (failure)
+- green: 2854155 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53065221497` (success)
+- claims: 1
+  - `test_gap_close_003.SdsStream.test_a_stream_of_valid_records_indexes_every_descriptor`
+  - `test_gap_close_003.SdsStream.test_an_invalid_record_is_skipped_and_reported_by_index`
+  - `test_gap_close_003.SdsStream.test_the_record_index_counts_every_record_including_rejected_ones`
+  - `test_gap_close_003.SdsStream.test_a_duplicate_sds_id_keeps_the_later_descriptor`
+  - `test_gap_close_003.SdsStream.test_a_short_trailing_chunk_is_reported_rather_than_ignored`
+  - `test_gap_close_003.SdsStream.test_a_zero_record_size_is_rejected`
+  - `test_gap_close_003.SdsStream.test_an_empty_stream_yields_an_empty_table`
+  - `test_gap_close_003.SdsStream.test_the_pinned_descriptor_round_trips_through_a_single_record_stream`
 
 ## GAP-CLOSE-USN-001
 

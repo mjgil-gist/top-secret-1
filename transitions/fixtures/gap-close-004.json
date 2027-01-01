@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: SDS table built from the security descriptor record stream; exercised by tests/test_gap_close_003.py",
+  "transitions": [
+    "T-071"
+  ],
+  "tests": [
+    "test_gap_close_003.SdsStream"
+  ]
+}

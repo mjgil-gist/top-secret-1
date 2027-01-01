@@ -281,9 +281,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "SDS table built from the record stream rather than synthetic descriptors"
-      ]
+      "gaps": []
     },
     {
       "id": "c-quotas",
