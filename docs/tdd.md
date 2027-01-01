@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 44
+Entries: 45
 
 ## ATTRIBUTE-BODY-001
 
@@ -440,6 +440,20 @@ Entries: 44
   - `test_mft_header.MftRecordHeaderGrammar.test_fixture_signature_and_bounds`
   - `test_mft_header.MftRecordHeaderGrammar.test_flags_are_enumerated`
   - `test_mft_header.MftRecordHeaderGrammar.test_header_invariant_tool_passes`
+
+## OBS-HEADER-PROVENANCE-001
+
+- statement: the header geometry fields unit_size, group_size, total_units, index_lcn, mirror_lcn, record_code and block_code carry OBS provenance backed by the observation intake: the mkntfs matrix boot geometry agrees with the build parameters, mft/mftmirr first runs match the header locations and the signed record codes agree with the record sizes
+- test file: `tests/test_observation_backing.py`
+- tests: 5
+- red: 772ffd4 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53193874808` (failure)
+- green: 682389c `https://github.com/mjgil-gist/top-secret-1/actions/runs/53194702414` (success)
+- claims: 7
+  - `test_observation_backing.HeaderObservationBacking.test_header_geometry_fields_carry_observation_provenance`
+  - `test_observation_backing.HeaderObservationBacking.test_observed_boot_geometry_agrees_with_the_build_parameters`
+  - `test_observation_backing.HeaderObservationBacking.test_observed_mft_locations_match_the_first_data_run`
+  - `test_observation_backing.HeaderObservationBacking.test_observed_record_code_matches_the_record_size`
+  - `test_observation_backing.HeaderObservationBacking.test_observed_block_code_is_a_signed_size_encoding`
 
 ## ROADMAP-GAP-REPORT-001
 

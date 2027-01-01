@@ -1940,6 +1940,40 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53091407282",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "OBS-HEADER-PROVENANCE-001",
+      "statement": "the header geometry fields unit_size, group_size, total_units, index_lcn, mirror_lcn, record_code and block_code carry OBS provenance backed by the observation intake: the mkntfs matrix boot geometry agrees with the build parameters, mft/mftmirr first runs match the header locations and the signed record codes agree with the record sizes",
+      "test_file": "tests/test_observation_backing.py",
+      "tests": [
+        "test_observation_backing.HeaderObservationBacking.test_header_geometry_fields_carry_observation_provenance",
+        "test_observation_backing.HeaderObservationBacking.test_observed_boot_geometry_agrees_with_the_build_parameters",
+        "test_observation_backing.HeaderObservationBacking.test_observed_mft_locations_match_the_first_data_run",
+        "test_observation_backing.HeaderObservationBacking.test_observed_record_code_matches_the_record_size",
+        "test_observation_backing.HeaderObservationBacking.test_observed_block_code_is_a_signed_size_encoding"
+      ],
+      "claims": [
+        "F-HEADER.unit_size",
+        "F-HEADER.group_size",
+        "F-HEADER.total_units",
+        "F-HEADER.index_lcn",
+        "F-HEADER.mirror_lcn",
+        "F-HEADER.record_code",
+        "F-HEADER.block_code"
+      ],
+      "red": {
+        "sha": "772ffd4",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53193874808",
+        "outcome": "failure",
+        "failed_tests": 1
+      },
+      "green": {
+        "sha": "682389c",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53194702414",
+        "outcome": "success"
+      }
     }
   ]
 }
