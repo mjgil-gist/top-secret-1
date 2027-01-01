@@ -1,0 +1,1410 @@
+{
+  "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+  "base_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+  "generated_by": "scripts/operation_delta.py",
+  "generated_by_sha256": "585ee4c7ac4685405efe90da98c733a6249267266b87284e5461f53b77755bd7",
+  "notes": "Host-side operations via ntfs-3g userspace tools; VM-driven variant is specified in exports/specs/operation_delta.json.",
+  "operations": [
+    {
+      "changed": true,
+      "changed_byte_total": 981,
+      "changed_range_count": 539,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "0": 42,
+          "27": 18,
+          "28": 18,
+          "29": 18,
+          "30": 18,
+          "31": 18,
+          "32": 18,
+          "33": 18,
+          "34": 18,
+          "35": 18,
+          "36": 18,
+          "37": 18,
+          "38": 18,
+          "39": 18,
+          "40": 18,
+          "41": 18,
+          "42": 18,
+          "43": 18,
+          "44": 18,
+          "45": 18,
+          "46": 18,
+          "47": 18,
+          "48": 18,
+          "49": 18,
+          "50": 18,
+          "51": 18,
+          "52": 18,
+          "53": 18,
+          "54": 18,
+          "55": 18,
+          "56": 18,
+          "57": 18,
+          "58": 18,
+          "59": 18,
+          "60": 18,
+          "61": 18,
+          "62": 18,
+          "63": 18,
+          "64": 163
+        },
+        "other_bytes": 110
+      },
+      "description": "create /hello.txt (12 bytes) with ntfscp",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            408,
+            408
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 0,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 27,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 28,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 29,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 30,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 31,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 32,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 33,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 34,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 35,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 36,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 37,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 38,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 39,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 40,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 41,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 42,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 43,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 44,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 45,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 46,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 47,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 48,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 49,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 50,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 51,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 52,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 53,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 54,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 55,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 56,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 57,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 58,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 59,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 60,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 61,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 62,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 63,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 64,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        }
+      ],
+      "operation": "create_file_small",
+      "post_sha256": "28565a8dea9b0117b22b968b43f336a93b818e35926dba39db1074883c0c3a43",
+      "pre_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 5018,
+      "changed_range_count": 618,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "0": 42,
+          "27": 18,
+          "28": 18,
+          "29": 18,
+          "30": 18,
+          "31": 18,
+          "32": 18,
+          "33": 18,
+          "34": 18,
+          "35": 18,
+          "36": 18,
+          "37": 18,
+          "38": 18,
+          "39": 18,
+          "40": 18,
+          "41": 18,
+          "42": 18,
+          "43": 18,
+          "44": 18,
+          "45": 18,
+          "46": 18,
+          "47": 18,
+          "48": 18,
+          "49": 18,
+          "50": 18,
+          "51": 18,
+          "52": 18,
+          "53": 18,
+          "54": 18,
+          "55": 18,
+          "56": 18,
+          "57": 18,
+          "58": 18,
+          "59": 18,
+          "60": 18,
+          "61": 18,
+          "62": 18,
+          "63": 18,
+          "64": 163
+        },
+        "other_bytes": 4147
+      },
+      "description": "create /payload4k.bin (4096 bytes) with ntfscp",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            408,
+            408
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 0,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 27,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 28,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 29,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 30,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 31,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 32,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 33,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 34,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 35,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 36,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 37,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 38,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 39,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 40,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 41,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 42,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 43,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 44,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 45,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 46,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 47,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 48,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 49,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 50,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 51,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 52,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 53,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 54,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 55,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 56,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 57,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 58,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 59,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 60,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 61,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 62,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 63,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 64,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        }
+      ],
+      "operation": "create_file_4k",
+      "post_sha256": "bb0100d3f26a9c6a1720b2540eb270c0b839cea55098a15f3468384ad36ccb02",
+      "pre_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 65503,
+      "changed_range_count": 1581,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "0": 42,
+          "27": 18,
+          "28": 18,
+          "29": 18,
+          "30": 18,
+          "31": 18,
+          "32": 18,
+          "33": 18,
+          "34": 18,
+          "35": 18,
+          "36": 18,
+          "37": 18,
+          "38": 18,
+          "39": 18,
+          "40": 18,
+          "41": 18,
+          "42": 18,
+          "43": 18,
+          "44": 18,
+          "45": 18,
+          "46": 18,
+          "47": 18,
+          "48": 18,
+          "49": 18,
+          "50": 18,
+          "51": 18,
+          "52": 18,
+          "53": 18,
+          "54": 18,
+          "55": 18,
+          "56": 18,
+          "57": 18,
+          "58": 18,
+          "59": 18,
+          "60": 18,
+          "61": 18,
+          "62": 18,
+          "63": 18,
+          "64": 165
+        },
+        "other_bytes": 64630
+      },
+      "description": "create /payload64k.bin (65536 bytes) with ntfscp",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            128,
+            176
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            408,
+            408
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 0,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 27,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 28,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 29,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 30,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 31,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 32,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 33,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 34,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 35,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 36,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 37,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 38,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 39,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 40,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 41,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 42,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 43,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 44,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 45,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 46,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 47,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 48,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 49,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 50,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 51,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 52,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 53,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 54,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 55,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 56,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 57,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 58,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 59,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 60,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 61,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 62,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 63,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        },
+        {
+          "fixup_ok_after": true,
+          "fixup_ok_before": false,
+          "mft_index": 64,
+          "signature_after": "FILE",
+          "signature_before": "\u0000\u0000\u0000\u0000"
+        }
+      ],
+      "operation": "create_file_64k",
+      "post_sha256": "741c0acf3194aa06c7d00125b3e3be51d8a000c68e34f9dfe8af610003004b9a",
+      "pre_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 1059,
+      "changed_range_count": 44,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "64": 37
+        },
+        "other_bytes": 1022
+      },
+      "description": "overwrite an existing /hello.txt with 1024 bytes",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            392,
+            424
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 64,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        }
+      ],
+      "operation": "overwrite_file",
+      "post_sha256": "de819014fd5a899a049132c619650e28ff9e4236e4197c8677554bb5f1a1dfec",
+      "pre_sha256": "d91a653de1057cb655d67b35e15fa3611a206b4f58cf24f894f0af4c2e1aa381",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 67,
+      "changed_range_count": 30,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "64": 41
+        },
+        "other_bytes": 26
+      },
+      "description": "extend /hello.txt with ntfsfallocate -l 8192 (resident $DATA becomes non-resident with a runlist)",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            392,
+            424
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 64,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        }
+      ],
+      "operation": "fallocate_extend",
+      "post_sha256": "986132b4a85e478b3752df0ea4ee8ec91f474ebb0f8c9d6aa21e276d597b28ed",
+      "pre_sha256": "44fa05460e6025adc58b301b011f4d880409505a896154114f9183290a48d3d9",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 22,
+      "changed_range_count": 19,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "64": 11
+        },
+        "other_bytes": 11
+      },
+      "description": "truncate /hello.txt $DATA to 5 bytes with ntfstruncate (resident $DATA stays resident)",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            80,
+            128
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            392,
+            384
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 64,
+          "sequence_number": [
+            1,
+            1
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        }
+      ],
+      "operation": "truncate_shrink",
+      "post_sha256": "8099476033a620f544c5588cab168fdde08f84cd4a6b2fc454a32c6ce5e82534",
+      "pre_sha256": "27f99876338ad5cf7305d9f39ba972df2deb997882b97680eff0e693871b942b",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 20,
+      "changed_range_count": 20,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "3": 10
+        },
+        "other_bytes": 10
+      },
+      "description": "change the volume label via ntfslabel",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            80,
+            96,
+            112,
+            128
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            80,
+            96,
+            112,
+            128
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            472,
+            472
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 3,
+          "sequence_number": [
+            3,
+            3
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        }
+      ],
+      "operation": "set_label",
+      "post_sha256": "ec67473523da297b30055aceefffa81c842c05c257917ee781b95561bebea49a",
+      "pre_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+      "tool_returncode": 0
+    },
+    {
+      "changed": true,
+      "changed_byte_total": 6,
+      "changed_range_count": 6,
+      "classified": {
+        "boot_bytes": 0,
+        "mft_record_bytes": {
+          "3": 3
+        },
+        "other_bytes": 3
+      },
+      "description": "set the label to the same value (no-op baseline)",
+      "mft_record_changes": [
+        {
+          "attribute_types_after": [
+            16,
+            48,
+            80,
+            96,
+            112,
+            128
+          ],
+          "attribute_types_before": [
+            16,
+            48,
+            80,
+            96,
+            112,
+            128
+          ],
+          "attributes_added": [],
+          "attributes_removed": [],
+          "bytes_allocated": [
+            1024,
+            1024
+          ],
+          "bytes_in_use": [
+            472,
+            472
+          ],
+          "fixup_ok_after": true,
+          "fixup_ok_before": true,
+          "flags": [
+            1,
+            1
+          ],
+          "lsn": [
+            0,
+            0
+          ],
+          "mft_index": 3,
+          "sequence_number": [
+            3,
+            3
+          ],
+          "signature_after": "FILE",
+          "signature_before": "FILE"
+        }
+      ],
+      "operation": "set_label_same",
+      "post_sha256": "a297f6a29368a745b186acdf0aa9160a6810e6cda2a1cf8f681529fdf391b63e",
+      "pre_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+      "tool_returncode": 0
+    }
+  ],
+  "schema": "ntfs-operation-delta-corpus/1"
+}

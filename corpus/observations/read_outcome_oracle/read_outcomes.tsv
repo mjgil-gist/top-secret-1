@@ -1,0 +1,12 @@
+mutation	clean_accept	clean_read_ok	ntfscat_returncode	ntfscat_read_ok	readers_agree
+oem_id_not_ntfs	False	False	1	False	True
+bytes_per_sector_zero	False	False	1	False	True
+sectors_per_cluster_zero	False	False	1	False	True
+mft_lcn_zero	False	False	1	False	True
+mftmirr_lcn_zero	False	True	1	False	False
+signature_55aa_cleared	False	False	0	True	False
+total_sectors_zero	False	False	1	False	True
+boot_checksum_set_nonzero	True	True	0	True	True
+mft_record0_signature_cleared	False	True	1	False	False
+mft_record0_usa_seq_broken	False	True	1	False	False
+volume_label_byte_flip	False	True	1	False	False

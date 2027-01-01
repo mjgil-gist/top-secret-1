@@ -12,7 +12,7 @@ authoritative representation of the specification surface being iterated on.
 |---|---|
 | `schema/` | machine-readable layout definitions (single source of truth) |
 | `invariants/` | stable invariant identifiers and unknown-range registry |
-| `corpus/` | deterministic fixture generators and manifests (no blobs) |
+| `corpus/` | deterministic fixture generators and manifests (no blobs), plus the sanitized observation intake under `corpus/observations/` |
 | `tools/` | validation, sanitization, and completeness utilities |
 | `docs/` | abstract project policies |
 | `tests/` | self-checks (positive and negative cases) for the toolchain gates |
@@ -29,6 +29,7 @@ Run the gates:
     python3 tools/check_registry.py
     python3 tools/sanitize.py
     python3 tools/verify_corpus.py
+    python3 tools/check_observations.py
     python3 tools/check_header_invariants.py
     python3 tools/check_index_invariants.py
     python3 tools/check_run_invariants.py

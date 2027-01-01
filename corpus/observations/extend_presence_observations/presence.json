@@ -1,0 +1,1989 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 12,
+          "sequence_number": 12,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 13,
+          "sequence_number": 13,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 14,
+          "sequence_number": 14,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16,
+            80,
+            128
+          ],
+          "flags": 1,
+          "in_use": true,
+          "record_index": 15,
+          "sequence_number": 15,
+          "signature": "FILE"
+        }
+      ]
+    }
+  },
+  "generated_by": "scripts/extend_presence_obs.py",
+  "generated_by_sha256": "15fc378abe0c9a023f1298935d58e3c9d3f22747e339d0bfed273e97d67fce7a",
+  "schema": "ntfs-extend-presence-observations/1"
+}

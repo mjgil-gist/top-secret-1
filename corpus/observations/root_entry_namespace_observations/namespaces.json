@@ -1,0 +1,2529 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "entries": [
+        {
+          "flags": 6,
+          "name": "$AttrDef",
+          "namespace": 3,
+          "record_number": 4
+        },
+        {
+          "flags": 6,
+          "name": "$BadClus",
+          "namespace": 3,
+          "record_number": 8
+        },
+        {
+          "flags": 6,
+          "name": "$Bitmap",
+          "namespace": 3,
+          "record_number": 6
+        },
+        {
+          "flags": 6,
+          "name": "$Boot",
+          "namespace": 3,
+          "record_number": 7
+        },
+        {
+          "flags": 268435462,
+          "name": "$Extend",
+          "namespace": 3,
+          "record_number": 11
+        },
+        {
+          "flags": 6,
+          "name": "$LogFile",
+          "namespace": 3,
+          "record_number": 2
+        },
+        {
+          "flags": 6,
+          "name": "$MFT",
+          "namespace": 3,
+          "record_number": 0
+        },
+        {
+          "flags": 6,
+          "name": "$MFTMirr",
+          "namespace": 3,
+          "record_number": 1
+        },
+        {
+          "flags": 536870918,
+          "name": "$Secure",
+          "namespace": 3,
+          "record_number": 9
+        },
+        {
+          "flags": 6,
+          "name": "$UpCase",
+          "namespace": 3,
+          "record_number": 10
+        },
+        {
+          "flags": 6,
+          "name": "$Volume",
+          "namespace": 3,
+          "record_number": 3
+        },
+        {
+          "flags": 268435462,
+          "name": ".",
+          "namespace": 3,
+          "record_number": 5
+        }
+      ],
+      "entry_count": 12,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "all_namespace_win32_dos": true,
+        "ok": true,
+        "system_files_have_hidden_system": true
+      },
+      "record_index": 5
+    }
+  },
+  "generated_by": "scripts/root_entry_namespace_obs.py",
+  "generated_by_sha256": "bd8039930044ef8a99a6dc39dee5be494bce45fdffbc864bd031fa313dece072",
+  "schema": "ntfs-root-entry-namespace-observations/1"
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "oracle-crash-timeline-spec/1",
+  "description": "QEMU/KVM blkdebug fail/freeze crash timelines for $LogFile replay and mount-fixup observations. Requires QEMU with blkdebug support (not available on this container).",
+  "blocked_on": ["qemu_blkdebug"],
+  "blkdebug": {
+    "action_types": ["fail", "freeze"],
+    "injection_point": "write",
+    "rules": [
+      {"id": "fail-after-mft-write", "event": "write_aio", "after_writes": [1, 2, 4, 8, 16, 32], "action": "fail"},
+      {"id": "fail-after-boot-write", "event": "write_aio", "offset_range": [0, 511], "action": "fail"},
+      {"id": "freeze-mid-logfile", "event": "write_aio", "target": "logfile-region", "action": "freeze"}
+    ]
+  },
+  "replay_categories": [
+    "logfile-redo-replay",
+    "logfile-undo-replay",
+    "restart-record-replay",
+    "mount-fixup-after-partial-write",
+    "mft-mirror-resync"
+  ],
+  "observation_fields": [
+    "pre_crash_sha256",
+    "post_crash_sha256",
+    "replay_outcome",
+    "mounted_clean",
+    "chkdsk_outcome",
+    "structure_delta"
+  ],
+  "host_side_approximation": "The host-side mutation oracle (exports/mutation_oracle) and fuzz corpus (exports/fuzz_corpus) approximate the crash states that are feasible without QEMU."
+}

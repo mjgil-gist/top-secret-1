@@ -1,0 +1,71 @@
+{
+  "archive_policy": {
+    "keep_detail": 1,
+    "rule": "only the most recent rounds keep per-case detail; older rounds keep aggregate counters only; round detail is never exported"
+  },
+  "base_seed": 1314145875,
+  "cases_per_round": 40,
+  "generated_by": "scripts/fuzz_campaign.py",
+  "generated_by_sha256": "cd716ecad139c3b880b7e730d0eba907787ba291453531dbd7a5d684e66262d2",
+  "minimized_regressions": [
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 38,
+      "duration_s": null,
+      "expected_clean_accept": true,
+      "expected_ntfsinfo_returncode": 1,
+      "offset": 45,
+      "region": "boot",
+      "xor_byte": 219
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 34,
+      "duration_s": null,
+      "expected_clean_accept": false,
+      "expected_ntfsinfo_returncode": 0,
+      "offset": 511,
+      "region": "boot",
+      "xor_byte": 159
+    }
+  ],
+  "regressions_verified": {
+    "total": 2,
+    "verified": 2
+  },
+  "rounds": [
+    {
+      "accepted_by_clean_parser": 39,
+      "cases": 40,
+      "disagreement_count": 0,
+      "rejected_by_clean_parser": 1,
+      "round": 1,
+      "seed": 1638800457
+    },
+    {
+      "accepted_by_clean_parser": 38,
+      "cases": 40,
+      "disagreement_count": 2,
+      "rejected_by_clean_parser": 2,
+      "round": 2,
+      "seed": 3239459161
+    },
+    {
+      "accepted_by_clean_parser": 39,
+      "cases": 40,
+      "disagreement_count": 0,
+      "rejected_by_clean_parser": 1,
+      "round": 3,
+      "seed": 3404558658
+    }
+  ],
+  "schema": "oracle-fuzz-campaign/1",
+  "total_disagreements": 2,
+  "totals": {
+    "rounds": 3,
+    "total_accepted": 116,
+    "total_cases": 120,
+    "total_disagreements": 2,
+    "total_rejected": 4
+  }
+}

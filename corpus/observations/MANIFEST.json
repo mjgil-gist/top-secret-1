@@ -1,0 +1,315 @@
+{
+ "artifact_count": 51,
+ "artifacts": [
+  {
+   "path": "attrdef_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-attrdef-ntfsinfo-crosscheck/1",
+   "sha256": "02a6cd1c1f3d5d11c8aad784e690d52288e401c24de5b277d7e63b49e76b694f",
+   "size": 12129
+  },
+  {
+   "path": "attrdef_observations/attrdef.json",
+   "schema": "ntfs-attrdef-observations/1",
+   "sha256": "dffcefece366cdd309be8258e82662651bd0eea161dc151833aa330bb85d80ec",
+   "size": 116945
+  },
+  {
+   "path": "attribute_observations/attributes.json",
+   "schema": "ntfs-attribute-observations/1",
+   "sha256": "64bbba102d4b42aab628bcf5642f9f17158b5cf41a11357ff8912b0da96f1c3a",
+   "size": 475772
+  },
+  {
+   "path": "badclus_observations/badclus.json",
+   "schema": "ntfs-badclus-observations/1",
+   "sha256": "fcecd0b2017c8053b0ad32348e186e2d21c0b61a248f3d160b728254658ee0c0",
+   "size": 11344
+  },
+  {
+   "path": "bitmap_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-bitmap-ntfsinfo-crosscheck/1",
+   "sha256": "f6c8c342e10ee9b963a4e86c5d4f77ef0155f090a1cbd78277e7653a6bcc4a73",
+   "size": 12066
+  },
+  {
+   "path": "bitmap_observations/bitmap.json",
+   "schema": "ntfs-bitmap-observations/1",
+   "sha256": "92a311e1c0156d24d8ba918cad0689e85befdba82a1a44fa16c8e3db4b85f44c",
+   "size": 10203
+  },
+  {
+   "path": "boot_backup/boot_backup.json",
+   "schema": "ntfs-boot-backup-observations/1",
+   "sha256": "1b91da0519aebbc32ea854509f9785df8715a5bd7054a911263bbfba5935fc45",
+   "size": 12496
+  },
+  {
+   "path": "bootrecord_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-bootrecord-ntfsinfo-crosscheck/1",
+   "sha256": "bf5098cfe7639acc919f044b4581c9e3148b2e06257d3f1567e3d1f209e0e6a3",
+   "size": 12137
+  },
+  {
+   "path": "bootrecord_observations/bootrecord.json",
+   "schema": "ntfs-bootrecord-observations/1",
+   "sha256": "848316233fb97c14c24a9e222ab0510cdb3a48a9d4d344ed1baf0e83ef248908",
+   "size": 13274
+  },
+  {
+   "path": "differential/differential.json",
+   "schema": "ntfs-differential-report/1",
+   "sha256": "810b88e7c529f69f400640c6dd772e4626756fc71689ae1f9ae2894d79e848f1",
+   "size": 85663
+  },
+  {
+   "path": "differential/differential.tsv",
+   "schema": null,
+   "sha256": "c135176d920159fe0cf9f0af8e1c54fa60f6d20798638b3bb7dec3f9a899ead4",
+   "size": 22289
+  },
+  {
+   "path": "dir_index_tree_observations/index_tree.json",
+   "schema": "ntfs-dir-index-tree-observations/1",
+   "sha256": "e1e5347769c06832ab72d28130fb6cf11a35e128474d9e87446a3ae046832956",
+   "size": 4073
+  },
+  {
+   "path": "extend_index_entries_observations/entries.json",
+   "schema": "ntfs-extend-index-entries-observations/1",
+   "sha256": "8b0326bacff5daf8a6c68ff285983b222d77228431b3094a9051d3d361932416",
+   "size": 21574
+  },
+  {
+   "path": "extend_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-extend-ntfsinfo-crosscheck/1",
+   "sha256": "3430761b4b932c0178cf13d77f7413178e59c083b2589a3da1e776f892c07edd",
+   "size": 10859
+  },
+  {
+   "path": "extend_presence_observations/presence.json",
+   "schema": "ntfs-extend-presence-observations/1",
+   "sha256": "48844bb87c47811d889ca63f14b62142eae1b5b61842339f2d2bafcd8f52689b",
+   "size": 41244
+  },
+  {
+   "path": "extend_subrecords_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-extend-subrecords-ntfsinfo-crosscheck/1",
+   "sha256": "709ba713852fa5045debfdf4e88de93edf359db70211cb1b228da976f522c01f",
+   "size": 22701
+  },
+  {
+   "path": "file_name_payload_observations/file_names.json",
+   "schema": "ntfs-file-name-payload-observations/1",
+   "sha256": "5c2625374fe1fc7a249c83aac941ca24198febf7a84986cd537d0f8953ab83f3",
+   "size": 197042
+  },
+  {
+   "path": "fuzz_campaign/campaign.json",
+   "schema": "oracle-fuzz-campaign/1",
+   "sha256": "b21d65a58062cf7e935e623ea4eca85664b8486e4fca089c978c486111d1d0e2",
+   "size": 1810
+  },
+  {
+   "path": "fuzz_corpus/cases.tsv",
+   "schema": null,
+   "sha256": "e07d408a583b3f9f8cfe21d6c7b8cf6e1c7353d64158e47d564e0663b17dd2dd",
+   "size": 15710
+  },
+  {
+   "path": "fuzz_corpus/summary.json",
+   "schema": "ntfs-fuzz-corpus-report/1",
+   "sha256": "6579d75bc5528359eac26efd39af31b26d3bbdf476604580e7a0ed51bd180ce7",
+   "size": 56471
+  },
+  {
+   "path": "logfile_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-logfile-ntfsinfo-crosscheck/1",
+   "sha256": "fdcded048d87852936017a9b4d2ecc6316f07a9de7df5eae610bdbc045b8e5a5",
+   "size": 12571
+  },
+  {
+   "path": "logfile_observations/logfile.json",
+   "schema": "ntfs-logfile-observations/1",
+   "sha256": "3f0873f0a290b806984d1d0620047acd00ff4a533633a5d1a23ddda8cdb595b4",
+   "size": 10757
+  },
+  {
+   "path": "mft_lcn_observations/mft_lcn.json",
+   "schema": "ntfs-mft-lcn-observations/1",
+   "sha256": "37aa11b13df8d65a1c4520d0e4f0a2ba02c6558d574e8006c0d2b866fd8084b9",
+   "size": 9297
+  },
+  {
+   "path": "mft_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-mft-ntfsinfo-crosscheck/1",
+   "sha256": "41df841d2f2ba22f6bd161897bf0d205828acec847bc8a3f5b991d207f35cfe5",
+   "size": 23183
+  },
+  {
+   "path": "mftmirr_lcn_observations/mftmirr_lcn.json",
+   "schema": "ntfs-mftmirr-lcn-observations/1",
+   "sha256": "e8ae409e65202b057759ca8879d9e42ff4f65abcf9d188b31213b3eadde66ee6",
+   "size": 9586
+  },
+  {
+   "path": "mftmirr_observations/mftmirr.json",
+   "schema": "ntfs-mftmirr-observations/1",
+   "sha256": "51fcb92c01713b443893e15681307ee67e33f5dd4ab3cefe3e1d1fa3fc412807",
+   "size": 40632
+  },
+  {
+   "path": "mkntfs_matrix/manifest.json",
+   "schema": "mkntfs-matrix-manifest/1",
+   "sha256": "7fc5f5b772aa29d6781d116e35b49d8e2f19758f8fdd6014389a14bd3764d7a7",
+   "size": 16178
+  },
+  {
+   "path": "mkntfs_matrix/observations.json",
+   "schema": "ntfs-observations/1",
+   "sha256": "94998f040635757519c56195db9b6c13945c98bf7a9ec622cea6efb1d161acdb",
+   "size": 203103
+  },
+  {
+   "path": "mkntfs_matrix/observations.tsv",
+   "schema": null,
+   "sha256": "2bc733672376effacb9618c501060fcf9bcf34c6f493c280b6e2ec2452f7e0e1",
+   "size": 6283
+  },
+  {
+   "path": "mutation_oracle/mutations.json",
+   "schema": "ntfs-mutation-oracle/1",
+   "sha256": "74908634b75ee43c02bd6d4d7477b8188845b9badff49e326cae9abffd27c57f",
+   "size": 5772
+  },
+  {
+   "path": "mutation_oracle/mutations.tsv",
+   "schema": null,
+   "sha256": "497f4a93195e9d73eb9378550108f7c7824520883df917af967ae26295a55a03",
+   "size": 720
+  },
+  {
+   "path": "operation_delta/delta.json",
+   "schema": "ntfs-operation-delta-corpus/1",
+   "sha256": "f3038ca6ace0ea934a39045489990fc71276ee54041014cb90b9dc25bb2aaaa7",
+   "size": 38641
+  },
+  {
+   "path": "operation_delta/delta.tsv",
+   "schema": null,
+   "sha256": "3608f189ce408b9d69c9a80c07d2026b9ae189c6a3f66b16b84b612e81719c01",
+   "size": 415
+  },
+  {
+   "path": "read_outcome_oracle/read_outcomes.json",
+   "schema": "ntfs-read-outcome-oracle/1",
+   "sha256": "53696641a819420feb61945734cf9be4e0d0890b8b6408983ed143e6cea3f5ee",
+   "size": 3932
+  },
+  {
+   "path": "read_outcome_oracle/read_outcomes.tsv",
+   "schema": null,
+   "sha256": "e3a2b0711242fda2296430dfe3233f9fdd8b62611156b7772d0c4dce52e4986a",
+   "size": 598
+  },
+  {
+   "path": "read_path_differential/report.json",
+   "schema": "ntfs-read-path-differential/1",
+   "sha256": "008574fa1f9fad805ddd49a9cd1b94d2bdb66dd5547ac76fb42143bf5d07696f",
+   "size": 1808
+  },
+  {
+   "path": "read_path_differential/report.tsv",
+   "schema": null,
+   "sha256": "742a1c81f2a7ca5cc8607b6e52417634023821de6f8b9ced14080b9ae62397df",
+   "size": 102
+  },
+  {
+   "path": "root_entry_namespace_observations/namespaces.json",
+   "schema": "ntfs-root-entry-namespace-observations/1",
+   "sha256": "9ae3572502c60f005bf3fd4c306e288b3fa5a4e78fbd19b33ab75d931377b178",
+   "size": 57154
+  },
+  {
+   "path": "root_index_entries_observations/entries.json",
+   "schema": "ntfs-root-index-entries-observations/1",
+   "sha256": "2ef5d7d8248c32a500129eef36117d6795baa39d458cc17493ebbb229fae91ef",
+   "size": 57510
+  },
+  {
+   "path": "root_index_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-root-index-ntfsinfo-crosscheck/1",
+   "sha256": "f1a6680a0d316d2b83261f2be052d82cc9225e02a45efca438c48b295a33e7a5",
+   "size": 10747
+  },
+  {
+   "path": "runlist_observations/runlist.json",
+   "schema": "ntfs-runlist-observations/1",
+   "sha256": "6b30cb066c50166c194951b7e0b216ae318b446dc40744ca3d53a7dfc7df73e1",
+   "size": 1890
+  },
+  {
+   "path": "secure_index_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-secure-index-ntfsinfo-crosscheck/1",
+   "sha256": "f14038d57785adda3230330c04c5cd66bf6a372d0fb765dbbcb5954a3075820b",
+   "size": 16991
+  },
+  {
+   "path": "specs/crash_timeline.json",
+   "schema": "oracle-crash-timeline-spec/1",
+   "sha256": "502adacbadb2427c5589c889f2af0eb9d2a9bd0b653fc2ffe030a2f75ca5f828",
+   "size": 1239
+  },
+  {
+   "path": "specs/operation_delta.json",
+   "schema": "oracle-operation-delta-spec/1",
+   "sha256": "f9d60ebdf8d9f1dc1079cf65ed4d7e0b2d6a4a12ef3991a3fa982e3eb391e51b",
+   "size": 1731
+  },
+  {
+   "path": "specs/vm_matrix.json",
+   "schema": "oracle-vm-matrix-spec/1",
+   "sha256": "0150efbfee7f2f9d327246844e4f6d85f2bbbf6caaad2e895764c6439a3b87dc",
+   "size": 1799
+  },
+  {
+   "path": "standard_information_observations/standard_information.json",
+   "schema": "ntfs-standard-information-observations/1",
+   "sha256": "bda13032cb23657d446254f9ae107b6cbe8390e8fe984da015d5b9a2eb28f237",
+   "size": 194638
+  },
+  {
+   "path": "unused_mft_records_observations/unused_records.json",
+   "schema": "ntfs-unused-mft-records-observations/1",
+   "sha256": "7951eca87ff4f5c418bad06519cb43ba4e6a281d0c5549588ce69f7f972099e0",
+   "size": 98730
+  },
+  {
+   "path": "upcase_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-upcase-ntfsinfo-crosscheck/1",
+   "sha256": "90e5d7d2624642df75e7ec07b5d15618b811f67fc55d436995e3aa8e0e7e2ce3",
+   "size": 12449
+  },
+  {
+   "path": "upcase_observations/upcase.json",
+   "schema": "ntfs-upcase-observations/1",
+   "sha256": "999cd28e0fb3d93efdd594dc82b6d73358982788647b895ac936ef15f968dd51",
+   "size": 13892
+  },
+  {
+   "path": "volume_ntfsinfo_crosscheck/crosscheck.json",
+   "schema": "ntfs-volume-ntfsinfo-crosscheck/1",
+   "sha256": "a51c272f50ac039d76703178235045aa8a9f3bd05a353e9bf518dddf9bda7547",
+   "size": 11849
+  },
+  {
+   "path": "volume_record_observations/volume_record.json",
+   "schema": "ntfs-volume-record-observations/1",
+   "sha256": "51dde3145d1dd323eebbb7b9f67427c5983b2a3366a167cb6d0cc4445a88ac2c",
+   "size": 12798
+  }
+ ],
+ "export_manifest_sha256": "ebf4231d8b2519fa165eb030ef7db454f5cb0d857d6da41c79e380f1778059ce",
+ "note": "Sanitized observation records transferred from the private evidence campaign. Hashes are pinned at transfer time; check_observations.py re-verifies every artifact and its recorded agreement state.",
+ "schema": "observation-intake/1",
+ "upstream_commit": "affe8a1e5b24c2bee96077199c08a28298497d51"
+}

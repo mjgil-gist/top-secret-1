@@ -1,0 +1,12 @@
+mutation	expect_clean_accept	clean_accept	expectation_met	ntfsinfo_returncode	ntfsinfo_accepted	ntfsfix_verdict
+oem_id_not_ntfs	False	False	True	1	False	corrupt
+bytes_per_sector_zero	False	False	True	1	False	corrupt
+sectors_per_cluster_zero	False	False	True	1	False	corrupt
+mft_lcn_zero	False	False	True	1	False	corrupt
+mftmirr_lcn_zero	False	False	True	1	False	corrupt
+signature_55aa_cleared	False	False	True	0	True	boot-alt-bad
+total_sectors_zero	False	False	True	1	False	corrupt
+boot_checksum_set_nonzero	None	True	True	0	True	boot-alt-bad
+mft_record0_signature_cleared	False	False	True	1	False	corrupt
+mft_record0_usa_seq_broken	False	False	True	1	False	corrupt
+volume_label_byte_flip	False	False	True	1	False	other

@@ -1,0 +1,130 @@
+{
+  "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+  "base_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+  "baseline": {
+    "clean_read_ok": true,
+    "ntfscat_read_ok": true,
+    "ntfscat_returncode": 0,
+    "readers_agree": true
+  },
+  "generated_by": "scripts/read_outcome_oracle.py",
+  "generated_by_sha256": "71be0c23c7cca4db803c72b43ef738a9011f6e022a0460e6dd600644965e2cbe",
+  "mutation_count": 11,
+  "mutations": [
+    {
+      "applied_offset": 3,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot sector OEM id changed from 'NTFS    ' to 'MSDOS   '",
+      "mutation": "oem_id_not_ntfs",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 11,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot bytes-per-sector field zeroed",
+      "mutation": "bytes_per_sector_zero",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 13,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot sectors-per-cluster field zeroed",
+      "mutation": "sectors_per_cluster_zero",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 48,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot MFT LCN field zeroed",
+      "mutation": "mft_lcn_zero",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 56,
+      "clean_accept": false,
+      "clean_read_ok": true,
+      "description": "boot MFTMirr LCN field zeroed",
+      "mutation": "mftmirr_lcn_zero",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": false
+    },
+    {
+      "applied_offset": 510,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot 0x55AA signature cleared",
+      "mutation": "signature_55aa_cleared",
+      "ntfscat_read_ok": true,
+      "ntfscat_returncode": 0,
+      "readers_agree": false
+    },
+    {
+      "applied_offset": 40,
+      "clean_accept": false,
+      "clean_read_ok": false,
+      "description": "boot total-sectors field zeroed",
+      "mutation": "total_sectors_zero",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 80,
+      "clean_accept": true,
+      "clean_read_ok": true,
+      "description": "boot 0x50 checksum field set to 0xDEADBEEF",
+      "mutation": "boot_checksum_set_nonzero",
+      "ntfscat_read_ok": true,
+      "ntfscat_returncode": 0,
+      "readers_agree": true
+    },
+    {
+      "applied_offset": 16384,
+      "clean_accept": false,
+      "clean_read_ok": true,
+      "description": "$MFT record 0 signature 'FILE' cleared",
+      "mutation": "mft_record0_signature_cleared",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": false
+    },
+    {
+      "applied_offset": 16432,
+      "clean_accept": false,
+      "clean_read_ok": true,
+      "description": "$MFT record 0 USA sequence number XOR 0xFFFF",
+      "mutation": "mft_record0_usa_seq_broken",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": false
+    },
+    {
+      "applied_offset": 19840,
+      "clean_accept": false,
+      "clean_read_ok": true,
+      "description": "one byte of the $VOLUME_NAME label flipped (breaks $MFTMirr mirror)",
+      "mutation": "volume_label_byte_flip",
+      "ntfscat_read_ok": false,
+      "ntfscat_returncode": 1,
+      "readers_agree": false
+    }
+  ],
+  "payload": {
+    "name": "hello.txt",
+    "sha256": "f4829476bf66af374bc68c6343992278691511452bcad1b9865633a5989152a1"
+  },
+  "schema": "ntfs-read-outcome-oracle/1"
+}

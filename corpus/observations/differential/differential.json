@@ -1,0 +1,3072 @@
+{
+  "all_agree": true,
+  "clean_parser_sha256": "24f59851ee96e1dcbdb0b9bd9e1d7072fd8a6e21d7c781b2d543e38a5864ff48",
+  "fields_agree": 300,
+  "fields_compared": 300,
+  "fixtures_compared": 30,
+  "generated_by": "scripts/differential.py",
+  "generated_by_sha256": "b89d890ea86eda350f653cc57c2504aa9bdfac11eb4f6272d6ada31791c54eb1",
+  "results": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 2048,
+        "index_block_size": 4096,
+        "mft_lcn": 8,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 4095,
+        "sector_size": 1024,
+        "volume_flags": 0,
+        "volume_name": "NOIDX",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 8191,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 8,
+          "ntfs_3g": 8
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "NOIDX",
+          "ntfs_3g": "NOIDX"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14223360,
+          "bytes_of_metadata": 2551808,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 2048,
+          "bytes_per_sector": 1024,
+          "bytes_per_volume": 16775168,
+          "clusters_of_free_space": 6945,
+          "clusters_of_metadata": 1246,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 4095,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 13890,
+          "sectors_of_metadata": 2492,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 2,
+          "sectors_per_volume": 8191
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "96ea8227294eae6accb159a19a3c0dbe3da07cc5dded7e1db4fb4446687c8661"
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 1024,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 1024,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 1023,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 13880,
+          "sectors_of_metadata": 2500,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 4,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "c76396e83470e23f27ca09b520cbfe6d4544c9cac6daed7520b73a535896a491"
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 8192,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 1024,
+        "volume_flags": 0,
+        "volume_name": "S1024C8192",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 8192,
+          "ntfs_3g": 8192
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "S1024C8192",
+          "ntfs_3g": "S1024C8192"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30957568,
+          "bytes_of_metadata": 2588672,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 8192,
+          "bytes_per_sector": 1024,
+          "bytes_per_volume": 33546240,
+          "clusters_of_free_space": 3779,
+          "clusters_of_metadata": 316,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 30232,
+          "sectors_of_metadata": 2528,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "1a99ea0024dc6e4c6d0dc06360c2d06b824773a4d32ddaa6f8a7e0715f919f26"
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 2048,
+        "index_block_size": 4096,
+        "mft_lcn": 8,
+        "mft_record_size": 2048,
+        "mftmirr_lcn": 4095,
+        "sector_size": 2048,
+        "volume_flags": 0,
+        "volume_name": "S2048C2048",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 8191,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 8,
+          "ntfs_3g": 8
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "S2048C2048",
+          "ntfs_3g": "S2048C2048"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14192640,
+          "bytes_of_metadata": 2582528,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 2048,
+          "bytes_per_sector": 2048,
+          "bytes_per_volume": 16775168,
+          "clusters_of_free_space": 6930,
+          "clusters_of_metadata": 1261,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 8191,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 6930,
+          "sectors_of_metadata": 1261,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 8191
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "e674f74cf0ea0a0ac01a30bd233d050c6defb8773ac8ccd6338dc67c415acf9d"
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 2048,
+        "mftmirr_lcn": 2047,
+        "sector_size": 2048,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14180352,
+          "bytes_of_metadata": 2592768,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 2048,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3462,
+          "clusters_of_metadata": 633,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 2047,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 6924,
+          "sectors_of_metadata": 1266,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 2,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "045238577f35a04c819b40a8dd9f36b15586bbb6881fed66c6fb3188f169107a"
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 8192,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 2048,
+        "mftmirr_lcn": 2047,
+        "sector_size": 2048,
+        "volume_flags": 0,
+        "volume_name": "MIXED",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 8192,
+          "ntfs_3g": 8192
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "MIXED",
+          "ntfs_3g": "MIXED"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30932992,
+          "bytes_of_metadata": 2613248,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 8192,
+          "bytes_per_sector": 2048,
+          "bytes_per_volume": 33546240,
+          "clusters_of_free_space": 3776,
+          "clusters_of_metadata": 319,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 1023,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 15104,
+          "sectors_of_metadata": 1276,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 4,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "7818154c7183ea1fd0382b2c2de753433193aade0276e44b13ca098e1c7789ff"
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 4096,
+        "mftmirr_lcn": 2047,
+        "sector_size": 4096,
+        "volume_flags": 0,
+        "volume_name": "S4K",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "S4K",
+          "ntfs_3g": "S4K"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14123008,
+          "bytes_of_metadata": 2650112,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 4096,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3448,
+          "clusters_of_metadata": 647,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 4095,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 3448,
+          "sectors_of_metadata": 647,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "a20107b8e9bb328ad3b37104c68b1955bbe1f668fbbf785904cc65f4f442b726"
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 4096,
+        "mftmirr_lcn": 2047,
+        "sector_size": 4096,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14123008,
+          "bytes_of_metadata": 2650112,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 4096,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3448,
+          "clusters_of_metadata": 647,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 4095,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 3448,
+          "sectors_of_metadata": 647,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "63bc54c49192a6ecbf3ce886db0259ed8f5b362bf82b2f30dfecd4a3a0eab83d"
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 4096,
+        "mftmirr_lcn": 8191,
+        "sector_size": 4096,
+        "volume_flags": 0,
+        "volume_name": "NTFSEVID",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 16383,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "NTFSEVID",
+          "ntfs_3g": "NTFSEVID"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 64454656,
+          "bytes_of_metadata": 2650112,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 4096,
+          "bytes_per_volume": 67104768,
+          "clusters_of_free_space": 15736,
+          "clusters_of_metadata": 647,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 16383,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 96,
+          "percentage_metadata": 3,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 15736,
+          "sectors_of_metadata": 647,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 16383
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "90f36e64111af0d5589c37ccf7df3f63d17376139fa5227cd4e4be9bc9314153"
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 65536,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 4096,
+        "mftmirr_lcn": 511,
+        "sector_size": 4096,
+        "volume_flags": 0,
+        "volume_name": "NTFSEVID",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 1023,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 65536,
+          "ntfs_3g": 65536
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 511,
+          "ntfs_3g": 511
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "NTFSEVID",
+          "ntfs_3g": "NTFSEVID"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 1023,
+          "ntfs_3g": 1023
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 63963136,
+          "bytes_of_metadata": 3080192,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 65536,
+          "bytes_per_sector": 4096,
+          "bytes_per_volume": 67043328,
+          "clusters_of_free_space": 976,
+          "clusters_of_metadata": 47,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 63,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 95,
+          "percentage_metadata": 4,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 15616,
+          "sectors_of_metadata": 752,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 16,
+          "sectors_per_volume": 1023
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "67017323b099d6944731b9207392dab177f9aaa58bb054ba68456b6c292b64e1"
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 1024,
+        "index_block_size": 4096,
+        "mft_lcn": 16,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 16383,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 32767,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 16,
+          "ntfs_3g": 16
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 32767,
+          "ntfs_3g": 32767
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 31004672,
+          "bytes_of_metadata": 2548736,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 1024,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33553408,
+          "clusters_of_free_space": 30278,
+          "clusters_of_metadata": 2489,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 16383,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60556,
+          "sectors_of_metadata": 4978,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 2,
+          "sectors_per_volume": 32767
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "e34d32da5d71dbc5759ca00f295a36958e13794a8a3c1453476a022ee1e23f50"
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 16384,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 1023,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "NOIDX16K",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 2047,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 16384,
+          "ntfs_3g": 16384
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 1023,
+          "ntfs_3g": 1023
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "NOIDX16K",
+          "ntfs_3g": "NOIDX16K"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30883840,
+          "bytes_of_metadata": 2654208,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 16384,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33538048,
+          "clusters_of_free_space": 1885,
+          "clusters_of_metadata": 162,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 63,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60320,
+          "sectors_of_metadata": 5184,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 32,
+          "sectors_per_volume": 2047
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "7addef87100aa5a5d9fedc6ff78b03070610ef201a30b1d0b5630bee240a13cf"
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 16384,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 1023,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 2047,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 16384,
+          "ntfs_3g": 16384
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 1023,
+          "ntfs_3g": 1023
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30883840,
+          "bytes_of_metadata": 2654208,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 16384,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33538048,
+          "clusters_of_free_space": 1885,
+          "clusters_of_metadata": 162,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 63,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60320,
+          "sectors_of_metadata": 5184,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 32,
+          "sectors_per_volume": 2047
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "62a15903dad08859efdc49aa821c82f1b6d0f0a0d2577c985dbbe9c862e099c1"
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 2048,
+        "index_block_size": 4096,
+        "mft_lcn": 8,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 8191,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 16383,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 2048,
+          "ntfs_3g": 2048
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 8,
+          "ntfs_3g": 8
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 31000576,
+          "bytes_of_metadata": 2551808,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 2048,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33552384,
+          "clusters_of_free_space": 15137,
+          "clusters_of_metadata": 1246,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 4095,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60548,
+          "sectors_of_metadata": 4984,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 4,
+          "sectors_per_volume": 16383
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "b2948807254a678dadb299bdc08c9327a38c4e564bbcaf5d14ca96b1c005dabf"
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 32768,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 511,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 1023,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 32768,
+          "ntfs_3g": 32768
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 511,
+          "ntfs_3g": 511
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 1023,
+          "ntfs_3g": 1023
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30736384,
+          "bytes_of_metadata": 2785280,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 32768,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33521664,
+          "clusters_of_free_space": 938,
+          "clusters_of_metadata": 85,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 15,
+          "initialized_mft_records": 32,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 59,
+          "percentage_free_space": 91,
+          "percentage_metadata": 8,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60032,
+          "sectors_of_metadata": 5440,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 64,
+          "sectors_per_volume": 1023
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "8f377ba1965c2ee38bcf063f8a2568fc1c98162ee849b703deffe227cc976c81"
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "COMPRESS",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "COMPRESS",
+          "ntfs_3g": "COMPRESS"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "e5a78a35503df7a9912c5ebb5404768d613db6cb88a36cb343d0648645aabfe1"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "ed793c6cc9e48bced6c141a1ea0a58ccc6b3766cf464ab065af33e1878960416"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "b6e233e1b3a9c800b9bc66a7589c7e1363ed33d077b7a5a29b7d8fa002262893"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "ed793c6cc9e48bced6c141a1ea0a58ccc6b3766cf464ab065af33e1878960416"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "5eb2978a948ec77a14d3449473a4f5647011c12b2a425f6a800deaa610a5f420"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "3f4282061eb8afd069e342b003cdf8fc406c0c44bb2bbed9eb0fe9f2e046f172"
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "",
+          "ntfs_3g": ""
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14213120,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16773120,
+          "clusters_of_free_space": 3470,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 511,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27760,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "0012b236fbd51b9fd1c32c2f1d8b1e41dad59c6c924a26cf756607f1ba5a9a88"
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 4095,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 8191,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30990336,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33550336,
+          "clusters_of_free_space": 7566,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 1023,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60528,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 8191
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "1d804c506ded1c14d4f4bafab9925b27decabd884eef902fd6787013b93cfb6c"
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 8191,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 16383,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 64544768,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 67104768,
+          "clusters_of_free_space": 15758,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 2047,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 96,
+          "percentage_metadata": 3,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 126064,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 16383
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "0d769bb077dad11ab7f1607b30422580e48ae2514dd1d73fd62104fae6bdd79c"
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 4096,
+        "index_block_size": 4096,
+        "mft_lcn": 4,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 1023,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 2047,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 4,
+          "ntfs_3g": 4
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 1023,
+          "ntfs_3g": 1023
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 5824512,
+          "bytes_of_metadata": 2560000,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 4096,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 8384512,
+          "clusters_of_free_space": 1422,
+          "clusters_of_metadata": 625,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 255,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 69,
+          "percentage_metadata": 30,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 11376,
+          "sectors_of_metadata": 5000,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 8,
+          "sectors_per_volume": 2047
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475"
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 512,
+        "index_block_size": 4096,
+        "mft_lcn": 32,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 16383,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "MFTZONE1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 32767,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 32,
+          "ntfs_3g": 32
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "MFTZONE1",
+          "ntfs_3g": "MFTZONE1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 32767,
+          "ntfs_3g": 32767
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 14230016,
+          "bytes_of_metadata": 2546688,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 512,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 16776704,
+          "clusters_of_free_space": 27793,
+          "clusters_of_metadata": 4974,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 32767,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 84,
+          "percentage_metadata": 15,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 27793,
+          "sectors_of_metadata": 4974,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 32767
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "7d866319d0db30c93801fc8c5575d4383f10bac6f91d076bc41ec65af9317e7a"
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 512,
+        "index_block_size": 4096,
+        "mft_lcn": 32,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 32767,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 65535,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 32,
+          "ntfs_3g": 32
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 32767,
+          "ntfs_3g": 32767
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 65535,
+          "ntfs_3g": 65535
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 31003136,
+          "bytes_of_metadata": 2550784,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 512,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33553920,
+          "clusters_of_free_space": 60553,
+          "clusters_of_metadata": 4982,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 65535,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60553,
+          "sectors_of_metadata": 4982,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 65535
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "980b2adac8883823529dd49980873c4619e64c02ca14398f39cb66660cc13406"
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 512,
+        "index_block_size": 4096,
+        "mft_lcn": 32,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 8191,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "SMALLCL",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 16383,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 32,
+          "ntfs_3g": 32
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 8191,
+          "ntfs_3g": 8191
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "SMALLCL",
+          "ntfs_3g": "SMALLCL"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 16383,
+          "ntfs_3g": 16383
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 5843456,
+          "bytes_of_metadata": 2544640,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 512,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 8388096,
+          "clusters_of_free_space": 11413,
+          "clusters_of_metadata": 4970,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 16383,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 69,
+          "percentage_metadata": 30,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 11413,
+          "sectors_of_metadata": 4970,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 1,
+          "sectors_per_volume": 16383
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "7eb66e941895ea3a8fe53a7a62bca19b64e42d003690383984db94d83f8bad8c"
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 65536,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 255,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 511,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 65536,
+          "ntfs_3g": 65536
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 255,
+          "ntfs_3g": 255
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 511,
+          "ntfs_3g": 511
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30408704,
+          "bytes_of_metadata": 3080192,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 65536,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33488896,
+          "clusters_of_free_space": 464,
+          "clusters_of_metadata": 47,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 3,
+          "initialized_mft_records": 64,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 29,
+          "percentage_free_space": 90,
+          "percentage_metadata": 9,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 59392,
+          "sectors_of_metadata": 6016,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 128,
+          "sectors_per_volume": 511
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "072bf2d8e404606caf301cac9a03e0425e5f25fd658291e87c0cbd567d5a9a5e"
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "all_agree": true,
+      "clean_accept": true,
+      "clean_parser": {
+        "cluster_size": 8192,
+        "index_block_size": 4096,
+        "mft_lcn": 2,
+        "mft_record_size": 1024,
+        "mftmirr_lcn": 2047,
+        "sector_size": 512,
+        "volume_flags": 0,
+        "volume_name": "TESTVOL1",
+        "volume_serial": 1297677295493840896,
+        "volume_size_clusters": 4095,
+        "volume_version": "3.1"
+      },
+      "comparisons": {
+        "cluster_size": {
+          "agree": true,
+          "clean": 8192,
+          "ntfs_3g": 8192
+        },
+        "index_block_size": {
+          "agree": true,
+          "clean": 4096,
+          "ntfs_3g": 4096
+        },
+        "mft_lcn": {
+          "agree": true,
+          "clean": 2,
+          "ntfs_3g": 2
+        },
+        "mft_record_size": {
+          "agree": true,
+          "clean": 1024,
+          "ntfs_3g": 1024
+        },
+        "mftmirr_lcn": {
+          "agree": true,
+          "clean": 2047,
+          "ntfs_3g": 2047
+        },
+        "sector_size": {
+          "agree": true,
+          "clean": 512,
+          "ntfs_3g": 512
+        },
+        "volume_flags": {
+          "agree": true,
+          "clean": 0,
+          "ntfs_3g": 0
+        },
+        "volume_name": {
+          "agree": true,
+          "clean": "TESTVOL1",
+          "ntfs_3g": "TESTVOL1"
+        },
+        "volume_size_clusters": {
+          "agree": true,
+          "clean": 4095,
+          "ntfs_3g": 4095
+        },
+        "volume_version": {
+          "agree": true,
+          "clean": "3.1",
+          "ntfs_3g": "3.1"
+        }
+      },
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfscluster": {
+        "fields": {
+          "bytes_of_free_space": 30957568,
+          "bytes_of_metadata": 2588672,
+          "bytes_of_user_data": 0,
+          "bytes_per_cluster": 8192,
+          "bytes_per_sector": 512,
+          "bytes_per_volume": 33546240,
+          "clusters_of_free_space": 3779,
+          "clusters_of_metadata": 316,
+          "clusters_of_user_data": 0,
+          "clusters_per_volume": 255,
+          "initialized_mft_records": 27,
+          "mft_records_in_use": 19,
+          "mft_records_percentage": 70,
+          "percentage_free_space": 92,
+          "percentage_metadata": 7,
+          "percentage_user_data": 0,
+          "sectors_of_free_space": 60464,
+          "sectors_of_metadata": 5056,
+          "sectors_of_user_data": 0,
+          "sectors_per_cluster": 16,
+          "sectors_per_volume": 4095
+        },
+        "returncode": 0
+      },
+      "ntfsfix": {
+        "returncode": 0,
+        "verdict": "ok"
+      },
+      "ntfsinfo_returncode": 0,
+      "output_sha256": "5053b61d583823c244a3acd7764ef0041175e134e917d3ca8aa1a22e92cbcb56"
+    }
+  },
+  "schema": "ntfs-differential-report/1"
+}

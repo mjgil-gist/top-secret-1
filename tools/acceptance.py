@@ -23,6 +23,7 @@ BASE_GATES = [
     ("registry", ["tools/check_registry.py"]),
     ("sanitize", ["tools/sanitize.py"]),
     ("corpus", ["tools/verify_corpus.py"]),
+    ("observations", ["tools/check_observations.py"]),
     ("dashboard", ["tools/dashboard.py"]),
     ("claims", ["tools/check_claims.py"]),
     ("evidence", ["tools/check_evidence.py"]),

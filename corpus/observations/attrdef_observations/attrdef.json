@@ -1,0 +1,4540 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 2560,
+      "entries": [
+        {
+          "attr_type": 16,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 72,
+          "min_size": 48,
+          "name": "$STANDARD_INFORMATION"
+        },
+        {
+          "attr_type": 32,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$ATTRIBUTE_LIST"
+        },
+        {
+          "attr_type": 48,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 66,
+          "max_size": 578,
+          "min_size": 68,
+          "name": "$FILE_NAME"
+        },
+        {
+          "attr_type": 64,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 0,
+          "name": "$OBJECT_ID"
+        },
+        {
+          "attr_type": 80,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$SECURITY_DESCRIPTOR"
+        },
+        {
+          "attr_type": 96,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 256,
+          "min_size": 2,
+          "name": "$VOLUME_NAME"
+        },
+        {
+          "attr_type": 112,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 12,
+          "min_size": 12,
+          "name": "$VOLUME_INFORMATION"
+        },
+        {
+          "attr_type": 128,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$DATA"
+        },
+        {
+          "attr_type": 144,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ROOT"
+        },
+        {
+          "attr_type": 160,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$INDEX_ALLOCATION"
+        },
+        {
+          "attr_type": 176,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 18446744073709551615,
+          "min_size": 0,
+          "name": "$BITMAP"
+        },
+        {
+          "attr_type": 192,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 16384,
+          "min_size": 0,
+          "name": "$REPARSE_POINT"
+        },
+        {
+          "attr_type": 208,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 64,
+          "max_size": 8,
+          "min_size": 8,
+          "name": "$EA_INFORMATION"
+        },
+        {
+          "attr_type": 224,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 0,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$EA"
+        },
+        {
+          "attr_type": 256,
+          "collation_rule": 0,
+          "display_rule": 0,
+          "flags": 128,
+          "max_size": 65536,
+          "min_size": 0,
+          "name": "$LOGGED_UTILITY_STREAM"
+        }
+      ],
+      "entry_count": 15,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "invariants": {
+        "has_data": true,
+        "has_standard_information": true,
+        "ok": true,
+        "sorted_by_type": true,
+        "types_unique": true
+      },
+      "record_index": 4,
+      "table_sha256": "d7de5b1b2f79f45f235ceb1adbc46908ed64eae174eb90ed66aefe5f25165da3"
+    }
+  },
+  "generated_by": "scripts/attrdef_obs.py",
+  "generated_by_sha256": "a14d41d0da643efa001e8121b3a0f2dc0efb9eb0221525f38e8a82d8eae1b467",
+  "schema": "ntfs-attrdef-observations/1",
+  "unique_table_count": 1
+}

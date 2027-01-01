@@ -1,0 +1,80 @@
+{
+  "all_agree": true,
+  "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+  "base_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+  "file_count": 3,
+  "files": {
+    "hello.txt": {
+      "agree": true,
+      "allocated_size": null,
+      "covered_bytes": 0,
+      "data_size": null,
+      "inode": 64,
+      "non_resident": false,
+      "ntfscluster_non_resident": false,
+      "ntfscluster_returncode": 0,
+      "ntfscluster_runs": [],
+      "ntfsls_inode": 64,
+      "run_clusters": 0,
+      "run_count": 0,
+      "runs": []
+    },
+    "payload4k.bin": {
+      "agree": true,
+      "allocated_size": 4096,
+      "covered_bytes": 4096,
+      "data_size": 4096,
+      "inode": 65,
+      "non_resident": true,
+      "ntfscluster_non_resident": true,
+      "ntfscluster_returncode": 0,
+      "ntfscluster_runs": [
+        {
+          "lcn": 361,
+          "length": 1,
+          "vcn": 0
+        }
+      ],
+      "ntfsls_inode": 65,
+      "run_clusters": 1,
+      "run_count": 1,
+      "runs": [
+        {
+          "lcn": 361,
+          "length": 1,
+          "vcn": 0
+        }
+      ]
+    },
+    "payload64k.bin": {
+      "agree": true,
+      "allocated_size": 65536,
+      "covered_bytes": 65536,
+      "data_size": 65536,
+      "inode": 66,
+      "non_resident": true,
+      "ntfscluster_non_resident": true,
+      "ntfscluster_returncode": 0,
+      "ntfscluster_runs": [
+        {
+          "lcn": 362,
+          "length": 16,
+          "vcn": 0
+        }
+      ],
+      "ntfsls_inode": 66,
+      "run_clusters": 16,
+      "run_count": 1,
+      "runs": [
+        {
+          "lcn": 362,
+          "length": 16,
+          "vcn": 0
+        }
+      ]
+    }
+  },
+  "generated_by": "scripts/runlist_obs.py",
+  "generated_by_sha256": "b3138b48a4d435c3168d40eaaed698436f673f64be93b8f619edaebdca372f5f",
+  "schema": "ntfs-runlist-observations/1"
+}

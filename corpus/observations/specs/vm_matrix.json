@@ -1,0 +1,53 @@
+{
+  "schema": "oracle-vm-matrix-spec/1",
+  "description": "Windows VM build/version matrix for the NTFS evidence pipeline. Requires a KVM-capable host (this container has no /dev/kvm and no QEMU; see docs/capability-report.md).",
+  "blocked_on": ["kvm_device", "qemu_system_arm64", "qemu_system_x86_64", "windows_iso"],
+  "matrix": [
+    {
+      "id": "win11-arm64-24h2-eval",
+      "arch": "arm64",
+      "windows": "Windows 11 24H2",
+      "build": "26100",
+      "media": "windows_11_24h2_arm64_eval",
+      "runs_native_under_kvm": true,
+      "priority": 1,
+      "notes": "Native ARM64 under KVM on this aarch64 host; primary platform."
+    },
+    {
+      "id": "win11-x64-24h2-eval",
+      "arch": "x86_64",
+      "windows": "Windows 11 24H2",
+      "build": "26100",
+      "media": "windows_11_24h2_x64_eval",
+      "runs_native_under_kvm": false,
+      "priority": 2,
+      "notes": "Emulated or separate x64 KVM host."
+    },
+    {
+      "id": "win10-x64-22h2-eval",
+      "arch": "x86_64",
+      "windows": "Windows 10 22H2",
+      "build": "19045",
+      "media": "windows_10_22h2_x64_eval",
+      "runs_native_under_kvm": false,
+      "priority": 3
+    },
+    {
+      "id": "win7-x64-sp1",
+      "arch": "x86_64",
+      "windows": "Windows 7 SP1",
+      "build": "7601",
+      "media": "windows_7_sp1_x64",
+      "runs_native_under_kvm": false,
+      "priority": 4,
+      "notes": "Legacy NTFS 3.1 build differences (chkdsk semantics, log replay)."
+    }
+  ],
+  "per_build_checks": [
+    "mkntfs parity: create volume with Windows format vs mkntfs matrix params",
+    "chkdsk acceptance oracle over mutation corpus",
+    "operation -> delta corpus on a scoped volume",
+    "$LogFile / restart-record replay observations",
+    "pinned ntfs.sys build id + PDB symbol key (private)"
+  ]
+}

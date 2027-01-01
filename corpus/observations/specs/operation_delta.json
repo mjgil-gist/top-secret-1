@@ -1,0 +1,25 @@
+{
+  "schema": "oracle-operation-delta-spec/1",
+  "description": "VM-driven operation -> delta corpus specification (Windows side). The host-side subset implemented via ntfs-3g userspace tools lives in exports/operation_delta/delta.json.",
+  "blocked_on": ["windows_vm"],
+  "operations": [
+    {"id": "create_file_small", "windows": "fsutil file createnew / write small file", "expected_delta": "new MFT record initialized; $Bitmap update; directory index entry"},
+    {"id": "create_file_large", "windows": "write file > resident threshold", "expected_delta": "non-resident $DATA runlist; new clusters allocated"},
+    {"id": "overwrite_file", "windows": "overwrite existing file", "expected_delta": "MFT record changed; resident->non-resident transition possible"},
+    {"id": "delete_file", "windows": "del / DeleteFile", "expected_delta": "MFT record in-use flag cleared; index entry removed"},
+    {"id": "rename_file", "windows": "ren / MoveFile", "expected_delta": "$FILE_NAME namespace changes; index entries updated"},
+    {"id": "mkdir", "windows": "mkdir", "expected_delta": "new directory MFT record + $INDEX_ROOT"},
+    {"id": "set_compression", "windows": "compact /C", "expected_delta": "$DATA attribute flags COMPRESSED; compression unit"},
+    {"id": "set_attribute", "windows": "attrib", "expected_delta": "$STANDARD_INFORMATION flags"},
+    {"id": "truncate", "windows": "set file end", "expected_delta": "$DATA allocated size/runlist"},
+    {"id": "extend_volume", "windows": "diskpart extend", "expected_delta": "boot total sectors; $Bitmap extent"}
+  ],
+  "observation_fields": [
+    "operation",
+    "pre_sha256",
+    "post_sha256",
+    "changed_range_count",
+    "classified",
+    "mft_record_changes"
+  ]
+}

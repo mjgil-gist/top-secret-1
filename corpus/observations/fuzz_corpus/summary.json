@@ -1,0 +1,2074 @@
+{
+  "accepted_by_clean_parser": 197,
+  "base_fixtures": [
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd"
+  ],
+  "base_sha256": {
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": "7eb66e941895ea3a8fe53a7a62bca19b64e42d003690383984db94d83f8bad8c"
+  },
+  "boot_offsets_hit": 92,
+  "cases": 200,
+  "cases_detail": [
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 0,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 174,
+      "region": "boot",
+      "xor_byte": 233
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 1,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 868,
+      "region": "mft",
+      "xor_byte": 118
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 2,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 319,
+      "region": "boot",
+      "xor_byte": 62
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 3,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2652,
+      "region": "mft",
+      "xor_byte": 34
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 4,
+      "clean_accept": false,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 12,
+      "region": "boot",
+      "xor_byte": 134
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 5,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3299,
+      "region": "mft",
+      "xor_byte": 252
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 6,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 36,
+      "region": "boot",
+      "xor_byte": 155
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 7,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1509,
+      "region": "mft",
+      "xor_byte": 123
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 8,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 491,
+      "region": "boot",
+      "xor_byte": 198
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 9,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3334,
+      "region": "mft",
+      "xor_byte": 61
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 10,
+      "clean_accept": false,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 510,
+      "region": "boot",
+      "xor_byte": 228
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 11,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5487,
+      "region": "mft",
+      "xor_byte": 154
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 12,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 445,
+      "region": "boot",
+      "xor_byte": 255
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 13,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2580,
+      "region": "mft",
+      "xor_byte": 104
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 14,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 358,
+      "region": "boot",
+      "xor_byte": 151
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 15,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1088,
+      "region": "mft",
+      "xor_byte": 34
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 16,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 299,
+      "region": "boot",
+      "xor_byte": 80
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 17,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3602,
+      "region": "mft",
+      "xor_byte": 84
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 18,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 240,
+      "region": "boot",
+      "xor_byte": 221
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 19,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6263,
+      "region": "mft",
+      "xor_byte": 146
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 20,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 230,
+      "region": "boot",
+      "xor_byte": 251
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 21,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4685,
+      "region": "mft",
+      "xor_byte": 82
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 22,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 319,
+      "region": "boot",
+      "xor_byte": 9
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 23,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1606,
+      "region": "mft",
+      "xor_byte": 90
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 24,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 160,
+      "region": "boot",
+      "xor_byte": 49
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 25,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2832,
+      "region": "mft",
+      "xor_byte": 209
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 26,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 382,
+      "region": "boot",
+      "xor_byte": 70
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 27,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3660,
+      "region": "mft",
+      "xor_byte": 93
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 28,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 229,
+      "region": "boot",
+      "xor_byte": 35
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 29,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2075,
+      "region": "mft",
+      "xor_byte": 69
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 30,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 315,
+      "region": "boot",
+      "xor_byte": 67
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 31,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6674,
+      "region": "mft",
+      "xor_byte": 12
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 32,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 370,
+      "region": "boot",
+      "xor_byte": 139
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 33,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6608,
+      "region": "mft",
+      "xor_byte": 114
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 34,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 258,
+      "region": "boot",
+      "xor_byte": 69
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 35,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1580,
+      "region": "mft",
+      "xor_byte": 175
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 36,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 137,
+      "region": "boot",
+      "xor_byte": 163
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 37,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1560,
+      "region": "mft",
+      "xor_byte": 206
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 38,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 385,
+      "region": "boot",
+      "xor_byte": 64
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 39,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1006,
+      "region": "mft",
+      "xor_byte": 126
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 40,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 360,
+      "region": "boot",
+      "xor_byte": 172
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 41,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3349,
+      "region": "mft",
+      "xor_byte": 121
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 42,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 368,
+      "region": "boot",
+      "xor_byte": 75
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 43,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 649,
+      "region": "mft",
+      "xor_byte": 205
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 44,
+      "clean_accept": true,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 221
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 45,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3713,
+      "region": "mft",
+      "xor_byte": 84
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 46,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 420,
+      "region": "boot",
+      "xor_byte": 144
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 47,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5397,
+      "region": "mft",
+      "xor_byte": 109
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 48,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 82,
+      "region": "boot",
+      "xor_byte": 2
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 49,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6373,
+      "region": "mft",
+      "xor_byte": 255
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 50,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 256,
+      "region": "boot",
+      "xor_byte": 144
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 51,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4239,
+      "region": "mft",
+      "xor_byte": 222
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 52,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 162,
+      "region": "boot",
+      "xor_byte": 225
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 53,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1918,
+      "region": "mft",
+      "xor_byte": 167
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 54,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 146,
+      "region": "boot",
+      "xor_byte": 237
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 55,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3955,
+      "region": "mft",
+      "xor_byte": 75
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 56,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 410,
+      "region": "boot",
+      "xor_byte": 196
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 57,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 487,
+      "region": "mft",
+      "xor_byte": 26
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 58,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 101,
+      "region": "boot",
+      "xor_byte": 132
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 59,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3196,
+      "region": "mft",
+      "xor_byte": 129
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 60,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 25,
+      "region": "boot",
+      "xor_byte": 205
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 61,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4734,
+      "region": "mft",
+      "xor_byte": 64
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 62,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 97,
+      "region": "boot",
+      "xor_byte": 105
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 63,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5517,
+      "region": "mft",
+      "xor_byte": 33
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 64,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 74,
+      "region": "boot",
+      "xor_byte": 13
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 65,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7188,
+      "region": "mft",
+      "xor_byte": 255
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 66,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 197,
+      "region": "boot",
+      "xor_byte": 111
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 67,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 607,
+      "region": "mft",
+      "xor_byte": 165
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 68,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 314,
+      "region": "boot",
+      "xor_byte": 140
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 69,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6435,
+      "region": "mft",
+      "xor_byte": 35
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 70,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 416,
+      "region": "boot",
+      "xor_byte": 230
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 71,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1084,
+      "region": "mft",
+      "xor_byte": 139
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 72,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 206,
+      "region": "boot",
+      "xor_byte": 250
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 73,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7350,
+      "region": "mft",
+      "xor_byte": 239
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 74,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 231,
+      "region": "boot",
+      "xor_byte": 26
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 75,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4078,
+      "region": "mft",
+      "xor_byte": 123
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 76,
+      "clean_accept": false,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 50,
+      "region": "boot",
+      "xor_byte": 129
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 77,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1598,
+      "region": "mft",
+      "xor_byte": 252
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 78,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 129,
+      "region": "boot",
+      "xor_byte": 211
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 79,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 310,
+      "region": "mft",
+      "xor_byte": 18
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 80,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 258,
+      "region": "boot",
+      "xor_byte": 98
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 81,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1691,
+      "region": "mft",
+      "xor_byte": 135
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 82,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 112,
+      "region": "boot",
+      "xor_byte": 174
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 83,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2679,
+      "region": "mft",
+      "xor_byte": 230
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 84,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 255,
+      "region": "boot",
+      "xor_byte": 92
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 85,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7323,
+      "region": "mft",
+      "xor_byte": 188
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 86,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 316,
+      "region": "boot",
+      "xor_byte": 88
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 87,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2258,
+      "region": "mft",
+      "xor_byte": 155
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 88,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 373,
+      "region": "boot",
+      "xor_byte": 64
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 89,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6811,
+      "region": "mft",
+      "xor_byte": 184
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 90,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 147,
+      "region": "boot",
+      "xor_byte": 77
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 91,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4438,
+      "region": "mft",
+      "xor_byte": 235
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 92,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 201,
+      "region": "boot",
+      "xor_byte": 197
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 93,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7669,
+      "region": "mft",
+      "xor_byte": 117
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 94,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 265,
+      "region": "boot",
+      "xor_byte": 214
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 95,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1904,
+      "region": "mft",
+      "xor_byte": 109
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 96,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 71,
+      "region": "boot",
+      "xor_byte": 96
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 97,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5465,
+      "region": "mft",
+      "xor_byte": 231
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 98,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 92,
+      "region": "boot",
+      "xor_byte": 248
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 99,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5654,
+      "region": "mft",
+      "xor_byte": 184
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 100,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 249,
+      "region": "boot",
+      "xor_byte": 153
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 101,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7129,
+      "region": "mft",
+      "xor_byte": 96
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 102,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 437,
+      "region": "boot",
+      "xor_byte": 142
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 103,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7471,
+      "region": "mft",
+      "xor_byte": 38
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 104,
+      "clean_accept": true,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 33,
+      "region": "boot",
+      "xor_byte": 98
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 105,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1900,
+      "region": "mft",
+      "xor_byte": 221
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 106,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 364,
+      "region": "boot",
+      "xor_byte": 9
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 107,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1388,
+      "region": "mft",
+      "xor_byte": 239
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 108,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 399,
+      "region": "boot",
+      "xor_byte": 181
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 109,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3329,
+      "region": "mft",
+      "xor_byte": 37
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 110,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 317,
+      "region": "boot",
+      "xor_byte": 41
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 111,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3107,
+      "region": "mft",
+      "xor_byte": 158
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 112,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 99,
+      "region": "boot",
+      "xor_byte": 204
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 113,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1625,
+      "region": "mft",
+      "xor_byte": 32
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 114,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 351,
+      "region": "boot",
+      "xor_byte": 221
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 115,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6418,
+      "region": "mft",
+      "xor_byte": 176
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 116,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 451,
+      "region": "boot",
+      "xor_byte": 59
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 117,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 827,
+      "region": "mft",
+      "xor_byte": 201
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 118,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 395,
+      "region": "boot",
+      "xor_byte": 234
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 119,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3229,
+      "region": "mft",
+      "xor_byte": 9
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 120,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 463,
+      "region": "boot",
+      "xor_byte": 98
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 121,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5874,
+      "region": "mft",
+      "xor_byte": 140
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 122,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 383,
+      "region": "boot",
+      "xor_byte": 18
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 123,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3513,
+      "region": "mft",
+      "xor_byte": 211
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 124,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 234,
+      "region": "boot",
+      "xor_byte": 19
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 125,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6443,
+      "region": "mft",
+      "xor_byte": 225
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 126,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 503,
+      "region": "boot",
+      "xor_byte": 162
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 127,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7948,
+      "region": "mft",
+      "xor_byte": 47
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 128,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 401,
+      "region": "boot",
+      "xor_byte": 197
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 129,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 212,
+      "region": "mft",
+      "xor_byte": 121
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 130,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 118,
+      "region": "boot",
+      "xor_byte": 229
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 131,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 6451,
+      "region": "mft",
+      "xor_byte": 145
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 132,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 456,
+      "region": "boot",
+      "xor_byte": 60
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 133,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7972,
+      "region": "mft",
+      "xor_byte": 202
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 134,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 28,
+      "region": "boot",
+      "xor_byte": 98
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 135,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5694,
+      "region": "mft",
+      "xor_byte": 236
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 136,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 94,
+      "region": "boot",
+      "xor_byte": 111
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 137,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2073,
+      "region": "mft",
+      "xor_byte": 150
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 138,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 399,
+      "region": "boot",
+      "xor_byte": 225
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 139,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5910,
+      "region": "mft",
+      "xor_byte": 33
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 140,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 172,
+      "region": "boot",
+      "xor_byte": 7
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 141,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3538,
+      "region": "mft",
+      "xor_byte": 195
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 142,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 331,
+      "region": "boot",
+      "xor_byte": 252
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 143,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2314,
+      "region": "mft",
+      "xor_byte": 238
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 144,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 486,
+      "region": "boot",
+      "xor_byte": 234
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 145,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7664,
+      "region": "mft",
+      "xor_byte": 239
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 146,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 312,
+      "region": "boot",
+      "xor_byte": 128
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 147,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1750,
+      "region": "mft",
+      "xor_byte": 206
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 148,
+      "clean_accept": true,
+      "ntfsfix_verdict": "other",
+      "ntfsinfo_returncode": 0,
+      "offset": 43,
+      "region": "boot",
+      "xor_byte": 34
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 149,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 308,
+      "region": "mft",
+      "xor_byte": 56
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 150,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 152,
+      "region": "boot",
+      "xor_byte": 192
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 151,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 8129,
+      "region": "mft",
+      "xor_byte": 105
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 152,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 21,
+      "region": "boot",
+      "xor_byte": 45
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 153,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1143,
+      "region": "mft",
+      "xor_byte": 212
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 154,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 194,
+      "region": "boot",
+      "xor_byte": 222
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 155,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2727,
+      "region": "mft",
+      "xor_byte": 47
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 156,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 300,
+      "region": "boot",
+      "xor_byte": 133
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 157,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4367,
+      "region": "mft",
+      "xor_byte": 172
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 158,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 95,
+      "region": "boot",
+      "xor_byte": 15
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 159,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1386,
+      "region": "mft",
+      "xor_byte": 70
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 160,
+      "clean_accept": true,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 57
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 161,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 376,
+      "region": "mft",
+      "xor_byte": 46
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 162,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 257,
+      "region": "boot",
+      "xor_byte": 8
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 163,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1114,
+      "region": "mft",
+      "xor_byte": 68
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 164,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 73,
+      "region": "boot",
+      "xor_byte": 251
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 165,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2550,
+      "region": "mft",
+      "xor_byte": 170
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 166,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 82,
+      "region": "boot",
+      "xor_byte": 213
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 167,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5684,
+      "region": "mft",
+      "xor_byte": 143
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 168,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 325,
+      "region": "boot",
+      "xor_byte": 34
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 169,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2696,
+      "region": "mft",
+      "xor_byte": 83
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 170,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 312,
+      "region": "boot",
+      "xor_byte": 68
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 171,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4705,
+      "region": "mft",
+      "xor_byte": 19
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 172,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 280,
+      "region": "boot",
+      "xor_byte": 41
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 173,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4275,
+      "region": "mft",
+      "xor_byte": 220
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 174,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 380,
+      "region": "boot",
+      "xor_byte": 30
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 175,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2099,
+      "region": "mft",
+      "xor_byte": 85
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 176,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 361,
+      "region": "boot",
+      "xor_byte": 41
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 177,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 367,
+      "region": "mft",
+      "xor_byte": 5
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 178,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 493,
+      "region": "boot",
+      "xor_byte": 102
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 179,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 3461,
+      "region": "mft",
+      "xor_byte": 225
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 180,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 243,
+      "region": "boot",
+      "xor_byte": 90
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 181,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 520,
+      "region": "mft",
+      "xor_byte": 114
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 182,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 321,
+      "region": "boot",
+      "xor_byte": 186
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 183,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7333,
+      "region": "mft",
+      "xor_byte": 38
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 184,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 214,
+      "region": "boot",
+      "xor_byte": 178
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 185,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4379,
+      "region": "mft",
+      "xor_byte": 217
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 186,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 115,
+      "region": "boot",
+      "xor_byte": 57
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 187,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 173,
+      "region": "mft",
+      "xor_byte": 233
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 188,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 406,
+      "region": "boot",
+      "xor_byte": 46
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 189,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 2158,
+      "region": "mft",
+      "xor_byte": 219
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 190,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 192,
+      "region": "boot",
+      "xor_byte": 7
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 191,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 4608,
+      "region": "mft",
+      "xor_byte": 66
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 192,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 172,
+      "region": "boot",
+      "xor_byte": 28
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 193,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 1029,
+      "region": "mft",
+      "xor_byte": 35
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 194,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 394,
+      "region": "boot",
+      "xor_byte": 111
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 195,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 7531,
+      "region": "mft",
+      "xor_byte": 110
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 196,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 458,
+      "region": "boot",
+      "xor_byte": 143
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 197,
+      "clean_accept": true,
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 104,
+      "region": "mft",
+      "xor_byte": 207
+    },
+    {
+      "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "case_index": 198,
+      "clean_accept": true,
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 122
+    },
+    {
+      "base_fixture": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "case_index": 199,
+      "clean_accept": true,
+      "ntfsfix_verdict": "ok",
+      "ntfsinfo_returncode": 0,
+      "offset": 5536,
+      "region": "mft",
+      "xor_byte": 53
+    }
+  ],
+  "disagreement_count": 5,
+  "disagreements": [
+    {
+      "case_index": 10,
+      "clean_accept": false,
+      "direction": "clean_rejects_ref_accepts",
+      "ntfsfix_verdict": "boot-alt-bad",
+      "ntfsinfo_returncode": 0,
+      "offset": 510,
+      "region": "boot",
+      "xor_byte": 228
+    },
+    {
+      "case_index": 44,
+      "clean_accept": true,
+      "direction": "clean_accepts_ref_rejects",
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 221
+    },
+    {
+      "case_index": 104,
+      "clean_accept": true,
+      "direction": "clean_accepts_ref_rejects",
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 33,
+      "region": "boot",
+      "xor_byte": 98
+    },
+    {
+      "case_index": 160,
+      "clean_accept": true,
+      "direction": "clean_accepts_ref_rejects",
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 57
+    },
+    {
+      "case_index": 198,
+      "clean_accept": true,
+      "direction": "clean_accepts_ref_rejects",
+      "ntfsfix_verdict": "corrupt",
+      "ntfsinfo_returncode": 1,
+      "offset": 44,
+      "region": "boot",
+      "xor_byte": 122
+    }
+  ],
+  "generated_by": "scripts/fuzz_corpus.py",
+  "generated_by_sha256": "9fc856d6f20fdde254f0aca8c125faab44210703ed1f8c79fb87f4a85920fb3a",
+  "mft_offsets_hit": 100,
+  "rejected_by_clean_parser": 3,
+  "schema": "ntfs-fuzz-corpus-report/1",
+  "seed": 1314145875
+}

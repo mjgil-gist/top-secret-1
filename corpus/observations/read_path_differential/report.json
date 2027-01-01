@@ -1,0 +1,47 @@
+{
+  "all_agree": true,
+  "base_fixture": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+  "base_sha256": "77b55047a863170693361a13cd404fa5bec83c421df73e1cb62f0aeb0afb8475",
+  "content": {
+    "hello.txt": {
+      "agree": true,
+      "clean_matches_expected": true,
+      "clean_sha256": "a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447",
+      "expected_sha256": "a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447",
+      "ntfscat_matches_expected": true,
+      "ntfscat_sha256": "a948904f2f0f479b8f8197694b30184b0d2ed1c1cd2a1ec0fb85d299a192a447"
+    },
+    "payload4k.bin": {
+      "agree": true,
+      "clean_matches_expected": true,
+      "clean_sha256": "803655837a9c988af92b9d3fc705d9d8fc52ca741fb9f5dc8d5d5c6351565a44",
+      "expected_sha256": "803655837a9c988af92b9d3fc705d9d8fc52ca741fb9f5dc8d5d5c6351565a44",
+      "ntfscat_matches_expected": true,
+      "ntfscat_sha256": "803655837a9c988af92b9d3fc705d9d8fc52ca741fb9f5dc8d5d5c6351565a44"
+    },
+    "payload64k.bin": {
+      "agree": true,
+      "clean_matches_expected": true,
+      "clean_sha256": "2abb32dff06001603a427abd58b3f24d137ed07ff18c80e5e6d6bdbe851c8b2c",
+      "expected_sha256": "2abb32dff06001603a427abd58b3f24d137ed07ff18c80e5e6d6bdbe851c8b2c",
+      "ntfscat_matches_expected": true,
+      "ntfscat_sha256": "2abb32dff06001603a427abd58b3f24d137ed07ff18c80e5e6d6bdbe851c8b2c"
+    }
+  },
+  "generated_by": "scripts/read_path_differential.py",
+  "generated_by_sha256": "e58319a7e26ba9a75ac837292f094289011e6fdf8584cf00f5bffabe5594daab",
+  "listing": {
+    "agree": true,
+    "clean": [
+      "hello.txt",
+      "payload4k.bin",
+      "payload64k.bin"
+    ],
+    "ntfsls": [
+      "hello.txt",
+      "payload4k.bin",
+      "payload64k.bin"
+    ]
+  },
+  "schema": "ntfs-read-path-differential/1"
+}

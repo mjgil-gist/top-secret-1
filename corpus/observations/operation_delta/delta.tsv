@@ -1,0 +1,9 @@
+operation	tool_returncode	changed	changed_byte_total	changed_range_count	boot_bytes	mft_record_count	other_bytes
+create_file_small	0	True	981	539	0	39	110
+create_file_4k	0	True	5018	618	0	39	4147
+create_file_64k	0	True	65503	1581	0	39	64630
+overwrite_file	0	True	1059	44	0	1	1022
+fallocate_extend	0	True	67	30	0	1	26
+truncate_shrink	0	True	22	19	0	1	11
+set_label	0	True	20	20	0	1	10
+set_label_same	0	True	6	6	0	1	3

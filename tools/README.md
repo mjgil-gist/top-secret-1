@@ -13,6 +13,7 @@ non-zero on findings.
 | `check_registry.py` | invariant IDs, conformance tiers, unknown-range registry |
 | `sanitize.py` | abstract-format gate; reports location and rule only, never content |
 | `verify_corpus.py` | re-runs generators and checks manifest hashes against the schema |
+| `check_observations.py` | observation intake: manifest, hashes, documented schema ids and agreement state of `corpus/observations/` |
 | `check_sys_invariants.py` | executable checks `INV-SYS-001`..`004` |
 | `check_log_invariants.py` | executable checks `INV-LOG-001`..`004` |
 | `check_mft_invariants.py` | executable checks `INV-MFT-001`..`004` |

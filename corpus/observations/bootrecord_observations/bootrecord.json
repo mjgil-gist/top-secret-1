@@ -1,0 +1,249 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "record_first_sector_sha256": "2eb39db611c80a4e0018b9be4f55609c185ea6929518fd111d31d5c6ef1e64d9",
+      "record_index": 7,
+      "volume_boot_sha256": "2eb39db611c80a4e0018b9be4f55609c185ea6929518fd111d31d5c6ef1e64d9"
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "0fb0eb31a6324180c1896c160f21cb8efb892da59e9d3b9056947fafa3e55b3a",
+      "record_index": 7,
+      "volume_boot_sha256": "0fb0eb31a6324180c1896c160f21cb8efb892da59e9d3b9056947fafa3e55b3a"
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "e8214ada6241845ac915def992bb04a253271feab36673f74dfb86715b95c265",
+      "record_index": 7,
+      "volume_boot_sha256": "e8214ada6241845ac915def992bb04a253271feab36673f74dfb86715b95c265"
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "record_first_sector_sha256": "b11ac0feb00dcc2777a184296c604fe20d3593f79c5f5a0930fbccd645f2ba11",
+      "record_index": 7,
+      "volume_boot_sha256": "b11ac0feb00dcc2777a184296c604fe20d3593f79c5f5a0930fbccd645f2ba11"
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "9f9fade4ac3eac7d59426358a4b36a60109d849c45a89ec1326650530a298db2",
+      "record_index": 7,
+      "volume_boot_sha256": "9f9fade4ac3eac7d59426358a4b36a60109d849c45a89ec1326650530a298db2"
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "8a6e8a1b22b22cc57c86dce140486d7972706b703affee89f89e82080ac71117",
+      "record_index": 7,
+      "volume_boot_sha256": "8a6e8a1b22b22cc57c86dce140486d7972706b703affee89f89e82080ac71117"
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "e05738f10ae1bb8bd390dc617d03ed99f8783a8fc30611f1a59eb58fedace669",
+      "record_index": 7,
+      "volume_boot_sha256": "e05738f10ae1bb8bd390dc617d03ed99f8783a8fc30611f1a59eb58fedace669"
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "e05738f10ae1bb8bd390dc617d03ed99f8783a8fc30611f1a59eb58fedace669",
+      "record_index": 7,
+      "volume_boot_sha256": "e05738f10ae1bb8bd390dc617d03ed99f8783a8fc30611f1a59eb58fedace669"
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "39a90639968ac9319a4ceea1ebbc4c55584d49788f2d0ccc79188ec11269d8de",
+      "record_index": 7,
+      "volume_boot_sha256": "39a90639968ac9319a4ceea1ebbc4c55584d49788f2d0ccc79188ec11269d8de"
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "d346a5bbf5d495a57ead697abc73afa3f051db92edba55313617a03b0b46eb8e",
+      "record_index": 7,
+      "volume_boot_sha256": "d346a5bbf5d495a57ead697abc73afa3f051db92edba55313617a03b0b46eb8e"
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "68f956bf3dae7c8148def79b0389c9f49291274de89f6fdabf0ead748f45e3ae",
+      "record_index": 7,
+      "volume_boot_sha256": "68f956bf3dae7c8148def79b0389c9f49291274de89f6fdabf0ead748f45e3ae"
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "record_first_sector_sha256": "c2c90c4e68b21a724fe7324bd643e947ed7d41bc7b618369105232129a280a45",
+      "record_index": 7,
+      "volume_boot_sha256": "c2c90c4e68b21a724fe7324bd643e947ed7d41bc7b618369105232129a280a45"
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "c2c90c4e68b21a724fe7324bd643e947ed7d41bc7b618369105232129a280a45",
+      "record_index": 7,
+      "volume_boot_sha256": "c2c90c4e68b21a724fe7324bd643e947ed7d41bc7b618369105232129a280a45"
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "d7bcacb82438211c3db357d08ae1aedc494716c3d96a94cd57c502bec48eb8ce",
+      "record_index": 7,
+      "volume_boot_sha256": "d7bcacb82438211c3db357d08ae1aedc494716c3d96a94cd57c502bec48eb8ce"
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "755b11fe9d6afdc2add88c5ef1d9ee4419fb5d32a43e1802a9a58f8324c46f02",
+      "record_index": 7,
+      "volume_boot_sha256": "755b11fe9d6afdc2add88c5ef1d9ee4419fb5d32a43e1802a9a58f8324c46f02"
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a",
+      "record_index": 7,
+      "volume_boot_sha256": "8ece326876b4c9f658043a882f41d3e2e5e69f4acbc654ac8295975abdc98f9a"
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "04a5ae42c14d6e47ff3f649b06c075e9de5172a7fb90d2f9c21304d0099f2f74",
+      "record_index": 7,
+      "volume_boot_sha256": "04a5ae42c14d6e47ff3f649b06c075e9de5172a7fb90d2f9c21304d0099f2f74"
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "9a46fcdbc88c4a460bf9717f9927b8c1c2c91af352c8e4d28e29ce9517d2c338",
+      "record_index": 7,
+      "volume_boot_sha256": "9a46fcdbc88c4a460bf9717f9927b8c1c2c91af352c8e4d28e29ce9517d2c338"
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "0aa3083eec40f1b00357a5bab3f0f22309d2e1ba55cf68c58cdb672939ef09c7",
+      "record_index": 7,
+      "volume_boot_sha256": "0aa3083eec40f1b00357a5bab3f0f22309d2e1ba55cf68c58cdb672939ef09c7"
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "record_first_sector_sha256": "12acfbc0011987a92b2ccc99eafe4936d0ce929a37f04fed12bf892689ca6a94",
+      "record_index": 7,
+      "volume_boot_sha256": "12acfbc0011987a92b2ccc99eafe4936d0ce929a37f04fed12bf892689ca6a94"
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "76fb9eae7ec6953f6002997239bd8abd6c7c2f51b12f4b66bd83a25c7508707f",
+      "record_index": 7,
+      "volume_boot_sha256": "76fb9eae7ec6953f6002997239bd8abd6c7c2f51b12f4b66bd83a25c7508707f"
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "2529b12852621857399da92557ff1fcb42c178556b674d2e235d3cddc3b56d06",
+      "record_index": 7,
+      "volume_boot_sha256": "2529b12852621857399da92557ff1fcb42c178556b674d2e235d3cddc3b56d06"
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "c0db1e61e274e2591e738b9857a833cd100ef7feab4bc7260b84a47993601c69",
+      "record_index": 7,
+      "volume_boot_sha256": "c0db1e61e274e2591e738b9857a833cd100ef7feab4bc7260b84a47993601c69"
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "data_size": 8192,
+      "first_sector_matches_volume_boot": true,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "record_first_sector_sha256": "ca4447998510518984dbc808bd4f7dfe12e46f71031919851586a538a0fbc100",
+      "record_index": 7,
+      "volume_boot_sha256": "ca4447998510518984dbc808bd4f7dfe12e46f71031919851586a538a0fbc100"
+    }
+  },
+  "generated_by": "scripts/bootrecord_obs.py",
+  "generated_by_sha256": "fbb645b069f98d37b115aae3f4ecad52526226eca8564e28dff888717c741a85",
+  "schema": "ntfs-bootrecord-observations/1"
+}

@@ -1,0 +1,729 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 8192,
+        "clean_data_size": 8192,
+        "ntfsinfo_allocated_size": 8192,
+        "ntfsinfo_data_size": 8192,
+        "ntfsinfo_initialized_size": 8192,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 55296,
+        "clean_data_size": 55296,
+        "ntfsinfo_allocated_size": 55296,
+        "ntfsinfo_data_size": 55296,
+        "ntfsinfo_initialized_size": 55296,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 8192,
+        "clean_data_size": 8192,
+        "ntfsinfo_allocated_size": 8192,
+        "ntfsinfo_data_size": 8192,
+        "ntfsinfo_initialized_size": 8192,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 57344,
+        "clean_data_size": 55296,
+        "ntfsinfo_allocated_size": 57344,
+        "ntfsinfo_data_size": 55296,
+        "ntfsinfo_initialized_size": 55296,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 8192,
+        "clean_data_size": 8192,
+        "ntfsinfo_allocated_size": 8192,
+        "ntfsinfo_data_size": 8192,
+        "ntfsinfo_initialized_size": 8192,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 57344,
+        "clean_data_size": 55296,
+        "ntfsinfo_allocated_size": 57344,
+        "ntfsinfo_data_size": 55296,
+        "ntfsinfo_initialized_size": 55296,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 8192,
+        "clean_data_size": 8192,
+        "ntfsinfo_allocated_size": 8192,
+        "ntfsinfo_data_size": 8192,
+        "ntfsinfo_initialized_size": 8192,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 110592,
+        "clean_data_size": 110592,
+        "ntfsinfo_allocated_size": 110592,
+        "ntfsinfo_data_size": 110592,
+        "ntfsinfo_initialized_size": 110592,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 16384,
+        "clean_data_size": 16384,
+        "ntfsinfo_allocated_size": 16384,
+        "ntfsinfo_data_size": 16384,
+        "ntfsinfo_initialized_size": 16384,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 110592,
+        "clean_data_size": 110592,
+        "ntfsinfo_allocated_size": 110592,
+        "ntfsinfo_data_size": 110592,
+        "ntfsinfo_initialized_size": 110592,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 16384,
+        "clean_data_size": 16384,
+        "ntfsinfo_allocated_size": 16384,
+        "ntfsinfo_data_size": 16384,
+        "ntfsinfo_initialized_size": 16384,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 110592,
+        "clean_data_size": 110592,
+        "ntfsinfo_allocated_size": 110592,
+        "ntfsinfo_data_size": 110592,
+        "ntfsinfo_initialized_size": 110592,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 16384,
+        "clean_data_size": 16384,
+        "ntfsinfo_allocated_size": 16384,
+        "ntfsinfo_data_size": 16384,
+        "ntfsinfo_initialized_size": 16384,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 131072,
+        "clean_data_size": 110592,
+        "ntfsinfo_allocated_size": 131072,
+        "ntfsinfo_data_size": 110592,
+        "ntfsinfo_initialized_size": 110592,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 65536,
+        "clean_data_size": 65536,
+        "ntfsinfo_allocated_size": 65536,
+        "ntfsinfo_data_size": 65536,
+        "ntfsinfo_initialized_size": 65536,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 27648,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 27648,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 16384,
+        "clean_data_size": 16384,
+        "ntfsinfo_allocated_size": 16384,
+        "ntfsinfo_data_size": 16384,
+        "ntfsinfo_initialized_size": 16384,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 16384,
+        "clean_data_size": 16384,
+        "ntfsinfo_allocated_size": 16384,
+        "ntfsinfo_data_size": 16384,
+        "ntfsinfo_initialized_size": 16384,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 32768,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 32768,
+        "ntfsinfo_initialized_size": 32768,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 32768,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 32768,
+        "ntfsinfo_initialized_size": 32768,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 28672,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 28672,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 27648,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 27648,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 27648,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 27648,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 27648,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 27648,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 4096,
+        "clean_data_size": 4096,
+        "ntfsinfo_allocated_size": 4096,
+        "ntfsinfo_data_size": 4096,
+        "ntfsinfo_initialized_size": 4096,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 65536,
+        "clean_data_size": 65536,
+        "ntfsinfo_allocated_size": 65536,
+        "ntfsinfo_data_size": 65536,
+        "ntfsinfo_initialized_size": 65536,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 65536,
+        "clean_data_size": 65536,
+        "ntfsinfo_allocated_size": 65536,
+        "ntfsinfo_data_size": 65536,
+        "ntfsinfo_initialized_size": 65536,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "mft": {
+        "agree": true,
+        "clean_allocated_size": 32768,
+        "clean_data_size": 27648,
+        "ntfsinfo_allocated_size": 32768,
+        "ntfsinfo_data_size": 27648,
+        "ntfsinfo_initialized_size": 27648,
+        "ntfsinfo_returncode": 0,
+        "record_index": 0
+      },
+      "mftmirr": {
+        "agree": true,
+        "clean_allocated_size": 8192,
+        "clean_data_size": 8192,
+        "ntfsinfo_allocated_size": 8192,
+        "ntfsinfo_data_size": 8192,
+        "ntfsinfo_initialized_size": 8192,
+        "ntfsinfo_returncode": 0,
+        "record_index": 1
+      }
+    }
+  },
+  "generated_by": "scripts/mft_ntfsinfo_crosscheck.py",
+  "generated_by_sha256": "5c139b855be79eb7f588ea70b850bf81e2c2812ebb349df3b53e489c53ef3bc2",
+  "schema": "ntfs-mft-ntfsinfo-crosscheck/1"
+}

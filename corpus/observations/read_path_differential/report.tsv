@@ -1,0 +1,5 @@
+kind	name	agree
+listing	<root>	1
+content	hello.txt	1
+content	payload4k.bin	1
+content	payload64k.bin	1

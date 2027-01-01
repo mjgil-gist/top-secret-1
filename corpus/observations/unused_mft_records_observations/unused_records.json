@@ -1,0 +1,4149 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 64,
+          "bytes_in_use": 144,
+          "expected_bytes_in_use": 144,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 72,
+          "bytes_in_use": 152,
+          "expected_bytes_in_use": 152,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "ntfsinfo_returncodes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "record_indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "records": [
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 16,
+          "sequence_number": 16,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 17,
+          "sequence_number": 17,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 18,
+          "sequence_number": 18,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 19,
+          "sequence_number": 19,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 20,
+          "sequence_number": 20,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 21,
+          "sequence_number": 21,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 22,
+          "sequence_number": 22,
+          "signature": "FILE"
+        },
+        {
+          "attribute_types": [
+            16
+          ],
+          "attrs_offset": 56,
+          "bytes_in_use": 136,
+          "expected_bytes_in_use": 136,
+          "first_attr_len": 72,
+          "flags": 0,
+          "in_use": false,
+          "record_index": 23,
+          "sequence_number": 23,
+          "signature": "FILE"
+        }
+      ]
+    }
+  },
+  "generated_by": "scripts/unused_mft_records_obs.py",
+  "generated_by_sha256": "cc5926d1b578400d75842b5f16a73fd63ae909b37ea3d117e07c4d2f43ee6ee3",
+  "schema": "ntfs-unused-mft-records-observations/1"
+}

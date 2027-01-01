@@ -5,7 +5,7 @@ This repository is the clean output surface. It contains only:
 - specification text and machine-readable schemas,
 - invariant identifiers and test generators,
 - deterministic manifests with hashes,
-- sanitized, normalized observation records,
+- sanitized, normalized observation records (`corpus/observations/`, pinned by an intake manifest, see `docs/observations.md` and `docs/observation-schemas.md`),
 - validation tooling.
 
 Evidence, reference environments, third-party implementation material, raw

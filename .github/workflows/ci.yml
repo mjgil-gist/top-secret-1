@@ -32,6 +32,8 @@ jobs:
         run: python3 tools/sanitize.py
       - name: Corpus manifest gate
         run: python3 tools/verify_corpus.py
+      - name: Observation intake gate
+        run: python3 tools/check_observations.py
       - name: Claims register gate
         run: python3 tools/check_claims.py
       - name: TDD evidence gate

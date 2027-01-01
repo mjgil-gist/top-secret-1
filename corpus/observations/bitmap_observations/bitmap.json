@@ -1,0 +1,309 @@
+{
+  "all_agree": true,
+  "fixture_count": 30,
+  "fixtures": {
+    "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd": {
+      "agree": true,
+      "data_size": 1024,
+      "fixture_id": "mkntfs-s1024-c2048-mb16-NOIDX-comp0-noidx1-mzd",
+      "free_clusters": 6945,
+      "ntfsinfo_free_clusters": 6945,
+      "record_index": 6,
+      "total_clusters": 8191,
+      "used_clusters": 1246
+    },
+    "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s1024-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s1024-c8192-mb32-S1024C8192-comp0-noidx0-mzd",
+      "free_clusters": 3779,
+      "ntfsinfo_free_clusters": 3779,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 316
+    },
+    "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd": {
+      "agree": true,
+      "data_size": 1024,
+      "fixture_id": "mkntfs-s2048-c2048-mb16-S2048C2048-comp1-noidx0-mzd",
+      "free_clusters": 6930,
+      "ntfsinfo_free_clusters": 6930,
+      "record_index": 6,
+      "total_clusters": 8191,
+      "used_clusters": 1261
+    },
+    "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s2048-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 3462,
+      "ntfsinfo_free_clusters": 3462,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 633
+    },
+    "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s2048-c8192-mb32-MIXED-comp0-noidx0-mzd",
+      "free_clusters": 3776,
+      "ntfsinfo_free_clusters": 3776,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 319
+    },
+    "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-S4K-comp0-noidx0-mzd",
+      "free_clusters": 3448,
+      "ntfsinfo_free_clusters": 3448,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 647
+    },
+    "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s4096-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 3448,
+      "ntfsinfo_free_clusters": 3448,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 647
+    },
+    "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 2048,
+      "fixture_id": "mkntfs-s4096-c4096-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "free_clusters": 15736,
+      "ntfsinfo_free_clusters": 15736,
+      "record_index": 6,
+      "total_clusters": 16383,
+      "used_clusters": 647
+    },
+    "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 128,
+      "fixture_id": "mkntfs-s4096-c65536-mb64-NTFSEVID-comp0-noidx0-mzd",
+      "free_clusters": 976,
+      "ntfsinfo_free_clusters": 976,
+      "record_index": 6,
+      "total_clusters": 1023,
+      "used_clusters": 47
+    },
+    "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 4096,
+      "fixture_id": "mkntfs-s512-c1024-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 30278,
+      "ntfsinfo_free_clusters": 30278,
+      "record_index": 6,
+      "total_clusters": 32767,
+      "used_clusters": 2489
+    },
+    "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd": {
+      "agree": true,
+      "data_size": 256,
+      "fixture_id": "mkntfs-s512-c16384-mb32-NOIDX16K-comp0-noidx1-mzd",
+      "free_clusters": 1885,
+      "ntfsinfo_free_clusters": 1885,
+      "record_index": 6,
+      "total_clusters": 2047,
+      "used_clusters": 162
+    },
+    "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 256,
+      "fixture_id": "mkntfs-s512-c16384-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 1885,
+      "ntfsinfo_free_clusters": 1885,
+      "record_index": 6,
+      "total_clusters": 2047,
+      "used_clusters": 162
+    },
+    "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 2048,
+      "fixture_id": "mkntfs-s512-c2048-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 15137,
+      "ntfsinfo_free_clusters": 15137,
+      "record_index": 6,
+      "total_clusters": 16383,
+      "used_clusters": 1246
+    },
+    "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 128,
+      "fixture_id": "mkntfs-s512-c32768-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 938,
+      "ntfsinfo_free_clusters": 938,
+      "record_index": 6,
+      "total_clusters": 1023,
+      "used_clusters": 85
+    },
+    "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-COMPRESS-comp1-noidx0-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz1",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mz2",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp0-noidx1-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-TESTVOL1-comp1-noidx0-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c4096-mb16-nolabel-comp0-noidx0-mzd",
+      "free_clusters": 3470,
+      "ntfsinfo_free_clusters": 3470,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 1024,
+      "fixture_id": "mkntfs-s512-c4096-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 7566,
+      "ntfsinfo_free_clusters": 7566,
+      "record_index": 6,
+      "total_clusters": 8191,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 2048,
+      "fixture_id": "mkntfs-s512-c4096-mb64-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 15758,
+      "ntfsinfo_free_clusters": 15758,
+      "record_index": 6,
+      "total_clusters": 16383,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 256,
+      "fixture_id": "mkntfs-s512-c4096-mb8-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 1422,
+      "ntfsinfo_free_clusters": 1422,
+      "record_index": 6,
+      "total_clusters": 2047,
+      "used_clusters": 625
+    },
+    "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1": {
+      "agree": true,
+      "data_size": 4096,
+      "fixture_id": "mkntfs-s512-c512-mb16-MFTZONE1-comp0-noidx0-mz1",
+      "free_clusters": 27793,
+      "ntfsinfo_free_clusters": 27793,
+      "record_index": 6,
+      "total_clusters": 32767,
+      "used_clusters": 4974
+    },
+    "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 8192,
+      "fixture_id": "mkntfs-s512-c512-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 60553,
+      "ntfsinfo_free_clusters": 60553,
+      "record_index": 6,
+      "total_clusters": 65535,
+      "used_clusters": 4982
+    },
+    "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 2048,
+      "fixture_id": "mkntfs-s512-c512-mb8-SMALLCL-comp0-noidx0-mzd",
+      "free_clusters": 11413,
+      "ntfsinfo_free_clusters": 11413,
+      "record_index": 6,
+      "total_clusters": 16383,
+      "used_clusters": 4970
+    },
+    "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 64,
+      "fixture_id": "mkntfs-s512-c65536-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 464,
+      "ntfsinfo_free_clusters": 464,
+      "record_index": 6,
+      "total_clusters": 511,
+      "used_clusters": 47
+    },
+    "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd": {
+      "agree": true,
+      "data_size": 512,
+      "fixture_id": "mkntfs-s512-c8192-mb32-TESTVOL1-comp0-noidx0-mzd",
+      "free_clusters": 3779,
+      "ntfsinfo_free_clusters": 3779,
+      "record_index": 6,
+      "total_clusters": 4095,
+      "used_clusters": 316
+    }
+  },
+  "generated_by": "scripts/bitmap_obs.py",
+  "generated_by_sha256": "f75b7fb6175fa4415c18ae5670b078a605142d97dcd2a32376b58139335c2cc9",
+  "schema": "ntfs-bitmap-observations/1"
+}
