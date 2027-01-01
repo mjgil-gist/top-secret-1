@@ -65,3 +65,30 @@ class SdsTable:
 
     def __len__(self) -> int:
         return len(self._by_id)
+
+
+def table_from_stream(stream: bytes, record_size: int) -> tuple[SdsTable, list[str]]:
+    """Build an SdsTable from a stream of fixed-size records.
+
+    Each record carries its SECURITY_DESCRIPTOR at offset 0 and padding up to
+    the record size. Every descriptor is validated inside its record; a valid
+    descriptor is indexed by its sds_id (a later record with the same id
+    replaces the earlier one), an invalid one is skipped and reported with its
+    record index. A trailing partial record is reported as well.
+    """
+    if record_size < HEADER_SIZE:
+        raise ValueError(f"record_size {record_size} is smaller than the descriptor header")
+    table = SdsTable()
+    findings: list[str] = []
+    count = len(stream) // record_size
+    for index in range(count):
+        block = stream[index * record_size : (index + 1) * record_size]
+        problems = validate(block, record_size)
+        if problems:
+            findings.append(f"record {index}: " + "; ".join(problems))
+            continue
+        table.add(block[:HEADER_SIZE])
+    trailing = len(stream) - count * record_size
+    if trailing:
+        findings.append(f"trailing {trailing} byte(s) short of a {record_size}-byte record")
+    return table, findings

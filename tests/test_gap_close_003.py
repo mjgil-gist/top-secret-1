@@ -75,7 +75,7 @@ class SdsStream(unittest.TestCase):
         self.assertIn("record 1", findings[0])
 
     def test_the_record_index_counts_every_record_including_rejected_ones(self) -> None:
-        stream = record(descriptor(1, sds_id=0)) + record(descriptor(5))
+        stream = record(descriptor(sds_id=0)) + record(descriptor(5))
         table, findings = secure_ops.table_from_stream(stream, RECORD_SIZE)
         self.assertEqual(len(table), 1)
         self.assertIsNotNone(table.get(5))
