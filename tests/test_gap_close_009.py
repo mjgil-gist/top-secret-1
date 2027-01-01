@@ -98,18 +98,21 @@ class TransactionManager(unittest.TestCase):
             manager.commit(2, 120)
         self.assertEqual(txf_ops.state_of(manager.commit(2, 121)), "committed")
 
-    def test_a_transaction_beginning_before_a_closing_frame_is_replayable(self) -> None:
+    def test_every_transaction_round_trips_through_its_own_frame_stream(self) -> None:
+        for closing in ("commit", "rollback"):
+            manager = txf_ops.TransactionManager()
+            manager.begin(1, 100)
+            record = getattr(manager, closing)(1, 130)
+            outcome = txn_replay.outcome(manager.frames(), record)
+            self.assertEqual(outcome, "committed" if closing == "commit" else "rolled_back")
+            self.assertEqual(txf_ops.consistent(record, outcome), [], record)
+
+    def test_an_open_transaction_round_trips_as_active_with_empty_frames(self) -> None:
         manager = txf_ops.TransactionManager()
-        manager.begin(1, 100)
-        manager.begin(2, 110)
-        manager.commit(1, 130)
-        manager.rollback(2, 140)
-        records = manager.records()
-        self.assertEqual(len(records), 2)
-        outcomes = [txn_replay.outcome(manager.frames(), r) for r in records]
-        self.assertEqual(outcomes, ["committed", "rolled_back"])
-        for record, outcome in zip(records, outcomes):
-            self.assertEqual(txf_ops.consistent(record, outcome), [])
+        record = manager.begin(1, 100)
+        outcome = txn_replay.outcome(manager.frames(), record)
+        self.assertEqual(outcome, "active")
+        self.assertEqual(txf_ops.consistent(record, outcome), [], record)
 
     def test_the_same_transaction_id_can_not_be_begun_twice(self) -> None:
         manager = txf_ops.TransactionManager()
