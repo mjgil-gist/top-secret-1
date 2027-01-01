@@ -47,13 +47,23 @@ def _modules() -> list:
     return [importlib.import_module(name) for name in _MODULE_NAMES]
 
 
-def all_checks() -> dict[str, object]:
-    """Return a mapping of invariant id to its check function."""
+def all_checks(root: Path | None = None) -> dict[str, object]:
+    """Return a mapping of invariant id to its check function.
+
+    A check function is exposed only once the registry declares its identifier:
+    an unregistered check is an annotation of a tool module, not a claim of the
+    specification surface.
+    """
     checks: dict[str, object] = {}
     for module in _modules():
         for ident, fn in getattr(module, "CHECKS", {}).items():
             checks.setdefault(ident, fn)
-    return checks
+    root = root or Path(__file__).resolve().parent.parent
+    try:
+        declared = {row.get("id") for row in idl.load_registry(root)}
+    except idl.SchemaError:
+        return checks
+    return {ident: fn for ident, fn in checks.items() if ident in declared}
 
 
 def _owner(ident: str):
