@@ -7,20 +7,20 @@
 struct HEADER @0x00 size 512 {
   0x00   [u8; 3]   entry       ; DOC  entry prefix marker
   0x03   [u8; 8]   marker      ; DOC  fixed signature
-  0x0B   u16        unit_size   ; DOC
-  0x0D   u8         group_size  ; DOC
+  0x0B   u16        unit_size   ; OBS
+  0x0D   u8         group_size  ; OBS
   0x0E   u64        volume_serial    ; DOC
   0x16   u64        journal_lcn      ; DOC
   0x1E   u32        feature_bits     ; DOC  enumerated unsigned value set
   0x22   u16        flags            ; DOC  enumerated unsigned value set
   0x24   u16        header_checksum  ; DOC  folded byte sum of the other bytes
   0x26   [u8; 2]   pad_checksum     ; DOC  alignment padding, zero-filled
-  0x28   u64        total_units ; DOC
-  0x30   u64        index_lcn   ; DOC
-  0x38   u64        mirror_lcn  ; DOC
-  0x40   i8         record_code ; DOC  signed size encoding
+  0x28   u64        total_units ; OBS
+  0x30   u64        index_lcn   ; OBS
+  0x38   u64        mirror_lcn  ; OBS
+  0x40   i8         record_code ; OBS  signed size encoding
   0x41   [u8; 3]    pad_block   ; DOC  alignment padding, zero-filled
-  0x44   i8         block_code  ; DOC  signed size encoding
+  0x44   i8         block_code  ; OBS  signed size encoding
   0x45   [u8; 3]    pad_identity ; DOC  alignment padding, zero-filled
   0x48   u64        identity    ; DOC
   0x50   [u8; 432]  reserved_tail ; DOC  reserved region, zero-filled
