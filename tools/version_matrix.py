@@ -97,3 +97,19 @@ def requires(root: Path, major: int, minor: int, feature: str) -> None:
         raise VersionError(f"feature {feature!r} is not in the version matrix")
     if not supports(root, major, minor, feature):
         raise VersionError(f"version {major}.{minor} does not support {feature!r}")
+
+
+def build_traits(root: Path, build: int) -> tuple[str, ...]:
+    """Return the declared behaviour traits of a build, or an empty tuple."""
+    for entry in builds(root):
+        if entry.get("build") == build:
+            return tuple(entry.get("traits", []))
+    return ()
+
+
+def behaviour(root: Path, build: int, trait: str) -> bool:
+    """Return True when the declared build carries the trait.
+
+    A build that is not declared in the build table carries no traits.
+    """
+    return trait in set(build_traits(root, build))

@@ -138,17 +138,84 @@
     {
       "build": 1000,
       "major": 2,
-      "minor": 0
+      "minor": 0,
+      "traits": [
+        "attribute_list",
+        "bitmap",
+        "dedup",
+        "efs_boundary",
+        "file_name",
+        "index_alloc",
+        "index_root",
+        "integrity_streams",
+        "log_replay",
+        "metafile_layout",
+        "non_resident_attribute",
+        "quotas",
+        "reparse_points",
+        "resident_attribute",
+        "runlist",
+        "secure_metadata",
+        "txf",
+        "usn_journal"
+      ]
     },
     {
       "build": 1001,
       "major": 2,
-      "minor": 0
+      "minor": 0,
+      "traits": [
+        "attribute_header",
+        "attribute_list",
+        "bitmap",
+        "dedup",
+        "efs_boundary",
+        "file_name",
+        "fixup",
+        "header_geometry",
+        "index_alloc",
+        "index_root",
+        "integrity_streams",
+        "log_replay",
+        "metafile_layout",
+        "mft_record",
+        "non_resident_attribute",
+        "quotas",
+        "reparse_points",
+        "resident_attribute",
+        "runlist",
+        "secure_metadata",
+        "txf",
+        "usn_journal"
+      ]
     },
     {
       "build": 1002,
       "major": 2,
-      "minor": 1
+      "minor": 1,
+      "traits": [
+        "attribute_header",
+        "attribute_list",
+        "bitmap",
+        "dedup",
+        "efs_boundary",
+        "file_name",
+        "fixup",
+        "header_geometry",
+        "index_alloc",
+        "index_root",
+        "integrity_streams",
+        "log_replay",
+        "metafile_layout",
+        "mft_record",
+        "non_resident_attribute",
+        "quotas",
+        "reparse_points",
+        "resident_attribute",
+        "runlist",
+        "secure_metadata",
+        "usn_journal"
+      ]
     }
   ]
 }
