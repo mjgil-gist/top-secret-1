@@ -1,9 +1,9 @@
 {
   "claims": {
     "rejected": 0,
-    "total": 526,
+    "total": 527,
     "unverified": 0,
-    "verified": 526,
+    "verified": 527,
     "verified_ratio": 1.0
   },
   "invariants": {
@@ -13,7 +13,7 @@
     "total": 99
   },
   "roadmap": {
-    "gaps_total": 1,
+    "gaps_total": 0,
     "items": [
       {
         "claims_total": 27,
@@ -372,9 +372,7 @@
         "fixture_flows": [
           "txf"
         ],
-        "gaps": [
-          "transaction manager driving begin/commit/rollback over replayed log frames"
-        ],
+        "gaps": [],
         "id": "c-txf",
         "missing_structs": [],
         "missing_transitions": [],
@@ -464,7 +462,7 @@
       "C": {
         "covered": 10,
         "fixture_missing": 0,
-        "gaps": 1,
+        "gaps": 0,
         "missing": 0,
         "partial": 0,
         "total": 10
@@ -478,9 +476,9 @@
     "unknown_bytes": 0
   },
   "transitions": {
-    "covered": 76,
+    "covered": 77,
     "covered_ratio": 1.0,
-    "expected": 76,
+    "expected": 77,
     "uncovered": 0
   },
   "unknowns": {

@@ -28,23 +28,23 @@ class GapReport(unittest.TestCase):
             self.assertIn("gaps", item, item["id"])
             self.assertIsInstance(item["gaps"], list, item["id"])
 
-    def test_tier_c_items_declare_their_unimplemented_semantics(self) -> None:
+    def test_every_roadmap_item_has_its_gap_list_cleared(self) -> None:
         data = json.loads(ROADMAP.read_text())
         by_id = {item["id"]: item for item in data["items"]}
-        self.assertTrue(by_id["c-txf"]["gaps"])
-        # closed items are no longer listed with gaps
-        self.assertEqual(by_id["c-log-replay-protocol"]["gaps"], [])
-        self.assertEqual(by_id["c-usn-journal"]["gaps"], [])
+        # every item closed its gaps: a declared gap would mean unfinished scope
+        for item in data["items"]:
+            self.assertEqual(item["gaps"], [], item["id"])
+        self.assertEqual(by_id["c-txf"]["gaps"], [])
 
     def test_dashboard_reports_gap_counts_and_items(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
         self.assertIn("gaps_total", roadmap)
-        self.assertGreater(roadmap["gaps_total"], 0)
+        self.assertEqual(roadmap["gaps_total"], 0)
         for item in roadmap["items"]:
             self.assertIn("gaps", item)
         tier_c = roadmap["tiers"]["C"]
         self.assertIn("gaps", tier_c)
-        self.assertGreater(tier_c["gaps"], 0)
+        self.assertEqual(tier_c["gaps"], 0)
 
     def test_gaps_do_not_change_covered_status(self) -> None:
         roadmap = dashboard.compute(ROOT)["roadmap"]
@@ -52,8 +52,10 @@ class GapReport(unittest.TestCase):
             if item["status"] == "covered":
                 self.assertTrue(item["covered_by_fixture"], item["id"])
 
-    def test_strict_surfaces_declared_gaps(self) -> None:
+    def test_strict_surfaces_a_declared_gap_when_one_returns(self) -> None:
         metrics = dashboard.compute(ROOT)
+        self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
+        metrics["roadmap"]["gaps_total"] = 2
         findings = dashboard.strict_findings(ROOT, metrics)
         self.assertTrue(any("gap" in f.lower() for f in findings), findings[:5])
 

@@ -5,7 +5,7 @@ records the Windows GitHub Actions run where the new tests failed before the
 implementation (red) and the run where the suite passed after it (green).
 Do not edit by hand; regenerate with the tool.
 
-Entries: 43
+Entries: 44
 
 ## ATTRIBUTE-BODY-001
 
@@ -290,6 +290,27 @@ Entries: 43
   - `test_gap_close_003.SdsStream.test_a_zero_record_size_is_rejected`
   - `test_gap_close_003.SdsStream.test_an_empty_stream_yields_an_empty_table`
   - `test_gap_close_003.SdsStream.test_the_pinned_descriptor_round_trips_through_a_single_record_stream`
+
+## GAP-CLOSE-TXF-001
+
+- statement: closes the c-txf gap: a transaction manager drives begin/commit/rollback over the replayed log frames, creating an active record at its start LSN, appending the closing frame on commit or rollback, refusing to close a non-active or unknown transaction and a repeated begin, keeping frame LSNs strictly increasing, and round-tripping every transaction through the replayed outcome
+- test file: `tests/test_gap_close_009.py`
+- tests: 12
+- red: 95a9333 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53090799492` (failure)
+- green: 22f8332 `https://github.com/mjgil-gist/top-secret-1/actions/runs/53091407282` (success)
+- claims: 1
+  - `test_gap_close_009.TransactionManager.test_begin_creates_an_active_record_at_the_start_lsn`
+  - `test_gap_close_009.TransactionManager.test_commit_appends_a_commit_frame_and_commits_the_record`
+  - `test_gap_close_009.TransactionManager.test_rollback_appends_a_rollback_frame_and_rolls_the_record_back`
+  - `test_gap_close_009.TransactionManager.test_an_open_transaction_replays_as_active`
+  - `test_gap_close_009.TransactionManager.test_committing_an_unknown_transaction_is_rejected`
+  - `test_gap_close_009.TransactionManager.test_a_closed_transaction_can_not_commit_again`
+  - `test_gap_close_009.TransactionManager.test_a_rolled_back_transaction_can_not_commit`
+  - `test_gap_close_009.TransactionManager.test_frame_lsns_increase_strictly`
+  - `test_gap_close_009.TransactionManager.test_every_transaction_round_trips_through_its_own_frame_stream`
+  - `test_gap_close_009.TransactionManager.test_an_open_transaction_round_trips_as_active_with_empty_frames`
+  - `test_gap_close_009.TransactionManager.test_the_same_transaction_id_can_not_be_begun_twice`
+  - `test_gap_close_009.TransactionManager.test_a_begin_lsn_below_the_last_frame_lsn_is_rejected`
 
 ## GAP-CLOSE-USN-001
 

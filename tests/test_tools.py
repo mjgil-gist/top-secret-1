@@ -889,14 +889,15 @@ class SysInvariantNegatives(unittest.TestCase):
 
 
 class StrictMode(unittest.TestCase):
-    def test_strict_surfaces_declared_roadmap_gaps(self) -> None:
+    def test_strict_clears_when_every_roadmap_gap_is_closed(self) -> None:
         import contextlib
         import io
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
             rc = dashboard.main(["--root", str(ROOT), "--strict"])
-        self.assertEqual(rc, 1)
-        self.assertIn("declared roadmap gap", buf.getvalue())
+        self.assertEqual(rc, 0, buf.getvalue())
+        self.assertIn("strict ok", buf.getvalue())
+        self.assertNotIn("declared roadmap gap", buf.getvalue())
 
     def test_strict_fails_when_an_unknown_range_returns(self) -> None:
         ws = Workspace()
@@ -923,11 +924,8 @@ class StrictMode(unittest.TestCase):
     def test_no_enumerated_value_is_left_unexplained(self) -> None:
         self.assertEqual(dashboard.compute(ROOT)["value_sets"]["meaning_unknown"], 0)
 
-    def test_strict_findings_clears_only_with_verified_claims(self) -> None:
+    def test_strict_finding_reports_only_an_unverified_claim(self) -> None:
         metrics = dashboard.compute(ROOT)
-        findings = dashboard.strict_findings(ROOT, metrics)
-        self.assertEqual(len(findings), 1, findings)
-        metrics["roadmap"]["gaps_total"] = 0
         self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
         metrics["claims"]["unverified"] = 1
         self.assertEqual(len(dashboard.strict_findings(ROOT, metrics)), 1)

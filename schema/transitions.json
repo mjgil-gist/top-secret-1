@@ -380,6 +380,11 @@
       "id": "T-077",
       "area": "RPR",
       "statement": "a reparse chain generated from the pinned fixture resolves to its terminal target by following numeric targets, reports the hops taken, rejects an out-of-range index, a cycle, a chain past the hop limit and a non-record-width chain, and ends with no target at a mount point record"
+    },
+    {
+      "id": "T-078",
+      "area": "TXF",
+      "statement": "a transaction manager drives begin/commit/rollback over replayed log frames: begin creates an active record at its start LSN, commit and rollback append the closing frame and move the record to its final state, only an active transaction may close, a transaction id may begin once, LSNs increase strictly and a closed transaction round-trips through the replayed outcome"
     }
   ]
 }

@@ -186,13 +186,13 @@ class StrictDocumentCheck(unittest.TestCase):
             findings = dashboard.strict_findings(copy, metrics)
             self.assertTrue(any("tdd" in f.lower() for f in findings), findings[:5])
 
-    def test_strict_surfaces_only_the_declared_gap_finding_on_the_repository(self) -> None:
+    def test_strict_finds_nothing_left_on_the_repository(self) -> None:
         metrics = dashboard.compute(ROOT)
+        self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
+        metrics["roadmap"]["gaps_total"] = 1
         findings = dashboard.strict_findings(ROOT, metrics)
         self.assertEqual(len(findings), 1, findings)
         self.assertIn("declared roadmap gap", findings[0])
-        metrics["roadmap"]["gaps_total"] = 0
-        self.assertEqual(dashboard.strict_findings(ROOT, metrics), [])
 
 
 if __name__ == "__main__":

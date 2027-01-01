@@ -1905,6 +1905,41 @@
         "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53084207580",
         "outcome": "success"
       }
+    },
+    {
+      "claim_id": "GAP-CLOSE-TXF-001",
+      "statement": "closes the c-txf gap: a transaction manager drives begin/commit/rollback over the replayed log frames, creating an active record at its start LSN, appending the closing frame on commit or rollback, refusing to close a non-active or unknown transaction and a repeated begin, keeping frame LSNs strictly increasing, and round-tripping every transaction through the replayed outcome",
+      "test_file": "tests/test_gap_close_009.py",
+      "tests": [
+        "test_gap_close_009.TransactionManager.test_begin_creates_an_active_record_at_the_start_lsn",
+        "test_gap_close_009.TransactionManager.test_commit_appends_a_commit_frame_and_commits_the_record",
+        "test_gap_close_009.TransactionManager.test_rollback_appends_a_rollback_frame_and_rolls_the_record_back",
+        "test_gap_close_009.TransactionManager.test_an_open_transaction_replays_as_active",
+        "test_gap_close_009.TransactionManager.test_committing_an_unknown_transaction_is_rejected",
+        "test_gap_close_009.TransactionManager.test_a_closed_transaction_can_not_commit_again",
+        "test_gap_close_009.TransactionManager.test_a_rolled_back_transaction_can_not_commit",
+        "test_gap_close_009.TransactionManager.test_frame_lsns_increase_strictly",
+        "test_gap_close_009.TransactionManager.test_every_transaction_round_trips_through_its_own_frame_stream",
+        "test_gap_close_009.TransactionManager.test_an_open_transaction_round_trips_as_active_with_empty_frames",
+        "test_gap_close_009.TransactionManager.test_the_same_transaction_id_can_not_be_begun_twice",
+        "test_gap_close_009.TransactionManager.test_a_begin_lsn_below_the_last_frame_lsn_is_rejected"
+      ],
+      "claims": [
+        "T-T-078"
+      ],
+      "red": {
+        "sha": "95a9333",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53090799492",
+        "outcome": "failure",
+        "failed_tests": 12
+      },
+      "green": {
+        "sha": "22f8332",
+        "workflow": "windows",
+        "run_url": "https://github.com/mjgil-gist/top-secret-1/actions/runs/53091407282",
+        "outcome": "success"
+      }
     }
   ]
 }

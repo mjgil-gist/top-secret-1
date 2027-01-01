@@ -1,0 +1,9 @@
+{
+  "note": "abstract gap-closure transition fixture: transaction manager driving begin/commit/rollback over replayed log frames; exercised by tests/test_gap_close_009.py",
+  "transitions": [
+    "T-078"
+  ],
+  "tests": [
+    "test_gap_close_009.TransactionManager"
+  ]
+}

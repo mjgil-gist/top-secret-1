@@ -317,9 +317,7 @@
         ],
         "transitions": []
       },
-      "gaps": [
-        "transaction manager driving begin/commit/rollback over replayed log frames"
-      ]
+      "gaps": []
     },
     {
       "id": "c-efs-boundary",
