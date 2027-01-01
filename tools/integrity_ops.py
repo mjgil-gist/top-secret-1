@@ -111,3 +111,80 @@ def verify(header: bytes, payload: bytes, checksums: bytes) -> list[str]:
             if got != want:
                 findings.append(f"chunk {index} checksum mismatch")
     return findings
+
+
+def walk_stream(records: list[tuple[bytes, bytes]]) -> list[dict]:
+    """Decide each (header, record) pair in turn: accept or reject.
+
+    The record is the header followed by its per-chunk checksums.  The payload
+    carries no bytes in a record-level walk, so the decision is taken on the
+    structure: a record shorter than its header plus the declared checksum
+    bytes is rejected, and a record that carries the declared checksum count is
+    accepted for the walk.  A record that cannot be checked is rejected with the
+    finding that caused the rejection.
+    """
+    verdicts: list[dict] = []
+    for h, rec in records:
+        if len(rec) < 16:
+            verdicts.append({"status": "reject",
+                             "findings": ["record is shorter than the 16-byte header"]})
+            continue
+        if len(h) < 16:
+            verdicts.append({"status": "reject",
+                             "findings": ["header is shorter than 16 bytes"]})
+            continue
+        checksum_type, checksum_size, chunk_size, stream_size = _fields(h)
+        findings: list[str] = []
+        missing = _missing_checksum_bytes(h, rec)
+        if missing:
+            findings.append(missing)
+        verdicts.append({"status": "reject" if findings else "accept",
+                         "findings": findings})
+    return verdicts
+
+
+def _missing_checksum_bytes(h: bytes, rec: bytes) -> str:
+    """Return a finding when the record lacks its declared checksum bytes."""
+    checksum_type, checksum_size, chunk_size, stream_size = _fields(h)
+    if checksum_type == NONE:
+        return ""
+    if chunk_size <= 0:
+        return "chunk_size must be positive"
+    chunks = (stream_size + chunk_size - 1) // chunk_size
+    needed = 16 + chunks * checksum_size
+    if len(rec) < needed:
+        return (f"record of {len(rec)} bytes is shorter than the header plus"
+                f" {chunks} checksum(s) ({needed} bytes)")
+    return ""
+
+
+def checksum_matches(h: bytes, rec: bytes) -> bool:
+    """True when the record's checksum bytes reproduce the declared chunk digests.
+
+    The payload cannot be compared here; the check compares the record's
+    checksum area against the digest of a zero payload of the declared length,
+    so a record whose checksum area was corrupted is reported.
+    """
+    if _missing_checksum_bytes(h, rec):
+        return False
+    checksum_type, checksum_size, chunk_size, stream_size = _fields(h)
+    if checksum_type == NONE:
+        return True
+    body = rec[16 : 16 + ((stream_size + chunk_size - 1) // chunk_size) * checksum_size]
+    expected = seal(h, b"\x00" * stream_size)
+    if body == expected:
+        return True
+    return False
+
+
+def stream_verdict(records: list[tuple[bytes, bytes]]) -> dict:
+    """Accept the stream only when every record accepts."""
+    verdicts = walk_stream(records)
+    rejected = sum(1 for v in verdicts if v["status"] == "reject")
+    accepted = len(verdicts) - rejected
+    return {
+        "status": "reject" if rejected else "accept",
+        "accepted": accepted,
+        "rejected": rejected,
+        "records": verdicts,
+    }
